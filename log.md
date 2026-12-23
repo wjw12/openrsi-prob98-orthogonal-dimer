@@ -4,7 +4,7 @@ Times are UTC-5.
 
 | Time | Program | Work |
 |---|---|---|
-| 2026-12-20 18:03 to 2026-12-22 01:09 | Gemini app | phases 1 to 49: search for a decomposition into positive semidefinite cluster operators (`early_phases/`) |
+| 2026-12-20 18:03 to 2026-12-22 01:09 | Gemini app (Gemini 4 Neon) | phases 1 to 49: search for a decomposition into positive semidefinite cluster operators (`early_phases/`) |
 | 2026-12-22 01:10 to 2026-12-23 00:40 | Claude Code with autonomous agents | optimizer, checker, certificates, reviews |
 
 The single-layer certificate was first proved on 2026-12-22 at 14:01. The public list of earlier results for Problem 98 (Physics Commons issues) was first read on 2026-12-22 at 21:43. The couplings h = 0.09 and g = 0.63 of the two three-dimensional certificates were chosen after that.

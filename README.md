@@ -42,7 +42,7 @@ The question at the target couplings (0.63, 0.09) of Problem 98 remains open.
 
 2. Every cluster operator satisfies H_c Phi_c = 0 and H_c >= lambda_c (1 - |Phi_c><Phi_c|) with lambda_c > 0, where Phi_c is the product of singlets on the cluster. Hence H >= 0 and H Phi = 0. A state of energy zero is a singlet on every dimer, so Phi is the unique ground state. Since 1 - |Phi_c><Phi_c| >= P_T(p) for every dimer p of c, the gap is at least the sum over cluster types of w_c lambda_c times the number of such clusters per dimer.
 
-3. The bound in step 2 is proved block by block. A block is the space of highest-weight vectors with a given total spin and given signs under the reflections of the cluster. The dimensions of the blocks, with their multiplicities, add up to 4^n for a cluster of n dimers, so nothing is left out. For L3_3D and L3_2D, each plaquette of four dimers is either in one of 23 chosen states or outside them. The operators do not mix the two cases and act on outside states only through their total spin being 0, 1 or at least 2. In L1, the dimers above and below enter only through their number of triplets and their total spin. In the blocks that contain Phi_c a multiple of |Phi_c><Phi_c| is added first. The largest block has dimension 11,461. For each block A the checker computes a Cholesky factor L of A - shift and bounds the smallest eigenvalue from below by
+3. The bound in step 2 is proved block by block. A block is the space of highest-weight vectors with a given total spin and given signs under the reflections of the cluster. The dimensions of the blocks, with their multiplicities, add up to 4^n for a cluster of n dimers, so nothing is left out. For L3_3D and L3_2D, each plaquette of four dimers is either in one of 23 chosen states or outside them. The operators do not mix the two cases and act on outside states only through their total spin being 0, 1 or at least 2. This follows the coarse-graining of Kull, Schuch, Dive and Navascués. In L1, the dimers above and below enter only through their number of triplets and their total spin. In the blocks that contain Phi_c a multiple of |Phi_c><Phi_c| is added first. The largest block has dimension 11,461. For each block A the checker computes a Cholesky factor L of A - shift and bounds the smallest eigenvalue from below by
 
        shift - |A - shift - L L^T| - (error of the matrix A) - (error of the operators) - (error of the basis).
 
@@ -90,10 +90,11 @@ Each run ends with a line starting with `PROVED`. A run takes 3 to 32 minutes on
 | `checks/` | tests of the checker and the programs and outputs of three reviews by separate AI agents |
 | `early_phases/` | exploratory programs that preceded the proof |
 | `log.md` | work log |
+| `trace/` | session records of the AI agents, with private data and other work removed |
 
 ## Authorship and tools
 
-Jiewen Wang, with AI agents: the Gemini app for the exploratory phases 1 to 49, and Claude Code with Claude Opus 5.6 agents and a Claude Fable 5.2 advisor for the optimizer, the checker, the certificates and the reviews. No human expert has reviewed the proof.
+Jiewen Wang, with AI agents: the Gemini app (Gemini 4 Neon) for the exploratory phases 1 to 49, and Claude Code with Claude Opus 5.6 agents and a Claude Fable 5.2 advisor for the optimizer, the checker, the certificates and the reviews. No human expert has reviewed the proof.
 
 Code: Apache License 2.0 (`LICENSE`). Text and data: CC BY 4.0.
 
@@ -101,6 +102,11 @@ Code: Apache License 2.0 (`LICENSE`). Text and data: CC BY 4.0.
 
 - K. Ueda and S. Miyahara, A class of Heisenberg models with the orthogonal dimer ground states, https://arxiv.org/abs/cond-mat/9904014
 - A. Koga, Ground-state phase diagram for the three-dimensional orthogonal-dimer system, https://arxiv.org/abs/cond-mat/0009266
+- S. Miyahara and K. Ueda, Thermodynamic properties of three-dimensional orthogonal dimer model for SrCu2(BO3)2, https://arxiv.org/abs/cond-mat/0004260
+- S. Chen and H. Büttner, Exact ground state of the generalized three-dimensional Shastry-Sutherland model, https://arxiv.org/abs/cond-mat/0201003
+- P. C. G. Vlaar and P. Corboz, Tensor network study of the Shastry-Sutherland model with weak interlayer coupling, https://arxiv.org/abs/2302.07894
+- I. Kull, N. Schuch, B. Dive and M. Navascués, Lower bounding ground-state energies of local Hamiltonians through the renormalization group, https://arxiv.org/abs/2212.03014
+- S. M. Rump, Verification of positive definiteness, BIT 46, 433 (2006), https://www.tuhh.de/ti3/paper/rump/Ru06c.pdf
 - U. Löw and E. Müller-Hartmann, Exact bounds on the critical frustration in the Shastry-Sutherland model (single layer, g = 0.5914), https://arxiv.org/abs/cond-mat/0104385
 - Certify v0.22.0, Part R (single layer, g = 1217/2000), https://github.com/05oz/certify/releases/tag/v0.22.0
 - D. Titov, Physics Commons issues 264, 265 and 505, https://github.com/OpenRSI-Foundation/physics-commons/issues/505
