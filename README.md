@@ -22,6 +22,8 @@ This contains
 | g = 0.63, 0 <= h <= 0.073 | h = 0.041755 (issue 265) |
 | 0 <= g <= 0.65018675, h = 0 (single Shastry-Sutherland layer) | g = 0.637078 (issue 264) |
 
+**Box sizes.** The sides in the theorem are measured along the dimer lattice, which is rotated by 45 degrees relative to the lattice of the spins. For boxes aligned with the spin lattice, the certificates apply when both in-plane sides are even and at least 8 spins and the height is even and at least 4 layers. With an in-plane side of 4 or 6 spins, some clusters overlap themselves and the proof does not apply; for those boxes the bounds of issues 264, 265 and 505 are the largest proved values.
+
 The question at the target couplings (0.63, 0.09) of Problem 98 remains open.
 
 ## Proof
