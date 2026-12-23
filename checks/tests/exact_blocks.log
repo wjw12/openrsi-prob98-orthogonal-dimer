@@ -1,0 +1,43 @@
+ok    L2_V S=6, dimension 104 | eigenvalue 0.002318782597, exact factorization positive at -1e-11, not positive at +1e-11, certified bound 0.002318781578
+ok    L2_V S=6 without WVT and WS disagrees | positive at -1e-11: True, at +1e-11: True
+ok    L2_V S=7, dimension 15 | eigenvalue 0.002975730412, exact factorization positive at -1e-11, not positive at +1e-11, certified bound 0.002975729394
+ok    L2_V S=7 without WVT and WS disagrees | positive at -1e-11: True, at +1e-11: True
+ok    L2_V S=8, dimension 1 | eigenvalue 0.002527455837, exact factorization positive at -1e-11, not positive at +1e-11, certified bound 0.002527454819
+ok    L2_V S=8 without WVT and WS disagrees | positive at -1e-11: True, at +1e-11: True
+  [     0 s] L1 (1, 1): matrices of the nine dimers ready
+  [     1 s] L1 (1, -1): matrices of the nine dimers ready
+  [     1 s] L1 (-1, 1): matrices of the nine dimers ready
+  [     1 s] L1 (-1, -1): matrices of the nine dimers ready
+ok    L1 Se=1 n=1 J=8 (1, 1), dimension 46 | eigenvalue 0.474542738081, exact factorization positive at -1e-11, not positive at +1e-11, certified bound 0.474542737061
+ok    L1 Se=1 n=1 J=8 (1, 1) without WVT and WS disagrees | positive at -1e-11: True, at +1e-11: True
+ok    L1 Se=1 n=1 J=8 (1, -1), dimension 35 | eigenvalue 0.619309253250, exact factorization positive at -1e-11, not positive at +1e-11, certified bound 0.619309252232
+ok    L1 Se=1 n=1 J=8 (-1, 1), dimension 37 | eigenvalue 0.631028536750, exact factorization positive at -1e-11, not positive at +1e-11, certified bound 0.631028535732
+ok    L1 Se=1 n=1 J=8 (-1, -1), dimension 35 | eigenvalue 0.619869983851, exact factorization positive at -1e-11, not positive at +1e-11, certified bound 0.619869982834
+ok    L1 Se=1 n=1 J=9 (1, 1), dimension 6 | eigenvalue 1.064577658068, exact factorization positive at -1e-11, not positive at +1e-11, certified bound 1.064577657056
+ok    L1 Se=1 n=1 J=9 (1, 1) without WVT and WS disagrees | positive at -1e-11: True, at +1e-11: True
+ok    L1 Se=1 n=1 J=9 (1, -1), dimension 3 | eigenvalue 1.365670391822, exact factorization positive at -1e-11, not positive at +1e-11, certified bound 1.365670390820
+ok    L1 Se=1 n=1 J=9 (-1, 1), dimension 5 | eigenvalue 1.291917496905, exact factorization positive at -1e-11, not positive at +1e-11, certified bound 1.291917495902
+ok    L1 Se=1 n=1 J=9 (-1, -1), dimension 4 | eigenvalue 0.858508080937, exact factorization positive at -1e-11, not positive at +1e-11, certified bound 0.858508079935
+ok    L1 Se=1 n=2 J=9 (1, 1), dimension 6 | eigenvalue 1.064285768234, exact factorization positive at -1e-11, not positive at +1e-11, certified bound 1.064285767222
+ok    L1 Se=1 n=2 J=9 (1, 1) without WVT and WS disagrees | positive at -1e-11: True, at +1e-11: True
+ok    L1 Se=1 n=2 J=9 (1, -1), dimension 3 | eigenvalue 1.382762494870, exact factorization positive at -1e-11, not positive at +1e-11, certified bound 1.382762493868
+ok    L1 Se=1 n=2 J=9 (-1, 1), dimension 5 | eigenvalue 1.298525151226, exact factorization positive at -1e-11, not positive at +1e-11, certified bound 1.298525150223
+ok    L1 Se=1 n=2 J=9 (-1, -1), dimension 4 | eigenvalue 0.862820300208, exact factorization positive at -1e-11, not positive at +1e-11, certified bound 0.862820299205
+ok    L1 Se=2 n=2 J=9 (1, 1), dimension 46 | eigenvalue 0.452894705702, exact factorization positive at -1e-11, not positive at +1e-11, certified bound 0.452894704675
+ok    L1 Se=2 n=2 J=9 (1, 1) without WVT and WS disagrees | positive at -1e-11: True, at +1e-11: True
+ok    L1 Se=2 n=2 J=9 (1, -1), dimension 35 | eigenvalue 0.632648640776, exact factorization positive at -1e-11, not positive at +1e-11, certified bound 0.632648639753
+ok    L1 Se=2 n=2 J=9 (-1, 1), dimension 37 | eigenvalue 0.642007077688, exact factorization positive at -1e-11, not positive at +1e-11, certified bound 0.642007076665
+ok    L1 Se=2 n=2 J=9 (-1, -1), dimension 35 | eigenvalue 0.635969919616, exact factorization positive at -1e-11, not positive at +1e-11, certified bound 0.635969918593
+ok    L1 Se=1 n=1 J=10 (1, 1), dimension 1 | eigenvalue 1.622365308327, exact factorization positive at -1e-11, not positive at +1e-11, certified bound 1.622365307326
+ok    L1 Se=1 n=1 J=10 (1, 1) without WVT and WS disagrees | positive at -1e-11: False, at +1e-11: False
+ok    L1 Se=1 n=2 J=10 (1, 1), dimension 1 | eigenvalue 1.637377502438, exact factorization positive at -1e-11, not positive at +1e-11, certified bound 1.637377501436
+ok    L1 Se=1 n=2 J=10 (1, 1) without WVT and WS disagrees | positive at -1e-11: False, at +1e-11: False
+ok    L1 Se=2 n=2 J=10 (1, 1), dimension 6 | eigenvalue 1.086176399732, exact factorization positive at -1e-11, not positive at +1e-11, certified bound 1.086176398715
+ok    L1 Se=2 n=2 J=10 (1, 1) without WVT and WS disagrees | positive at -1e-11: True, at +1e-11: True
+ok    L1 Se=2 n=2 J=10 (1, -1), dimension 3 | eigenvalue 1.433883596281, exact factorization positive at -1e-11, not positive at +1e-11, certified bound 1.433883595278
+ok    L1 Se=2 n=2 J=10 (-1, 1), dimension 5 | eigenvalue 1.350070405749, exact factorization positive at -1e-11, not positive at +1e-11, certified bound 1.350070404747
+ok    L1 Se=2 n=2 J=10 (-1, -1), dimension 4 | eigenvalue 0.870548153697, exact factorization positive at -1e-11, not positive at +1e-11, certified bound 0.870548152694
+ok    L1 Se=2 n=2 J=11 (1, 1), dimension 1 | eigenvalue 1.689475648981, exact factorization positive at -1e-11, not positive at +1e-11, certified bound 1.689475647979
+ok    L1 Se=2 n=2 J=11 (1, 1) without WVT and WS disagrees | positive at -1e-11: False, at +1e-11: False
+all tests as expected
+      241.79 real       240.07 user         0.88 sys

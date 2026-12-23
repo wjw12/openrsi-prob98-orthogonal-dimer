@@ -1,0 +1,8 @@
+3-cluster SU(2) operators built in 0.04s (C_V dims: {s: q.shape[1] for s,q in q_v.items()})
+  h=0.09: g_max=0.515903 | exact integer Frobenius-Weyl at g=0.5154: PASSED=True, lam_min=4.898e-05, ||E||_F/sigma=7.766e-05
+    gauge: w_b=+0.1405, w_c=+0.0050, w_B=+0.0144, w_Vc=+0.0435, w_Ve=+0.0003, c_ptpt=+0.0035, c_tdot=-0.0040, c_tdot2=-0.0042, c_dt=+0.0077, d_tri=+0.0015, f_V=+0.0865, v_ptpt=+0.0858, v_tdot2=+0.0000
+  h=0.05: g_max=0.547960 | exact integer Frobenius-Weyl at g=0.5474: PASSED=True, lam_min=3.559e-05, ||E||_F/sigma=1.945e-04
+    gauge: w_b=+0.1524, w_c=+0.0039, w_B=+0.0085, w_Vc=+0.0229, w_Ve=+0.0003, c_ptpt=+0.0024, c_tdot=-0.0019, c_tdot2=-0.0024, c_dt=+0.0049, d_tri=+0.0005, f_V=+0.0463, v_ptpt=+0.0452, v_tdot2=+0.0003
+  h=0.00: g_max=0.587835 | exact integer Frobenius-Weyl at g=0.5873: PASSED=True, lam_min=1.871e-05, ||E||_F/sigma=4.628e-04
+    gauge: w_b=+0.1678, w_c=+0.0017, w_B=+0.0001, w_Vc=+0.0000, w_Ve=+0.0000, c_ptpt=+0.0005, c_tdot=+0.0011, c_tdot2=+0.0002, c_dt=+0.0005, d_tri=-0.0013, f_V=-0.0000, v_ptpt=+0.0001, v_tdot2=+0.0000
+Saved ./phase2b_3cluster_results.json in 6.66s

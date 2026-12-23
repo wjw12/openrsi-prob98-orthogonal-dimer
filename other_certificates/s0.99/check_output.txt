@@ -1,0 +1,145 @@
+3D model, g = 6237/10000 = 0.623700, h = 891/10000 = 0.089100
+the weighted cluster operators add up to H, in rational arithmetic, on every periodic box with even sides of at least (4, 4, 4)
+distance of the operators to their exact symmetry class: at most 1.2e-13; plaquette states 9.1e-13; spin projectors 2.6e-11
+  [   19 s] L2_V S=1: dimension 3432, lowest eigenvalue >= 1.99186e-07; errors: factorization 6.9e-12, assembly 4.7e-11, operator 2.9e-11, basis 7.3e-10
+  [   27 s] L2_V S=2: dimension 3640, lowest eigenvalue >= 1.99282e-07; errors: factorization 7.0e-12, assembly 4.2e-11, operator 2.9e-11, basis 6.4e-10
+  [   30 s] L2_V S=3: dimension 2548, lowest eigenvalue >= 1.99629e-07; errors: factorization 4.6e-12, assembly 1.9e-11, operator 2.9e-11, basis 3.2e-10
+L2_V: H_c >= 1.99186e-07 (1 - |Phi><Phi|); 9 blocks, largest 3640, dimensions with multiplicity add up to 4^8, largest total error 8.1e-10  [31 s]
+  [   43 s] L2_H S=1: dimension 3432, lowest eigenvalue >= 1.99289e-07; errors: factorization 4.6e-12, assembly 5.9e-11, operator 5.8e-11, basis 5.9e-10
+  [   47 s] L2_H S=2: dimension 3640, lowest eigenvalue >= 1.99368e-07; errors: factorization 5.1e-12, assembly 5.4e-11, operator 5.8e-11, basis 5.1e-10
+  [   49 s] L2_H S=3: dimension 2548, lowest eigenvalue >= 1.99658e-07; errors: factorization 3.7e-12, assembly 2.4e-11, operator 5.8e-11, basis 2.5e-10
+L2_H: H_c >= 1.99289e-07 (1 - |Phi><Phi|); 9 blocks, largest 3640, dimensions with multiplicity add up to 4^8, largest total error 7.1e-10  [50 s]
+  [   60 s] L3_3D .... S=0 (1, 1): dimension 2527, lowest eigenvalue >= 2.99868e-08; errors: factorization 5.8e-13, assembly 1.3e-13, operator 5.4e-16, basis 1.2e-11
+  [   67 s] L3_3D .... S=0 (1, -1): dimension 2354, lowest eigenvalue >= 2.99899e-08; errors: factorization 4.5e-13, assembly 1.2e-13, operator 5.4e-16, basis 9.3e-12
+  [   75 s] L3_3D .... S=0 (-1, 1): dimension 2354, lowest eigenvalue >= 2.99899e-08; errors: factorization 4.5e-13, assembly 1.2e-13, operator 5.4e-16, basis 9.3e-12
+  [   82 s] L3_3D .... S=0 (-1, -1): dimension 2354, lowest eigenvalue >= 2.99899e-08; errors: factorization 4.5e-13, assembly 1.2e-13, operator 5.4e-16, basis 9.3e-12
+  [  105 s] L3_3D .... S=1 (1, 1): dimension 5061, lowest eigenvalue >= 2.99773e-08; errors: factorization 9.5e-13, assembly 1.9e-13, operator 5.4e-16, basis 2.1e-11
+  [  129 s] L3_3D .... S=1 (1, -1): dimension 5181, lowest eigenvalue >= 2.99770e-08; errors: factorization 9.8e-13, assembly 1.9e-13, operator 5.4e-16, basis 2.2e-11
+  [  152 s] L3_3D .... S=1 (-1, 1): dimension 5181, lowest eigenvalue >= 2.99770e-08; errors: factorization 9.7e-13, assembly 1.9e-13, operator 5.4e-16, basis 2.2e-11
+  [  174 s] L3_3D .... S=1 (-1, -1): dimension 5181, lowest eigenvalue >= 2.99770e-08; errors: factorization 9.7e-13, assembly 1.9e-13, operator 5.4e-16, basis 2.2e-11
+  [  181 s] L3_3D .... S=2 (1, 1): dimension 4634, lowest eigenvalue >= 2.99793e-08; errors: factorization 8.2e-13, assembly 1.8e-13, operator 5.4e-16, basis 1.9e-11
+  [  188 s] L3_3D .... S=2 (1, -1): dimension 4514, lowest eigenvalue >= 2.99796e-08; errors: factorization 8.0e-13, assembly 1.8e-13, operator 5.4e-16, basis 1.9e-11
+  [  195 s] L3_3D .... S=2 (-1, 1): dimension 4514, lowest eigenvalue >= 2.99796e-08; errors: factorization 8.0e-13, assembly 1.8e-13, operator 5.4e-16, basis 1.9e-11
+  [  202 s] L3_3D .... S=2 (-1, -1): dimension 4514, lowest eigenvalue >= 2.99796e-08; errors: factorization 8.0e-13, assembly 1.8e-13, operator 5.4e-16, basis 1.9e-11
+  [  205 s] L3_3D .... S=3 (1, 1): dimension 2471, lowest eigenvalue >= 2.99889e-08; errors: factorization 3.9e-13, assembly 1.3e-13, operator 5.4e-16, basis 1.0e-11
+  [  207 s] L3_3D .... S=3 (1, -1): dimension 2518, lowest eigenvalue >= 2.99888e-08; errors: factorization 4.0e-13, assembly 1.3e-13, operator 5.4e-16, basis 1.0e-11
+  [  209 s] L3_3D .... S=3 (-1, 1): dimension 2518, lowest eigenvalue >= 2.99888e-08; errors: factorization 4.0e-13, assembly 1.3e-13, operator 5.4e-16, basis 1.0e-11
+  [  211 s] L3_3D .... S=3 (-1, -1): dimension 2518, lowest eigenvalue >= 2.99888e-08; errors: factorization 4.0e-13, assembly 1.3e-13, operator 5.4e-16, basis 1.0e-11
+L3_3D: H_c >= 2.99770e-08 (1 - |Phi><Phi|); 792 blocks, largest 5181, dimensions with multiplicity add up to 4^16, largest total error 2.3e-11  [215 s]
+  [  231 s] L3_2D .... S=0 (1,): dimension 4881, lowest eigenvalue >= 2.99906e-08; errors: factorization 2.9e-13, assembly 1.1e-13, operator 9.0e-17, basis 8.8e-12
+  [  245 s] L3_2D .... S=0 (-1,): dimension 4708, lowest eigenvalue >= 2.99925e-08; errors: factorization 1.7e-13, assembly 1.0e-13, operator 9.0e-17, basis 6.9e-12
+  [  294 s] L3_2D .... S=1 (1,): dimension 10242, lowest eigenvalue >= 2.99839e-08; errors: factorization 3.6e-13, assembly 1.5e-13, operator 9.0e-17, basis 1.5e-11
+  [  341 s] L3_2D .... S=1 (-1,): dimension 10362, lowest eigenvalue >= 2.99838e-08; errors: factorization 3.6e-13, assembly 1.5e-13, operator 9.0e-17, basis 1.5e-11
+  [  361 s] L3_2D .... S=2 (1,): dimension 9148, lowest eigenvalue >= 2.99855e-08; errors: factorization 3.0e-13, assembly 1.4e-13, operator 9.0e-17, basis 1.4e-11
+  [  379 s] L3_2D .... S=2 (-1,): dimension 9028, lowest eigenvalue >= 2.99856e-08; errors: factorization 3.0e-13, assembly 1.4e-13, operator 9.0e-17, basis 1.4e-11
+  [  384 s] L3_2D .... S=3 (1,): dimension 4989, lowest eigenvalue >= 2.99920e-08; errors: factorization 1.5e-13, assembly 1.1e-13, operator 9.0e-17, basis 7.4e-12
+  [  389 s] L3_2D .... S=3 (-1,): dimension 5036, lowest eigenvalue >= 2.99920e-08; errors: factorization 1.5e-13, assembly 1.1e-13, operator 9.0e-17, basis 7.5e-12
+  [  389 s] L3_2D .... S=4 (1,): dimension 1911, lowest eigenvalue >= 2.99970e-08; errors: factorization 5.2e-14, assembly 6.5e-14, operator 9.0e-17, basis 2.6e-12
+  [  390 s] L3_2D .... S=4 (-1,): dimension 1864, lowest eigenvalue >= 2.99970e-08; errors: factorization 5.1e-14, assembly 6.4e-14, operator 9.0e-17, basis 2.6e-12
+L3_2D: H_c >= 2.99838e-08 (1 - |Phi><Phi|); 776 blocks, largest 10362, dimensions with multiplicity add up to 4^16, largest total error 1.6e-11  [394 s]
+  [   477 s] L1 (1, 1): matrices of the nine dimers ready
+  [  477 s] L1 Se=0 n=0 J=1 (1, 1): dimension 3029, lowest eigenvalue >= 1.90775e-07; errors: factorization 1.0e-10, assembly 3.9e-10, operator 1.3e-13, basis 8.7e-09
+  [  478 s] L1 Se=0 n=0 J=2 (1, 1): dimension 3315, lowest eigenvalue >= 1.91764e-07; errors: factorization 1.2e-10, assembly 3.7e-10, operator 1.3e-13, basis 7.7e-09
+  [  478 s] L1 Se=0 n=0 J=3 (1, 1): dimension 2541, lowest eigenvalue >= 1.95652e-07; errors: factorization 1.0e-10, assembly 2.2e-10, operator 1.3e-13, basis 4.0e-09
+  [  478 s] L1 Se=1 n=1 J=0 (1, 1): dimension 3029, lowest eigenvalue >= 1.89921e-07; errors: factorization 1.0e-10, assembly 1.0e-09, operator 1.3e-13, basis 8.9e-09
+  [  482 s] L1 Se=1 n=1 J=1 (1, 1): dimension 7535, lowest eigenvalue >= 1.87001e-07; errors: factorization 2.6e-10, assembly 3.8e-09, operator 1.3e-13, basis 8.9e-09
+  [  487 s] L1 Se=1 n=1 J=2 (1, 1): dimension 8885, lowest eigenvalue >= 1.86591e-07; errors: factorization 3.3e-10, assembly 4.1e-09, operator 1.3e-13, basis 8.9e-09
+  [  490 s] L1 Se=1 n=1 J=3 (1, 1): dimension 7241, lowest eigenvalue >= 1.88818e-07; errors: factorization 2.9e-10, assembly 3.0e-09, operator 1.3e-13, basis 7.9e-09
+  [  491 s] L1 Se=1 n=1 J=4 (1, 1): dimension 4509, lowest eigenvalue >= 1.94304e-07; errors: factorization 2.0e-10, assembly 1.4e-09, operator 1.3e-13, basis 4.1e-09
+  [  491 s] L1 Se=1 n=1 J=5 (1, 1): dimension 2138, lowest eigenvalue >= 1.98172e-07; errors: factorization 1.1e-10, assembly 4.3e-10, operator 1.3e-13, basis 1.3e-09
+  [  492 s] L1 Se=0 n=2 J=1 (1, 1): dimension 3029, lowest eigenvalue >= 1.90358e-07; errors: factorization 1.0e-10, assembly 4.0e-10, operator 1.4e-13, basis 9.1e-09
+  [  492 s] L1 Se=0 n=2 J=2 (1, 1): dimension 3315, lowest eigenvalue >= 1.91394e-07; errors: factorization 1.2e-10, assembly 3.8e-10, operator 1.4e-13, basis 8.1e-09
+  [  492 s] L1 Se=0 n=2 J=3 (1, 1): dimension 2541, lowest eigenvalue >= 1.95459e-07; errors: factorization 1.0e-10, assembly 2.3e-10, operator 1.4e-13, basis 4.2e-09
+  [  493 s] L1 Se=1 n=2 J=0 (1, 1): dimension 3029, lowest eigenvalue >= 1.89712e-07; errors: factorization 1.0e-10, assembly 1.1e-09, operator 1.4e-13, basis 9.1e-09
+  [  496 s] L1 Se=1 n=2 J=1 (1, 1): dimension 7535, lowest eigenvalue >= 1.86792e-07; errors: factorization 2.6e-10, assembly 3.8e-09, operator 1.4e-13, basis 9.1e-09
+  [  501 s] L1 Se=1 n=2 J=2 (1, 1): dimension 8885, lowest eigenvalue >= 1.86380e-07; errors: factorization 3.3e-10, assembly 4.2e-09, operator 1.4e-13, basis 9.1e-09
+  [  504 s] L1 Se=1 n=2 J=3 (1, 1): dimension 7241, lowest eigenvalue >= 1.88630e-07; errors: factorization 2.9e-10, assembly 3.0e-09, operator 1.4e-13, basis 8.1e-09
+  [  505 s] L1 Se=1 n=2 J=4 (1, 1): dimension 4509, lowest eigenvalue >= 1.94206e-07; errors: factorization 2.0e-10, assembly 1.4e-09, operator 1.4e-13, basis 4.2e-09
+  [  505 s] L1 Se=1 n=2 J=5 (1, 1): dimension 2138, lowest eigenvalue >= 1.98141e-07; errors: factorization 1.1e-10, assembly 4.3e-10, operator 1.4e-13, basis 1.3e-09
+  [  505 s] L1 Se=2 n=2 J=0 (1, 1): dimension 3315, lowest eigenvalue >= 1.90539e-07; errors: factorization 1.2e-10, assembly 1.2e-09, operator 1.4e-13, basis 8.1e-09
+  [  510 s] L1 Se=2 n=2 J=1 (1, 1): dimension 8885, lowest eigenvalue >= 1.85746e-07; errors: factorization 3.2e-10, assembly 4.8e-09, operator 1.4e-13, basis 9.1e-09
+  [  520 s] L1 Se=2 n=2 J=2 (1, 1): dimension 11461, lowest eigenvalue >= 1.84390e-07; errors: factorization 4.3e-10, assembly 6.0e-09, operator 1.4e-13, basis 9.1e-09
+  [  528 s] L1 Se=2 n=2 J=3 (1, 1): dimension 10853, lowest eigenvalue >= 1.83791e-07; errors: factorization 4.3e-10, assembly 6.6e-09, operator 1.4e-13, basis 9.1e-09
+  [  532 s] L1 Se=2 n=2 J=4 (1, 1): dimension 7994, lowest eigenvalue >= 1.86958e-07; errors: factorization 3.4e-10, assembly 4.6e-09, operator 1.4e-13, basis 8.1e-09
+  [  533 s] L1 Se=2 n=2 J=5 (1, 1): dimension 4719, lowest eigenvalue >= 1.93486e-07; errors: factorization 2.2e-10, assembly 2.1e-09, operator 1.4e-13, basis 4.2e-09
+  [  533 s] L1 Se=2 n=2 J=6 (1, 1): dimension 2183, lowest eigenvalue >= 1.97935e-07; errors: factorization 1.1e-10, assembly 6.3e-10, operator 1.4e-13, basis 1.3e-09
+  [   626 s] L1 (1, -1): matrices of the nine dimers ready
+  [  626 s] L1 Se=0 n=0 J=1 (1, -1): dimension 3001, lowest eigenvalue >= 1.90822e-07; errors: factorization 1.0e-10, assembly 3.8e-10, operator 1.3e-13, basis 8.7e-09
+  [  627 s] L1 Se=0 n=0 J=2 (1, -1): dimension 3273, lowest eigenvalue >= 1.91817e-07; errors: factorization 1.2e-10, assembly 3.7e-10, operator 1.3e-13, basis 7.7e-09
+  [  627 s] L1 Se=0 n=0 J=3 (1, -1): dimension 2499, lowest eigenvalue >= 1.95692e-07; errors: factorization 1.0e-10, assembly 2.2e-10, operator 1.3e-13, basis 4.0e-09
+  [  628 s] L1 Se=1 n=1 J=0 (1, -1): dimension 3001, lowest eigenvalue >= 1.89972e-07; errors: factorization 9.9e-11, assembly 1.0e-09, operator 1.3e-13, basis 8.9e-09
+  [  631 s] L1 Se=1 n=1 J=1 (1, -1): dimension 7451, lowest eigenvalue >= 1.87066e-07; errors: factorization 2.6e-10, assembly 3.8e-09, operator 1.3e-13, basis 8.9e-09
+  [  636 s] L1 Se=1 n=1 J=2 (1, -1): dimension 8773, lowest eigenvalue >= 1.86663e-07; errors: factorization 3.2e-10, assembly 4.1e-09, operator 1.3e-13, basis 8.9e-09
+  [  639 s] L1 Se=1 n=1 J=3 (1, -1): dimension 7123, lowest eigenvalue >= 1.88894e-07; errors: factorization 2.8e-10, assembly 2.9e-09, operator 1.3e-13, basis 7.9e-09
+  [  640 s] L1 Se=1 n=1 J=4 (1, -1): dimension 4407, lowest eigenvalue >= 1.94358e-07; errors: factorization 1.9e-10, assembly 1.4e-09, operator 1.3e-13, basis 4.1e-09
+  [  640 s] L1 Se=1 n=1 J=5 (1, -1): dimension 2065, lowest eigenvalue >= 1.98198e-07; errors: factorization 1.0e-10, assembly 4.2e-10, operator 1.3e-13, basis 1.3e-09
+  [  641 s] L1 Se=0 n=2 J=1 (1, -1): dimension 3001, lowest eigenvalue >= 1.90407e-07; errors: factorization 1.0e-10, assembly 4.0e-10, operator 1.4e-13, basis 9.1e-09
+  [  641 s] L1 Se=0 n=2 J=2 (1, -1): dimension 3273, lowest eigenvalue >= 1.91449e-07; errors: factorization 1.2e-10, assembly 3.8e-10, operator 1.4e-13, basis 8.0e-09
+  [  641 s] L1 Se=0 n=2 J=3 (1, -1): dimension 2499, lowest eigenvalue >= 1.95500e-07; errors: factorization 1.0e-10, assembly 2.3e-10, operator 1.4e-13, basis 4.2e-09
+  [  642 s] L1 Se=1 n=2 J=0 (1, -1): dimension 3001, lowest eigenvalue >= 1.89764e-07; errors: factorization 1.0e-10, assembly 1.0e-09, operator 1.4e-13, basis 9.1e-09
+  [  645 s] L1 Se=1 n=2 J=1 (1, -1): dimension 7451, lowest eigenvalue >= 1.86858e-07; errors: factorization 2.6e-10, assembly 3.8e-09, operator 1.4e-13, basis 9.1e-09
+  [  650 s] L1 Se=1 n=2 J=2 (1, -1): dimension 8773, lowest eigenvalue >= 1.86453e-07; errors: factorization 3.3e-10, assembly 4.1e-09, operator 1.4e-13, basis 9.1e-09
+  [  653 s] L1 Se=1 n=2 J=3 (1, -1): dimension 7123, lowest eigenvalue >= 1.88708e-07; errors: factorization 2.9e-10, assembly 3.0e-09, operator 1.4e-13, basis 8.0e-09
+  [  654 s] L1 Se=1 n=2 J=4 (1, -1): dimension 4407, lowest eigenvalue >= 1.94261e-07; errors: factorization 2.0e-10, assembly 1.4e-09, operator 1.4e-13, basis 4.2e-09
+  [  654 s] L1 Se=1 n=2 J=5 (1, -1): dimension 2065, lowest eigenvalue >= 1.98167e-07; errors: factorization 1.0e-10, assembly 4.2e-10, operator 1.4e-13, basis 1.3e-09
+  [  655 s] L1 Se=2 n=2 J=0 (1, -1): dimension 3273, lowest eigenvalue >= 1.90599e-07; errors: factorization 1.1e-10, assembly 1.2e-09, operator 1.4e-13, basis 8.0e-09
+  [  660 s] L1 Se=2 n=2 J=1 (1, -1): dimension 8773, lowest eigenvalue >= 1.85822e-07; errors: factorization 3.1e-10, assembly 4.8e-09, operator 1.4e-13, basis 9.1e-09
+  [  669 s] L1 Se=2 n=2 J=2 (1, -1): dimension 11301, lowest eigenvalue >= 1.84473e-07; errors: factorization 4.2e-10, assembly 6.0e-09, operator 1.4e-13, basis 9.1e-09
+  [  677 s] L1 Se=2 n=2 J=3 (1, -1): dimension 10681, lowest eigenvalue >= 1.83882e-07; errors: factorization 4.2e-10, assembly 6.6e-09, operator 1.4e-13, basis 9.1e-09
+  [  681 s] L1 Se=2 n=2 J=4 (1, -1): dimension 7837, lowest eigenvalue >= 1.87049e-07; errors: factorization 3.3e-10, assembly 4.6e-09, operator 1.4e-13, basis 8.0e-09
+  [  682 s] L1 Se=2 n=2 J=5 (1, -1): dimension 4596, lowest eigenvalue >= 1.93549e-07; errors: factorization 2.1e-10, assembly 2.1e-09, operator 1.4e-13, basis 4.2e-09
+  [  682 s] L1 Se=2 n=2 J=6 (1, -1): dimension 2100, lowest eigenvalue >= 1.97965e-07; errors: factorization 1.1e-10, assembly 6.2e-10, operator 1.4e-13, basis 1.3e-09
+  [   774 s] L1 (-1, 1): matrices of the nine dimers ready
+  [  775 s] L1 Se=0 n=0 J=1 (-1, 1): dimension 2959, lowest eigenvalue >= 1.90886e-07; errors: factorization 9.9e-11, assembly 3.8e-10, operator 1.3e-13, basis 8.6e-09
+  [  775 s] L1 Se=0 n=0 J=2 (-1, 1): dimension 3343, lowest eigenvalue >= 1.91728e-07; errors: factorization 1.2e-10, assembly 3.7e-10, operator 1.3e-13, basis 7.8e-09
+  [  775 s] L1 Se=0 n=0 J=3 (-1, 1): dimension 2485, lowest eigenvalue >= 1.95703e-07; errors: factorization 9.9e-11, assembly 2.2e-10, operator 1.3e-13, basis 4.0e-09
+  [  776 s] L1 Se=1 n=1 J=0 (-1, 1): dimension 2959, lowest eigenvalue >= 1.90042e-07; errors: factorization 9.8e-11, assembly 1.0e-09, operator 1.3e-13, basis 8.8e-09
+  [  779 s] L1 Se=1 n=1 J=1 (-1, 1): dimension 7549, lowest eigenvalue >= 1.87103e-07; errors: factorization 2.6e-10, assembly 3.8e-09, operator 1.3e-13, basis 8.8e-09
+  [  784 s] L1 Se=1 n=1 J=2 (-1, 1): dimension 8787, lowest eigenvalue >= 1.86724e-07; errors: factorization 3.2e-10, assembly 4.1e-09, operator 1.3e-13, basis 8.8e-09
+  [  787 s] L1 Se=1 n=1 J=3 (-1, 1): dimension 7221, lowest eigenvalue >= 1.88784e-07; errors: factorization 2.9e-10, assembly 3.0e-09, operator 1.3e-13, basis 8.0e-09
+  [  788 s] L1 Se=1 n=1 J=4 (-1, 1): dimension 4433, lowest eigenvalue >= 1.94366e-07; errors: factorization 2.0e-10, assembly 1.4e-09, operator 1.3e-13, basis 4.1e-09
+  [  788 s] L1 Se=1 n=1 J=5 (-1, 1): dimension 2119, lowest eigenvalue >= 1.98169e-07; errors: factorization 1.0e-10, assembly 4.3e-10, operator 1.3e-13, basis 1.3e-09
+  [  788 s] L1 Se=0 n=2 J=1 (-1, 1): dimension 2959, lowest eigenvalue >= 1.90474e-07; errors: factorization 1.0e-10, assembly 4.0e-10, operator 1.4e-13, basis 9.0e-09
+  [  789 s] L1 Se=0 n=2 J=2 (-1, 1): dimension 3343, lowest eigenvalue >= 1.91356e-07; errors: factorization 1.2e-10, assembly 3.9e-10, operator 1.4e-13, basis 8.1e-09
+  [  789 s] L1 Se=0 n=2 J=3 (-1, 1): dimension 2485, lowest eigenvalue >= 1.95512e-07; errors: factorization 1.0e-10, assembly 2.3e-10, operator 1.4e-13, basis 4.2e-09
+  [  790 s] L1 Se=1 n=2 J=0 (-1, 1): dimension 2959, lowest eigenvalue >= 1.89836e-07; errors: factorization 9.9e-11, assembly 1.0e-09, operator 1.4e-13, basis 9.0e-09
+  [  793 s] L1 Se=1 n=2 J=1 (-1, 1): dimension 7549, lowest eigenvalue >= 1.86896e-07; errors: factorization 2.6e-10, assembly 3.8e-09, operator 1.4e-13, basis 9.0e-09
+  [  798 s] L1 Se=1 n=2 J=2 (-1, 1): dimension 8787, lowest eigenvalue >= 1.86516e-07; errors: factorization 3.3e-10, assembly 4.1e-09, operator 1.4e-13, basis 9.0e-09
+  [  801 s] L1 Se=1 n=2 J=3 (-1, 1): dimension 7221, lowest eigenvalue >= 1.88596e-07; errors: factorization 2.9e-10, assembly 3.0e-09, operator 1.4e-13, basis 8.1e-09
+  [  802 s] L1 Se=1 n=2 J=4 (-1, 1): dimension 4433, lowest eigenvalue >= 1.94270e-07; errors: factorization 2.0e-10, assembly 1.4e-09, operator 1.4e-13, basis 4.2e-09
+  [  802 s] L1 Se=1 n=2 J=5 (-1, 1): dimension 2119, lowest eigenvalue >= 1.98138e-07; errors: factorization 1.1e-10, assembly 4.3e-10, operator 1.4e-13, basis 1.3e-09
+  [  803 s] L1 Se=2 n=2 J=0 (-1, 1): dimension 3343, lowest eigenvalue >= 1.90497e-07; errors: factorization 1.2e-10, assembly 1.3e-09, operator 1.4e-13, basis 8.1e-09
+  [  808 s] L1 Se=2 n=2 J=1 (-1, 1): dimension 8787, lowest eigenvalue >= 1.85889e-07; errors: factorization 3.1e-10, assembly 4.8e-09, operator 1.4e-13, basis 9.0e-09
+  [  818 s] L1 Se=2 n=2 J=2 (-1, 1): dimension 11427, lowest eigenvalue >= 1.84516e-07; errors: factorization 4.3e-10, assembly 6.0e-09, operator 1.4e-13, basis 9.0e-09
+  [  827 s] L1 Se=2 n=2 J=3 (-1, 1): dimension 10735, lowest eigenvalue >= 1.83942e-07; errors: factorization 4.2e-10, assembly 6.6e-09, operator 1.4e-13, basis 9.0e-09
+  [  831 s] L1 Se=2 n=2 J=4 (-1, 1): dimension 7947, lowest eigenvalue >= 1.86925e-07; errors: factorization 3.4e-10, assembly 4.6e-09, operator 1.4e-13, basis 8.1e-09
+  [  832 s] L1 Se=2 n=2 J=5 (-1, 1): dimension 4636, lowest eigenvalue >= 1.93556e-07; errors: factorization 2.1e-10, assembly 2.1e-09, operator 1.4e-13, basis 4.2e-09
+  [  832 s] L1 Se=2 n=2 J=6 (-1, 1): dimension 2156, lowest eigenvalue >= 1.97933e-07; errors: factorization 1.1e-10, assembly 6.3e-10, operator 1.4e-13, basis 1.3e-09
+  [   926 s] L1 (-1, -1): matrices of the nine dimers ready
+  [  926 s] L1 Se=0 n=0 J=1 (-1, -1): dimension 2945, lowest eigenvalue >= 1.90907e-07; errors: factorization 9.9e-11, assembly 3.8e-10, operator 1.3e-13, basis 8.6e-09
+  [  927 s] L1 Se=0 n=0 J=2 (-1, -1): dimension 3329, lowest eigenvalue >= 1.91748e-07; errors: factorization 1.2e-10, assembly 3.7e-10, operator 1.3e-13, basis 7.8e-09
+  [  927 s] L1 Se=0 n=0 J=3 (-1, -1): dimension 2471, lowest eigenvalue >= 1.95715e-07; errors: factorization 9.9e-11, assembly 2.2e-10, operator 1.3e-13, basis 4.0e-09
+  [  927 s] L1 Se=1 n=1 J=0 (-1, -1): dimension 2945, lowest eigenvalue >= 1.90064e-07; errors: factorization 9.8e-11, assembly 1.0e-09, operator 1.3e-13, basis 8.8e-09
+  [  931 s] L1 Se=1 n=1 J=1 (-1, -1): dimension 7521, lowest eigenvalue >= 1.87135e-07; errors: factorization 2.6e-10, assembly 3.8e-09, operator 1.3e-13, basis 8.8e-09
+  [  936 s] L1 Se=1 n=1 J=2 (-1, -1): dimension 8745, lowest eigenvalue >= 1.86756e-07; errors: factorization 3.2e-10, assembly 4.1e-09, operator 1.3e-13, basis 8.8e-09
+  [  939 s] L1 Se=1 n=1 J=3 (-1, -1): dimension 7179, lowest eigenvalue >= 1.88812e-07; errors: factorization 2.9e-10, assembly 3.0e-09, operator 1.3e-13, basis 7.9e-09
+  [  940 s] L1 Se=1 n=1 J=4 (-1, -1): dimension 4399, lowest eigenvalue >= 1.94384e-07; errors: factorization 1.9e-10, assembly 1.4e-09, operator 1.3e-13, basis 4.1e-09
+  [  941 s] L1 Se=1 n=1 J=5 (-1, -1): dimension 2093, lowest eigenvalue >= 1.98180e-07; errors: factorization 1.0e-10, assembly 4.3e-10, operator 1.3e-13, basis 1.3e-09
+  [  941 s] L1 Se=0 n=2 J=1 (-1, -1): dimension 2945, lowest eigenvalue >= 1.90496e-07; errors: factorization 1.0e-10, assembly 4.0e-10, operator 1.4e-13, basis 9.0e-09
+  [  941 s] L1 Se=0 n=2 J=2 (-1, -1): dimension 3329, lowest eigenvalue >= 1.91377e-07; errors: factorization 1.2e-10, assembly 3.8e-10, operator 1.4e-13, basis 8.1e-09
+  [  942 s] L1 Se=0 n=2 J=3 (-1, -1): dimension 2471, lowest eigenvalue >= 1.95524e-07; errors: factorization 1.0e-10, assembly 2.3e-10, operator 1.4e-13, basis 4.1e-09
+  [  942 s] L1 Se=1 n=2 J=0 (-1, -1): dimension 2945, lowest eigenvalue >= 1.89859e-07; errors: factorization 9.9e-11, assembly 1.0e-09, operator 1.4e-13, basis 9.0e-09
+  [  946 s] L1 Se=1 n=2 J=1 (-1, -1): dimension 7521, lowest eigenvalue >= 1.86928e-07; errors: factorization 2.6e-10, assembly 3.8e-09, operator 1.4e-13, basis 9.0e-09
+  [  950 s] L1 Se=1 n=2 J=2 (-1, -1): dimension 8745, lowest eigenvalue >= 1.86547e-07; errors: factorization 3.3e-10, assembly 4.1e-09, operator 1.4e-13, basis 9.0e-09
+  [  953 s] L1 Se=1 n=2 J=3 (-1, -1): dimension 7179, lowest eigenvalue >= 1.88625e-07; errors: factorization 2.9e-10, assembly 3.0e-09, operator 1.4e-13, basis 8.1e-09
+  [  954 s] L1 Se=1 n=2 J=4 (-1, -1): dimension 4399, lowest eigenvalue >= 1.94288e-07; errors: factorization 2.0e-10, assembly 1.4e-09, operator 1.4e-13, basis 4.1e-09
+  [  954 s] L1 Se=1 n=2 J=5 (-1, -1): dimension 2093, lowest eigenvalue >= 1.98149e-07; errors: factorization 1.0e-10, assembly 4.3e-10, operator 1.4e-13, basis 1.3e-09
+  [  955 s] L1 Se=2 n=2 J=0 (-1, -1): dimension 3329, lowest eigenvalue >= 1.90520e-07; errors: factorization 1.1e-10, assembly 1.2e-09, operator 1.4e-13, basis 8.1e-09
+  [  960 s] L1 Se=2 n=2 J=1 (-1, -1): dimension 8745, lowest eigenvalue >= 1.85922e-07; errors: factorization 3.1e-10, assembly 4.8e-09, operator 1.4e-13, basis 9.0e-09
+  [  969 s] L1 Se=2 n=2 J=2 (-1, -1): dimension 11371, lowest eigenvalue >= 1.84556e-07; errors: factorization 4.2e-10, assembly 6.0e-09, operator 1.4e-13, basis 9.0e-09
+  [  978 s] L1 Se=2 n=2 J=3 (-1, -1): dimension 10673, lowest eigenvalue >= 1.83981e-07; errors: factorization 4.2e-10, assembly 6.6e-09, operator 1.4e-13, basis 9.0e-09
+  [  982 s] L1 Se=2 n=2 J=4 (-1, -1): dimension 7893, lowest eigenvalue >= 1.86958e-07; errors: factorization 3.3e-10, assembly 4.6e-09, operator 1.4e-13, basis 8.1e-09
+  [  983 s] L1 Se=2 n=2 J=5 (-1, -1): dimension 4595, lowest eigenvalue >= 1.93577e-07; errors: factorization 2.1e-10, assembly 2.1e-09, operator 1.4e-13, basis 4.1e-09
+  [  983 s] L1 Se=2 n=2 J=6 (-1, -1): dimension 2128, lowest eigenvalue >= 1.97945e-07; errors: factorization 1.1e-10, assembly 6.3e-10, operator 1.4e-13, basis 1.3e-09
+L1: H_c >= 1.83791e-07 (1 - |Phi><Phi|); 201 blocks, largest 11461, dimensions with multiplicity add up to 4^11, largest total error 1.6e-08  [983 s]
+PROVED for g = 6237/10000 and h = 891/10000 (larger couplings are not covered): the product of dimer singlets is the unique ground state, with a gap of at least 5.046e-07, for all these boxes  [983 s]

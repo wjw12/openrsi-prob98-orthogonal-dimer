@@ -1,0 +1,21 @@
+L4_3D exact (mask,q) orbits: k1=3 k2=30 k3=117 k4=438 k5..8=4167
+Warm-started Phase 49 from phase46_3d_wv_best.bin (g=0.630000, h=0.090000, f_c=-0.003797)
+
+=== PHASE 49: EXACT 7-CLUSTER UNSTRANGLED 3D VICTORY (g=0.630000, h=0.090000, N_P=6810060) ===
+Sanity ||H|Phi_D>||: L2_V=5.905313e-18 L1(S0)=3.653748e-17 L2_H=2.071699e-17 L4_2D=0.000000e+00 L4_3D=0.000000e+00
+  L4_3D k0 mirror x without local R90 ||[H,U]v||/||Hv|| = 1.840793e-15
+  L4_3D k0 mirror x with local R90 ||[H,U]v||/||Hv|| = 1.181377e+00
+  L4_3D k0 mirror y without local R90 ||[H,U]v||/||Hv|| = 2.446099e-15
+  L4_3D k0 mirror y with local R90 ||[H,U]v||/||Hv|| = 1.176120e+00
+  L4_3D k0 rotation 90 without local R90 ||[H,U]v||/||Hv|| = 1.172432e+00
+  L4_3D k0 rotation 90 with local R90 ||[H,U]v||/||Hv|| = 2.825564e-15
+  L4_3D k0 mirror z without local R90 ||[H,U]v||/||Hv|| = 1.173389e+00
+  L4_3D k0 mirror z with local R90 ||[H,U]v||/||Hv|| = 2.641656e-15
+  L4_2D k0 mirror x ||[H,U]v||/||Hv|| = 2.387651e-15
+  L4_2D k0 mirror y ||[H,U]v||/||Hv|| = 4.429980e-15
+  L4_2D k0 both ||[H,U]v||/||Hv|| = 4.392974e-15
+  L1 Se=0 Mx ||[H,U]v||/||Hv|| = 6.042466e-16
+  L1 Se=0 My ||[H,U]v||/||Hv|| = 6.387222e-16
+  L1 Se=1 Mx ||[H,U]v||/||Hv|| = 6.025999e-16
+  L1 Se=1 My ||[H,U]v||/||Hv|| = 6.463116e-16
+VECLIB_MAXIMUM_THREADS=1 nice ./audit_proof/p49_sym  0.86s user 0.04s system 83% cpu 1.079 total

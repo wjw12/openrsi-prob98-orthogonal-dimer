@@ -1,0 +1,239 @@
+--- damaged, missing and non-finite parameters of the operators of C9
+  [    2 s] C9 S=5 (1,): dimension 1804, lowest eigenvalue >= 1.11996e-05; errors: factorization 3.8e-12, assembly 1.7e-11, operator 3.7e-11, basis 2.5e-10
+ok    small blocks of C9 unchanged pass | accepted; distance 1.2e-13
+  [    2 s] C9 S=5 (1,): dimension 1804, lowest eigenvalue >= nan; errors: factorization nan, assembly nan, operator nan, basis 2.3e-10
+ok    PA: one coefficient is nan | CERTIFICATE REJECTED: C9 S=5 (1,) is not proved positive; distance 1.2e-13
+  [    2 s] C9 S=5 (1,): dimension 1804, lowest eigenvalue >= nan; errors: factorization nan, assembly nan, operator nan, basis 2.3e-10
+ok    PA: one coefficient is inf | CERTIFICATE REJECTED: C9 S=5 (1,) is not proved positive; distance 1.2e-13
+ok    PA missing | KeyError: 'PA'
+ok    PA: one coefficient missing | ValueError: shape mismatch: value array of shape (0,) could not be broadcast to indexing result of shape (1,)
+ok    PA: one coefficient too many | CERTIFICATE REJECTED: size of PA
+  [    3 s] C9 S=5 (1,): dimension 1804, lowest eigenvalue >= nan; errors: factorization nan, assembly nan, operator nan, basis 2.3e-10
+ok    PB: one coefficient is nan | CERTIFICATE REJECTED: C9 S=5 (1,) is not proved positive; distance 1.2e-13
+  [    3 s] C9 S=5 (1,): dimension 1804, lowest eigenvalue >= nan; errors: factorization nan, assembly nan, operator nan, basis 2.3e-10
+ok    PB: one coefficient is inf | CERTIFICATE REJECTED: C9 S=5 (1,) is not proved positive; distance 1.2e-13
+ok    PB missing | KeyError: 'PB'
+ok    PB: one coefficient missing | ValueError: shape mismatch: value array of shape (0,) could not be broadcast to indexing result of shape (1,)
+ok    PB: one coefficient too many | CERTIFICATE REJECTED: size of PB
+  [    3 s] C9 S=5 (1,): dimension 1804, lowest eigenvalue >= nan; errors: factorization nan, assembly nan, operator nan, basis 2.2e-10
+ok    G5.0: one coefficient is nan | CERTIFICATE REJECTED: C9 S=5 (1,) is not proved positive; distance 1.2e-13
+  [    2 s] C9 S=5 (1,): dimension 1804, lowest eigenvalue >= nan; errors: factorization nan, assembly nan, operator nan, basis 2.2e-10
+ok    G5.0: one coefficient is inf | CERTIFICATE REJECTED: C9 S=5 (1,) is not proved positive; distance 1.2e-13
+ok    G5.0 missing | KeyError: 'G5.0'
+ok    G5.0: one coefficient missing | ValueError: shape mismatch: value array of shape (0,) could not be broadcast to indexing result of shape (1,)
+ok    G5.0: one coefficient too many | CERTIFICATE REJECTED: size of G5.0
+  [    2 s] C9 S=5 (1,): dimension 1804, lowest eigenvalue >= nan; errors: factorization nan, assembly nan, operator nan, basis 2.2e-10
+ok    G5.4: one coefficient is nan | CERTIFICATE REJECTED: C9 S=5 (1,) is not proved positive; distance 1.2e-13
+  [    2 s] C9 S=5 (1,): dimension 1804, lowest eigenvalue >= nan; errors: factorization nan, assembly nan, operator nan, basis 2.2e-10
+ok    G5.4: one coefficient is inf | CERTIFICATE REJECTED: C9 S=5 (1,) is not proved positive; distance 1.2e-13
+ok    G5.4 missing | KeyError: 'G5.4'
+ok    G5.4: one coefficient missing | ValueError: shape mismatch: value array of shape (0,) could not be broadcast to indexing result of shape (1,)
+ok    G5.4: one coefficient too many | CERTIFICATE REJECTED: size of G5.4
+  [    3 s] C9 S=5 (1,): dimension 1804, lowest eigenvalue >= nan; errors: factorization nan, assembly nan, operator nan, basis 1.7e-10
+ok    G5.8: one coefficient is nan | CERTIFICATE REJECTED: C9 S=5 (1,) is not proved positive; distance 1.2e-13
+  [    3 s] C9 S=5 (1,): dimension 1804, lowest eigenvalue >= nan; errors: factorization nan, assembly nan, operator nan, basis 1.7e-10
+ok    G5.8: one coefficient is inf | CERTIFICATE REJECTED: C9 S=5 (1,) is not proved positive; distance 1.2e-13
+ok    G5.8 missing | KeyError: 'G5.8'
+ok    G5.8: one coefficient missing | ValueError: shape mismatch: value array of shape (0,) could not be broadcast to indexing result of shape (1,)
+ok    G5.8: one coefficient too many | CERTIFICATE REJECTED: size of G5.8
+  [    2 s] C9 S=5 (1,): dimension 1804, lowest eigenvalue >= nan; errors: factorization nan, assembly nan, operator nan, basis 2.4e-10
+ok    X.one: one coefficient is nan | CERTIFICATE REJECTED: C9 S=5 (1,) is not proved positive; distance 1.2e-13
+  [    2 s] C9 S=5 (1,): dimension 1804, lowest eigenvalue >= nan; errors: factorization nan, assembly nan, operator nan, basis 2.4e-10
+ok    X.one: one coefficient is inf | CERTIFICATE REJECTED: C9 S=5 (1,) is not proved positive; distance 1.2e-13
+ok    X.one missing | KeyError: 'X.one'
+ok    X.one: one coefficient missing | ValueError: shape mismatch: value array of shape (0,) could not be broadcast to indexing result of shape (1,)
+ok    X.one: one coefficient too many | CERTIFICATE REJECTED: size of X.one
+  [    3 s] C9 S=5 (1,): dimension 1804, lowest eigenvalue >= nan; errors: factorization nan, assembly nan, operator nan, basis nan
+ok    X.two: one coefficient is nan | CERTIFICATE REJECTED: C9 S=5 (1,) is not proved positive; distance 1.2e-13
+  [    3 s] C9 S=5 (1,): dimension 1804, lowest eigenvalue >= nan; errors: factorization nan, assembly nan, operator nan, basis nan
+ok    X.two: one coefficient is inf | CERTIFICATE REJECTED: C9 S=5 (1,) is not proved positive; distance 1.2e-13
+ok    X.two missing | KeyError: 'X.two'
+ok    X.two: one coefficient missing | ValueError: shape mismatch: value array of shape (0,) could not be broadcast to indexing result of shape (1,)
+ok    X.two: one coefficient too many | CERTIFICATE REJECTED: size of X.two
+  [    2 s] C9 S=5 (1,): dimension 1804, lowest eigenvalue >= nan; errors: factorization 3.8e-12, assembly 1.1e-11, operator nan, basis 2.5e-10
+ok    M9: one coefficient is nan | CERTIFICATE REJECTED: C9 S=5 (1,) is not proved positive; distance 1.2e-13
+  [    2 s] C9 S=5 (1,): dimension 1804, lowest eigenvalue >= nan; errors: factorization 3.8e-12, assembly 1.1e-11, operator nan, basis 2.5e-10
+ok    M9: one coefficient is inf | CERTIFICATE REJECTED: C9 S=5 (1,) is not proved positive; distance 1.2e-13
+ok    M9 missing | KeyError: 'M9'
+ok    M9: one coefficient missing | ValueError: shape mismatch: value array of shape (0,) could not be broadcast to indexing result of shape (1,)
+ok    M9: one coefficient too many | CERTIFICATE REJECTED: size of M9
+  [    3 s] C9 S=5 (1,): dimension 1804, lowest eigenvalue >= nan; errors: factorization nan, assembly nan, operator nan, basis nan
+ok    M9.PQ1: one coefficient is nan | CERTIFICATE REJECTED: C9 S=5 (1,) is not proved positive; distance 1.2e-13
+  [    3 s] C9 S=5 (1,): dimension 1804, lowest eigenvalue >= nan; errors: factorization nan, assembly nan, operator nan, basis nan
+ok    M9.PQ1: one coefficient is inf | CERTIFICATE REJECTED: C9 S=5 (1,) is not proved positive; distance 1.2e-13
+ok    M9.PQ1 missing | KeyError: 'M9.PQ1'
+ok    M9.PQ1: one coefficient missing | ValueError: shape mismatch: value array of shape (0,) could not be broadcast to indexing result of shape (1,)
+ok    M9.PQ1: one coefficient too many | CERTIFICATE REJECTED: size of M9.PQ1
+  [    3 s] C9 S=5 (1,): dimension 1804, lowest eigenvalue >= nan; errors: factorization nan, assembly nan, operator nan, basis nan
+ok    M9.QP2: one coefficient is nan | CERTIFICATE REJECTED: C9 S=5 (1,) is not proved positive; distance 1.2e-13
+  [    2 s] C9 S=5 (1,): dimension 1804, lowest eigenvalue >= nan; errors: factorization nan, assembly nan, operator nan, basis nan
+ok    M9.QP2: one coefficient is inf | CERTIFICATE REJECTED: C9 S=5 (1,) is not proved positive; distance 1.2e-13
+ok    M9.QP2 missing | KeyError: 'M9.QP2'
+ok    M9.QP2: one coefficient missing | ValueError: shape mismatch: value array of shape (0,) could not be broadcast to indexing result of shape (1,)
+ok    M9.QP2: one coefficient too many | CERTIFICATE REJECTED: size of M9.QP2
+  [    2 s] C9 S=5 (1,): dimension 1804, lowest eigenvalue >= nan; errors: factorization nan, assembly nan, operator nan, basis nan
+ok    M9.QQ: one coefficient is nan | CERTIFICATE REJECTED: C9 S=5 (1,) is not proved positive; distance 1.2e-13
+  [    3 s] C9 S=5 (1,): dimension 1804, lowest eigenvalue >= nan; errors: factorization nan, assembly nan, operator inf, basis nan
+ok    M9.QQ: one coefficient is inf | CERTIFICATE REJECTED: C9 S=5 (1,) is not proved positive; distance 1.2e-13
+ok    M9.QQ missing | KeyError: 'M9.QQ'
+  [    3 s] C9 S=5 (1,): dimension 1804, lowest eigenvalue >= nan; errors: factorization nan, assembly nan, operator nan, basis 2.2e-10
+ok    WVT: one coefficient is nan | CERTIFICATE REJECTED: C9 S=5 (1,) is not proved positive; distance 6.5e-14
+  [    3 s] C9 S=5 (1,): dimension 1804, lowest eigenvalue >= nan; errors: factorization nan, assembly nan, operator nan, basis 2.2e-10
+ok    WVT: one coefficient is inf | CERTIFICATE REJECTED: C9 S=5 (1,) is not proved positive; distance 6.5e-14
+ok    WVT missing | KeyError: 'WVT'
+ok    WVT: one coefficient missing | ValueError: shape mismatch: value array of shape (0,) could not be broadcast to indexing result of shape (1,)
+ok    WVT: one coefficient too many | CERTIFICATE REJECTED: size of WVT
+  [    2 s] C9 S=5 (1,): dimension 1804, lowest eigenvalue >= nan; errors: factorization nan, assembly nan, operator nan, basis 2.5e-10
+ok    WS: one coefficient is nan | CERTIFICATE REJECTED: C9 S=5 (1,) is not proved positive; distance 1.2e-13
+  [    2 s] C9 S=5 (1,): dimension 1804, lowest eigenvalue >= nan; errors: factorization nan, assembly nan, operator nan, basis 2.5e-10
+ok    WS: one coefficient is inf | CERTIFICATE REJECTED: C9 S=5 (1,) is not proved positive; distance 1.2e-13
+ok    WS missing | KeyError: 'WS'
+ok    WS: one coefficient missing | ValueError: shape mismatch: value array of shape (0,) could not be broadcast to indexing result of shape (1,)
+ok    WS: one coefficient too many | CERTIFICATE REJECTED: size of WS
+  [    3 s] C9 S=5 (1,): dimension 1804, lowest eigenvalue >= nan; errors: factorization nan, assembly nan, operator nan, basis 2.5e-10
+ok    W.0: one coefficient is nan | CERTIFICATE REJECTED: C9 S=5 (1,) is not proved positive; distance 1.2e-13
+  [    2 s] C9 S=5 (1,): dimension 1804, lowest eigenvalue >= nan; errors: factorization nan, assembly nan, operator nan, basis 2.5e-10
+ok    W.0: one coefficient is inf | CERTIFICATE REJECTED: C9 S=5 (1,) is not proved positive; distance 1.2e-13
+ok    W.0 missing | KeyError: 'W.0'
+ok    W.0: one coefficient missing | ValueError: shape mismatch: value array of shape (0,) could not be broadcast to indexing result of shape (1,)
+ok    W.0: one coefficient too many | CERTIFICATE REJECTED: size of W.0
+  [    3 s] C9 S=5 (1,): dimension 1804, lowest eigenvalue >= nan; errors: factorization nan, assembly nan, operator nan, basis 2.5e-10
+ok    W.1: one coefficient is nan | CERTIFICATE REJECTED: C9 S=5 (1,) is not proved positive; distance 1.2e-13
+  [    3 s] C9 S=5 (1,): dimension 1804, lowest eigenvalue >= nan; errors: factorization nan, assembly nan, operator nan, basis 2.5e-10
+ok    W.1: one coefficient is inf | CERTIFICATE REJECTED: C9 S=5 (1,) is not proved positive; distance 1.2e-13
+ok    W.1 missing | KeyError: 'W.1'
+ok    W.1: one coefficient missing | ValueError: shape mismatch: value array of shape (0,) could not be broadcast to indexing result of shape (1,)
+ok    W.1: one coefficient too many | CERTIFICATE REJECTED: size of W.1
+ok    M9.QQ: one coefficient missing | IndexError: index 2 is out of bounds for axis 0 with size 2
+--- parameters outside the class of their operator
+  [    2 s] C9 S=5 (1,): dimension 1804, lowest eigenvalue >= -4.98362e-05; errors: factorization 3.8e-12, assembly 1.7e-11, operator 6.1e-05, basis 2.5e-10
+ok    PA that does not annihilate the product of singlets | CERTIFICATE REJECTED: C9 S=5 (1,) is not proved positive; distance 3.1e-05
+  [    2 s] C9 S=5 (1,): dimension 1804, lowest eigenvalue >= -4.98362e-05; errors: factorization 3.8e-12, assembly 1.7e-11, operator 6.1e-05, basis 2.5e-10
+ok    W.0 that does not annihilate the product of singlets | CERTIFICATE REJECTED: C9 S=5 (1,) is not proved positive; distance 3.1e-05
+  [    2 s] C9 S=5 (1,): dimension 1804, lowest eigenvalue >= -1.10872e-04; errors: factorization 3.8e-12, assembly 1.7e-11, operator 1.2e-04, basis 2.5e-10
+ok    G5.2 that does not annihilate the product of singlets | CERTIFICATE REJECTED: C9 S=5 (1,) is not proved positive; distance 3.1e-05
+  [    2 s] C9 S=5 (1,): dimension 1804, lowest eigenvalue >= -9.44732e-02; errors: factorization 3.8e-12, assembly 1.7e-11, operator 9.4e-02, basis 2.5e-10
+ok    X.two with a part that connects the combined spins 0 and 2 | CERTIFICATE REJECTED: C9 S=5 (1,) is not proved positive; distance 1.2e-02
+  [    2 s] C9 S=5 (1,): dimension 1804, lowest eigenvalue >= -6.44988e-02; errors: factorization 3.8e-12, assembly 1.7e-11, operator 6.5e-02, basis 2.5e-10
+ok    PB with a part that is not invariant under total spin | CERTIFICATE REJECTED: C9 S=5 (1,) is not proved positive; distance 3.2e-02
+  [    2 s] C9 S=5 (1,): dimension 1804, lowest eigenvalue >= -6.44988e-02; errors: factorization 3.8e-12, assembly 1.7e-11, operator 6.5e-02, basis 2.5e-10
+ok    W.3 with a part that is not invariant under total spin | CERTIFICATE REJECTED: C9 S=5 (1,) is not proved positive; distance 3.2e-02
+  [    3 s] C9 S=5 (1,): dimension 1804, lowest eigenvalue >= -inf; errors: factorization 0.0e+00, assembly 1.7e-11, operator 5.6e-01, basis 2.5e-10
+ok    G5.5 with a part that is not invariant under total spin | CERTIFICATE REJECTED: C9 S=5 (1,) is not proved positive; distance 1.4e-01
+  [    2 s] C9 S=5 (1,): dimension 1804, lowest eigenvalue >= -2.06144e-01; errors: factorization 3.8e-12, assembly 1.7e-11, operator 2.1e-01, basis 2.5e-10
+ok    G5.8 with a part that is not invariant under total spin | CERTIFICATE REJECTED: C9 S=5 (1,) is not proved positive; distance 1.0e-01
+  [    2 s] C9 S=5 (1,): dimension 1804, lowest eigenvalue >= -inf; errors: factorization 0.0e+00, assembly 1.7e-11, operator 8.2e-01, basis 2.5e-10
+ok    X.one with a part that is not invariant under total spin | CERTIFICATE REJECTED: C9 S=5 (1,) is not proved positive; distance 2.1e-01
+  [    3 s] C9 S=5 (1,): dimension 1804, lowest eigenvalue >= -inf; errors: factorization 0.0e+00, assembly 1.8e-11, operator 3.0e+00, basis 2.7e-10
+ok    X.two with a part that is not invariant under total spin | CERTIFICATE REJECTED: C9 S=5 (1,) is not proved positive; distance 3.8e-01
+  [    2 s] C9 S=5 (1,): dimension 1804, lowest eigenvalue >= -2.64871e-03; errors: factorization 3.8e-12, assembly 1.8e-11, operator 2.7e-03, basis 2.5e-10
+ok    M9.PQ0 with a part that is not invariant under total spin | CERTIFICATE REJECTED: C9 S=5 (1,) is not proved positive; distance 2.1e-03
+--- parts that cancel in the sum over the positions are removed and change nothing
+ok    the same symmetric operator added to PA and PB | largest change of a lowest eigenvalue 7.5e-16
+ok    an operator with the symmetry of the cube added to M9 | largest change of a lowest eigenvalue 0.0e+00
+ok    control: a random operator added to PA changes the eigenvalues | 5.4e-05
+ok    control: a random operator added to M9 changes the eigenvalues | 5.7e-05
+ok    control: a random operator added to G5.3 changes the eigenvalues | 2.7e-05
+ok    control: a random operator added to X.one changes the eigenvalues | 3.3e-04
+--- shifts and couplings
+  [   72 s] C9 S=0 (-1,): dimension 1430, lowest eigenvalue >= -inf; errors: factorization 0.0e+00, assembly 5.2e-11, operator 3.7e-11, basis 3.5e-10
+ok    tightest block of C9 passes | accepted
+ok    tightest block of C9 with a shift 1% above its lowest eigenvalue 1.1280e-05 | CERTIFICATE REJECTED: C9 S=0 (-1,) is not proved positive
+  [    86 s] L1 (1, -1): matrices of the nine dimers ready
+  [   87 s] L1 Se=0 n=0 J=1 (1, -1): dimension 3001, lowest eigenvalue >= 1.39144e-06; errors: factorization 1.0e-10, assembly 3.8e-10, operator 1.1e-13, basis 8.1e-09
+  [   87 s] L1 Se=0 n=0 J=1 (1, -1): dimension 3001, lowest eigenvalue >= -inf; errors: factorization 0.0e+00, assembly 3.8e-10, operator 1.1e-13, basis 8.1e-09
+ok    tightest block of L1 passes | accepted
+ok    tightest block of L1 with a shift 1% above its lowest eigenvalue 1.4382e-06 | CERTIFICATE REJECTED: L1 Se=0 n=0 J=1 (1, -1) is not proved positive
+  [    92 s] L1 (1, -1): matrices of the nine dimers ready
+  [   92 s] L1 Se=0 n=0 J=1 (1, -1): dimension 3001, lowest eigenvalue >= -inf; errors: factorization 0.0e+00, assembly 3.8e-10, operator 1.1e-13, basis 8.1e-09
+  [   92 s] L1 Se=0 n=0 J=1 (1, -1): dimension 3001, lowest eigenvalue >= -inf; errors: factorization 0.0e+00, assembly 3.8e-10, operator 1.1e-13, basis 8.1e-09
+ok    g = 62371/100000, h = 891/10000 | CERTIFICATE REJECTED: L1 Se=0 n=0 J=1 (1, -1) is not proved positive; with shift 1e-12: CERTIFICATE REJECTED: L1 Se=0 n=0 J=1 (1, -1) is not proved positive
+  [    92 s] L1 (1, -1): matrices of the nine dimers ready
+  [   92 s] L1 Se=0 n=0 J=1 (1, -1): dimension 3001, lowest eigenvalue >= -inf; errors: factorization 0.0e+00, assembly 3.8e-10, operator 1.1e-13, basis 8.1e-09
+  [   92 s] L1 Se=0 n=0 J=1 (1, -1): dimension 3001, lowest eigenvalue >= -inf; errors: factorization 0.0e+00, assembly 3.8e-10, operator 1.1e-13, basis 8.1e-09
+ok    g = 63/100, h = 9/100 | CERTIFICATE REJECTED: L1 Se=0 n=0 J=1 (1, -1) is not proved positive; with shift 1e-12: CERTIFICATE REJECTED: L1 Se=0 n=0 J=1 (1, -1) is not proved positive
+--- wrong matrices of the new operators, without error in the class
+  [   44 s] C9 S=0 (1,): dimension 3432, lowest eigenvalue >= -inf; errors: factorization 0.0e+00, assembly 9.7e-11, operator 3.7e-11, basis 2.5e-09
+ok    X.one with the opposite sign in C9 | CERTIFICATE REJECTED: C9 S=0 (1,) is not proved positive; distance 1.2e-13
+  [   44 s] C9 S=0 (1,): dimension 3432, lowest eigenvalue >= -inf; errors: factorization 0.0e+00, assembly 9.7e-11, operator 3.7e-11, basis 2.5e-09
+ok    X.two with the opposite sign in C9 | CERTIFICATE REJECTED: C9 S=0 (1,) is not proved positive; distance 1.2e-13
+  [   50 s] C9 S=0 (1,): dimension 3432, lowest eigenvalue >= -inf; errors: factorization 0.0e+00, assembly 9.7e-11, operator 3.7e-11, basis 2.5e-09
+ok    G5.8 with the opposite sign in C9 | CERTIFICATE REJECTED: C9 S=0 (1,) is not proved positive; distance 1.2e-13
+  [   55 s] C9 S=0 (1,): dimension 3432, lowest eigenvalue >= -inf; errors: factorization 0.0e+00, assembly 9.7e-11, operator 3.7e-11, basis 2.5e-09
+ok    X.one set to zero in C9 | CERTIFICATE REJECTED: C9 S=0 (1,) is not proved positive; distance 1.2e-13
+  [   49 s] C9 S=0 (1,): dimension 3432, lowest eigenvalue >= -inf; errors: factorization 0.0e+00, assembly 9.7e-11, operator 3.7e-11, basis 2.5e-09
+ok    X.two set to zero in C9 | CERTIFICATE REJECTED: C9 S=0 (1,) is not proved positive; distance 1.2e-13
+  [   53 s] C9 S=0 (1,): dimension 3432, lowest eigenvalue >= -inf; errors: factorization 0.0e+00, assembly 9.7e-11, operator 3.7e-11, basis 2.5e-09
+ok    G5.8 set to zero in C9 | CERTIFICATE REJECTED: C9 S=0 (1,) is not proved positive; distance 1.2e-13
+  [    92 s] L1 (1, 1): matrices of the nine dimers ready
+  [  167 s] L1 Se=1 n=1 J=2 (1, 1): dimension 8885, lowest eigenvalue >= 1.38616e-06; errors: factorization 3.2e-10, assembly 5.0e-09, operator 1.1e-13, basis 8.5e-09
+ok    L1 Se=1 n=1 J=2 (1, 1) passes | accepted
+  [    93 s] L1 (1, 1): matrices of the nine dimers ready
+  [  160 s] L1 Se=1 n=1 J=2 (1, 1): dimension 8885, lowest eigenvalue >= -inf; errors: factorization 0.0e+00, assembly 5.6e-09, operator 1.1e-13, basis 8.5e-09
+ok    L1 Se=1 n=1 J=2 (1, 1) with X1 and X2 multiplied by 3 | CERTIFICATE REJECTED: L1 Se=1 n=1 J=2 (1, 1) is not proved positive
+  [    96 s] L1 (-1, 1): matrices of the nine dimers ready
+  [  377 s] L1 Se=2 n=2 J=2 (-1, 1): dimension 11427, lowest eigenvalue >= 1.38338e-06; errors: factorization 4.2e-10, assembly 7.5e-09, operator 1.1e-13, basis 8.7e-09
+ok    L1 Se=2 n=2 J=2 (-1, 1) passes | accepted
+  [    91 s] L1 (-1, 1): matrices of the nine dimers ready
+  [  356 s] L1 Se=2 n=2 J=2 (-1, 1): dimension 11427, lowest eigenvalue >= -inf; errors: factorization 0.0e+00, assembly 7.5e-09, operator 1.1e-13, basis 8.7e-09
+ok    L1 Se=2 n=2 J=2 (-1, 1) with X1 and X2 multiplied by -1 | CERTIFICATE REJECTED: L1 Se=2 n=2 J=2 (-1, 1) is not proved positive
+ok    all blocks of C9 with S = 8 and 9 pass | accepted
+ok    blocks of C9 left out | CERTIFICATE REJECTED: C9: the dimensions add up to 308, not 4^9
+ok    exchange of the spins of dimer 7 instead of 8 as symmetry of C9 | CERTIFICATE REJECTED: C9: not a symmetry
+--- the tests of ../../extended/tests/must_fail.py for the older operators
+--- the tests of certify/tests/must_fail.py
+ok    matrix of dimension 300 with lowest eigenvalue -1e-07 | bounds [-inf, -inf, -inf]
+ok    matrix of dimension 300 with lowest eigenvalue -1e-09 | bounds [-inf, -inf, -inf]
+ok    matrix of dimension 300 with lowest eigenvalue 0 | bounds [-inf, -inf, -inf]
+ok    matrix of dimension 300 with lowest eigenvalue 1e-9 passes | bound 8.934e-10
+ok    matrix of dimension 2500 with lowest eigenvalue -1e-07 | bounds [-inf, -inf, -inf]
+ok    matrix of dimension 2500 with lowest eigenvalue -1e-09 | bounds [-inf, -inf, -inf]
+ok    matrix of dimension 2500 with lowest eigenvalue 0 | bounds [-inf, -inf, -inf]
+ok    matrix of dimension 2500 with lowest eigenvalue 1e-9 passes | bound 8.505e-10
+  [    3 s] L2_H S=0: dimension 1430, lowest eigenvalue >= -inf; errors: factorization 0.0e+00, assembly 6.6e-11, operator 6.8e-11, basis 2.6e-10
+ok    sign of WB reversed in the matrices of L2_H | CERTIFICATE REJECTED: L2_H S=0 is not proved positive
+  [   16 s] L3_2D .... S=0 (1,): dimension 4881, lowest eigenvalue >= -inf; errors: factorization 0.0e+00, assembly 1.2e-13, operator 1.3e-16, basis 8.8e-12
+ok    sign of MH2D reversed in the matrices of L3_2D | CERTIFICATE REJECTED: L3_2D .... S=0 (1,) is not proved positive
+  [   11 s] L2_H S=1: dimension 3432, lowest eigenvalue >= 9.89915e-06; errors: factorization 4.9e-12, assembly 9.3e-11, operator 6.8e-11, basis 5.9e-10
+  [   18 s] L2_H S=2: dimension 3640, lowest eigenvalue >= 9.89923e-06; errors: factorization 5.2e-12, assembly 8.5e-11, operator 6.8e-11, basis 5.1e-10
+  [   20 s] L2_H S=3: dimension 2548, lowest eigenvalue >= 9.89954e-06; errors: factorization 3.7e-12, assembly 3.6e-11, operator 6.8e-11, basis 2.6e-10
+ok    block S=6 of L2_H left out | CERTIFICATE REJECTED: L2_H: the dimensions add up to 64184, not 4^8
+  [    9 s] L2_H S=1: dimension 3432, lowest eigenvalue >= 9.89915e-06; errors: factorization 4.9e-12, assembly 9.3e-11, operator 6.8e-11, basis 5.9e-10
+  [   14 s] L2_H S=2: dimension 3640, lowest eigenvalue >= 9.89923e-06; errors: factorization 5.2e-12, assembly 8.5e-11, operator 6.8e-11, basis 5.1e-10
+  [   16 s] L2_H S=3: dimension 2548, lowest eigenvalue >= 9.89954e-06; errors: factorization 3.7e-12, assembly 3.6e-11, operator 6.8e-11, basis 2.6e-10
+L2_H: H_c >= 9.89915e-06 (1 - |Phi><Phi|); 9 blocks, largest 3640, dimensions with multiplicity add up to 4^8, largest total error 7.5e-10  [16 s]
+ok    L2_H unchanged passes | accepted
+  [   12 s] L2_H S=1: dimension 3432, lowest eigenvalue >= 9.89915e-06; errors: factorization 4.9e-12, assembly 9.3e-11, operator 6.8e-11, basis 5.9e-10
+  [   17 s] L2_H S=2: dimension 3640, lowest eigenvalue >= 9.89923e-06; errors: factorization 5.2e-12, assembly 8.5e-11, operator 6.8e-11, basis 5.1e-10
+  [   19 s] L2_H S=3: dimension 2548, lowest eigenvalue >= 9.89954e-06; errors: factorization 3.7e-12, assembly 3.6e-11, operator 6.8e-11, basis 2.6e-10
+ok    basis: one vector left out | CERTIFICATE REJECTED: dimension of a sector
+  [   11 s] L2_H S=1: dimension 3432, lowest eigenvalue >= 9.89915e-06; errors: factorization 4.9e-12, assembly 9.3e-11, operator 6.8e-11, basis 5.9e-10
+  [   17 s] L2_H S=2: dimension 3640, lowest eigenvalue >= 9.89923e-06; errors: factorization 5.2e-12, assembly 8.5e-11, operator 6.8e-11, basis 5.1e-10
+  [   19 s] L2_H S=3: dimension 2548, lowest eigenvalue >= 9.89954e-06; errors: factorization 3.7e-12, assembly 3.6e-11, operator 6.8e-11, basis 2.6e-10
+ok    basis: one coefficient changed by 1e-5 | CERTIFICATE REJECTED: basis
+  [   12 s] L2_H S=1: dimension 3432, lowest eigenvalue >= 9.89915e-06; errors: factorization 4.9e-12, assembly 9.3e-11, operator 6.8e-11, basis 5.9e-10
+  [   17 s] L2_H S=2: dimension 3640, lowest eigenvalue >= 9.89923e-06; errors: factorization 5.2e-12, assembly 8.5e-11, operator 6.8e-11, basis 5.1e-10
+  [   18 s] L2_H S=3: dimension 2548, lowest eigenvalue >= 9.89954e-06; errors: factorization 3.7e-12, assembly 3.6e-11, operator 6.8e-11, basis 2.6e-10
+ok    basis: one vector used twice | CERTIFICATE REJECTED: overlapping blocks
+  [    4 s] L2_H S=0: dimension 1430, lowest eigenvalue >= -1.59798e-01; errors: factorization 2.1e-12, assembly 6.6e-11, operator 1.6e-01, basis 2.6e-10
+ok    one coefficient of the plaquette states changed by 4e-3 | CERTIFICATE REJECTED: L2_H S=0 is not proved positive
+ok    wrong reflection of L1 | CERTIFICATE REJECTED: L1: not of order two
+all tests as expected
+     2183.28 real      2309.18 user        20.60 sys
+          6062096384  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+             4714559  page reclaims
+                  65  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                 378  voluntary context switches
+              596861  involuntary context switches
+       7602646633262  instructions retired
+       7307799139589  cycles elapsed
+          9897697248  peak memory footprint

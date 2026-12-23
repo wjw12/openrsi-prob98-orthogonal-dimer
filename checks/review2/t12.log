@@ -1,0 +1,19 @@
+n Se J chi (0, 0, 1, 1, 1) dimension 3029 own lowest 1.3711e-05 certified 1.90775e-07
+n Se J chi (1, 1, 1, -1, 1) dimension 7549 own lowest 2.1607e-03 certified 1.87103e-07
+n Se J chi (1, 1, 2, 1, 1) dimension 8885 own lowest 1.8176e-03 certified 1.86591e-07
+n Se J chi (2, 0, 2, -1, -1) dimension 3329 own lowest 1.5685e-02 certified 1.91377e-07
+n Se J chi (2, 1, 2, 1, 1) dimension 8885 own lowest 1.0655e-02 certified 1.8638e-07
+n Se J chi (2, 2, 0, 1, 1) dimension 3315 own lowest 1.1576e-05 certified 1.90539e-07
+n Se J chi (2, 2, 1, 1, 1) dimension 8885 own lowest 9.4864e-06 certified 1.85746e-07
+n Se J chi (2, 2, 2, -1, -1) dimension 11371 own lowest 9.3453e-06 certified 1.84556e-07
+n Se J chi (2, 2, 2, -1, 1) dimension 11427 own lowest 8.6351e-06 certified 1.84516e-07
+n Se J chi (2, 2, 2, 1, -1) dimension 11301 own lowest 1.0154e-05 certified 1.84473e-07
+n Se J chi (2, 2, 2, 1, 1) dimension 11461 own lowest 9.7541e-06 certified 1.8439e-07
+n Se J chi (2, 2, 3, -1, -1) dimension 10673 own lowest 1.1314e-05 certified 1.83981e-07
+n Se J chi (2, 2, 3, -1, 1) dimension 10735 own lowest 1.0636e-05 certified 1.83942e-07
+n Se J chi (2, 2, 3, 1, -1) dimension 10681 own lowest 1.5655e-05 certified 1.83882e-07
+n Se J chi (2, 2, 3, 1, 1) dimension 10853 own lowest 9.4885e-06 certified 1.83791e-07
+n Se J chi (2, 2, 4, 1, 1) dimension 7994 own lowest 9.1769e-04 certified 1.86958e-07
+n Se J chi (2, 2, 6, 1, 1) dimension 2183 own lowest 3.0454e-02 certified 1.97935e-07
+17 printed blocks compared, files in all 82
+L2_V lowest {'S8': 0.017081, 'S7': 0.011372, 'S6': 0.0050371, 'S5': 1.7635e-05, 'S4': 4.9397e-05, 'S3': 9.1788e-06, 'S2': 8.3259e-06, 'S1': 8.0819e-06, 'S0': 8.2075e-06}

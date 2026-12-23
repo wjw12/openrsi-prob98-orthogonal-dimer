@@ -1,0 +1,83 @@
+unchanged: exit 1
+       [    5 s] L2_H S=3: dimension 2548, lowest eigenvalue >= 3.69727e-07; errors: factorization 5.1e-12, assembly 2.1e-11, operator 7.5e-12, basis 2.4e-10
+     L2_H: H_c >= 3.69389e-07 (1 - |Phi><Phi|); 9 blocks, largest 3640, dimensions with multiplicity add up to 4^8, largest total error 6.1e-10  [5 s]
+     INCOMPLETE: only the clusters L2_H
+W6b_plus_1e-3: exit 1
+     distance of the operators to their exact symmetry class: at most 1.1e-14; plaquette states 9.1e-13; spin projectors 2.6e-11
+       [    3 s] L2_H S=1: dimension 3432, lowest eigenvalue >= -inf; errors: factorization 0.0e+00, assembly 5.1e-11, operator 7.5e-12, basis 5.4e-10
+     CERTIFICATE REJECTED: L2_H S=1 is not proved positive
+WP_plus_1e-3: exit 1
+     distance of the operators to their exact symmetry class: at most 1.1e-14; plaquette states 9.1e-13; spin projectors 2.6e-11
+       [    1 s] L2_H S=0: dimension 1430, lowest eigenvalue >= -inf; errors: factorization 0.0e+00, assembly 3.6e-11, operator 7.5e-12, basis 2.4e-10
+     CERTIFICATE REJECTED: L2_H S=0 is not proved positive
+MH2D_PQ1_minus_1e-4: exit 1
+     distance of the operators to their exact symmetry class: at most 1.1e-14; plaquette states 9.1e-13; spin projectors 2.6e-11
+       [    3 s] L2_H S=1: dimension 3432, lowest eigenvalue >= -inf; errors: factorization 0.0e+00, assembly 5.1e-11, operator 7.5e-12, basis 5.4e-10
+     CERTIFICATE REJECTED: L2_H S=1 is not proved positive
+MH2D_PQ1_plus_minus: exit 1
+       [   66 s] L3_2D .... S=4 (-1,): dimension 1864, lowest eigenvalue >= 9.29990e-06; errors: factorization 2.0e-13, assembly 8.4e-14, operator 2.9e-16, basis 2.6e-12
+       [   66 s] L3_2D ...1 S=0 (): dimension 647, lowest eigenvalue >= -inf; errors: factorization 0.0e+00, assembly 4.0e-14, operator 1.5e-16, basis 4.4e-13
+     CERTIFICATE REJECTED: L3_2D ...1 S=0 () is not proved positive
+QQ_minus_1e-3: exit 1
+       [   66 s] L3_2D .... S=4 (-1,): dimension 1864, lowest eigenvalue >= 9.29990e-06; errors: factorization 2.0e-13, assembly 8.4e-14, operator 2.9e-16, basis 2.6e-12
+       [   68 s] L3_2D ..22 S=0 (): dimension 53, lowest eigenvalue >= -inf; errors: factorization 0.0e+00, assembly 1.1e-14, operator 7.4e-17, basis 5.4e-14
+     CERTIFICATE REJECTED: L3_2D ..22 S=0 () is not proved positive
+W6b_nan: exit 1
+     distance of the operators to their exact symmetry class: at most 1.1e-14; plaquette states 9.1e-13; spin projectors 2.6e-11
+       [    1 s] L2_H S=0: dimension 1430, lowest eigenvalue >= nan; errors: factorization nan, assembly nan, operator nan, basis 2.3e-10
+     CERTIFICATE REJECTED: L2_H S=0 is not proved positive
+MH2D_nan: exit 1
+     distance of the operators to their exact symmetry class: at most 1.1e-14; plaquette states 9.1e-13; spin projectors 2.6e-11
+       [    6 s] L3_2D .... S=0 (1,): dimension 4881, lowest eigenvalue >= nan; errors: factorization nan, assembly nan, operator nan, basis 8.9e-12
+     CERTIFICATE REJECTED: L3_2D .... S=0 (1,) is not proved positive
+QQ_nan: exit 1
+       [   67 s] L3_2D .... S=4 (-1,): dimension 1864, lowest eigenvalue >= 9.29990e-06; errors: factorization 2.0e-13, assembly 8.4e-14, operator 2.9e-16, basis 2.6e-12
+       [   68 s] L3_2D ..22 S=0 (): dimension 53, lowest eigenvalue >= nan; errors: factorization nan, assembly nan, operator 7.4e-17, basis nan
+     CERTIFICATE REJECTED: L3_2D ..22 S=0 () is not proved positive
+PQ2_inf: exit 1
+       [   67 s] L3_2D .... S=4 (-1,): dimension 1864, lowest eigenvalue >= 9.29990e-06; errors: factorization 2.0e-13, assembly 8.4e-14, operator 2.9e-16, basis 2.6e-12
+       [   67 s] L3_2D ...2 S=0 (): dimension 647, lowest eigenvalue >= nan; errors: factorization nan, assembly nan, operator nan, basis 4.4e-13
+     CERTIFICATE REJECTED: L3_2D ...2 S=0 () is not proved positive
+V1_nan: exit 1
+     CERTIFICATE REJECTED: state 0 of the plaquette is the product of singlets
+V1_altered: exit 1
+     distance of the operators to their exact symmetry class: at most 1.1e-14; plaquette states 8.2e-02; spin projectors 2.6e-11
+       [    1 s] L2_H S=0: dimension 1430, lowest eigenvalue >= -2.30275e-02; errors: factorization 2.7e-12, assembly 3.6e-11, operator 2.3e-02, basis 2.4e-10
+     CERTIFICATE REJECTED: L2_H S=0 is not proved positive
+shift_too_large: exit 1
+     distance of the operators to their exact symmetry class: at most 1.1e-14; plaquette states 9.1e-13; spin projectors 2.6e-11
+       [    3 s] L2_H S=1: dimension 3432, lowest eigenvalue >= -inf; errors: factorization 0.0e+00, assembly 5.1e-11, operator 7.5e-12, basis 5.4e-10
+     CERTIFICATE REJECTED: L2_H S=1 is not proved positive
+shift_negative: exit 1
+     distance of the operators to their exact symmetry class: at most 1.1e-14; plaquette states 9.1e-13; spin projectors 2.6e-11
+       [    1 s] L2_H S=0: dimension 1430, lowest eigenvalue >= -1.00286e-07; errors: factorization 2.7e-12, assembly 3.6e-11, operator 7.5e-12, basis 2.4e-10
+     CERTIFICATE REJECTED: L2_H S=0 is not proved positive
+shift_nan: exit 1
+     distance of the operators to their exact symmetry class: at most 1.1e-14; plaquette states 9.1e-13; spin projectors 2.6e-11
+       [    1 s] L2_H S=0: dimension 1430, lowest eigenvalue >= nan; errors: factorization nan, assembly 3.6e-11, operator 7.5e-12, basis 2.4e-10
+     CERTIFICATE REJECTED: L2_H S=0 is not proved positive
+bits_47: exit 1
+     CERTIFICATE REJECTED: state 0 of the plaquette is the product of singlets
+weight_L2_H: exit 1
+     2D model, g = 2600747/4000000 = 0.650187
+     CERTIFICATE REJECTED: the cluster operators do not add up to H
+weight_in_L3: exit 1
+     2D model, g = 2600747/4000000 = 0.650187
+     CERTIFICATE REJECTED: the cluster operators do not add up to H
+frame_flip_WB: exit 1
+     2D model, g = 2600747/4000000 = 0.650187
+     CERTIFICATE REJECTED: the cluster operators do not add up to H
+O6b_sign: exit 1
+     2D model, g = 2600747/4000000 = 0.650187
+     CERTIFICATE REJECTED: the cluster operators do not add up to H
+anchors_all_sites_only_even: exit 1
+     2D model, g = 2600747/4000000 = 0.650187
+     CERTIFICATE REJECTED: the cluster operators do not add up to H
+nonsymmetric_operator: exit 1
+     distance of the operators to their exact symmetry class: at most 2.3e-04; plaquette states 9.1e-13; spin projectors 2.6e-11
+       [    1 s] L2_H S=0: dimension 1430, lowest eigenvalue >= -2.32520e-04; errors: factorization 2.7e-12, assembly 3.6e-11, operator 2.3e-04, basis 2.4e-10
+     CERTIFICATE REJECTED: L2_H S=0 is not proved positive
+not_spin_invariant: exit 1
+     distance of the operators to their exact symmetry class: at most 1.1e-03; plaquette states 9.1e-13; spin projectors 2.6e-11
+       [    1 s] L2_H S=0: dimension 1430, lowest eigenvalue >= -9.59573e-04; errors: factorization 2.7e-12, assembly 3.6e-11, operator 9.6e-04, basis 2.4e-10
+     CERTIFICATE REJECTED: L2_H S=0 is not proved positive

@@ -1,0 +1,87 @@
+TMP/check.py exit code 0 
+2D model, g = 2600747/4000000 = 0.650187
+the weighted cluster operators add up to H, in rational arithmetic, on every periodic box with even sides of at least (4, 4)
+distance of the operators to their exact symmetry class: at most 1.1e-14; plaquette states 9.1e-13; spin projectors 2.6e-11
+  [   10 s] L2_H S=1: dimension 3432, lowest eigenvalue >= 3.69389e-07; errors: factorization 6.4e-12, assembly 5.1e-11, operator 7.5e-12, basis 5.4e-10
+  [   13 s] L2_H S=2: dimension 3640, lowest eigenvalue >= 3.69462e-07; errors: factorization 7.1e-12, assembly 4.7e-11, operator 7.5e-12, basis 4.7e-10
+  [   15 s] L2_H S=3: dimension 2548, lowest eigenvalue >= 3.69727e-07; errors: factorization 5.1e-12, assembly 2.1e-11, operator 7.5e-12, basis 2.4e-10
+L2_H: H_c >= 3.69389e-07 (1 - |Phi><Phi|); 9 blocks, largest 3640, dimensions with multiplicity add up to 4^8, largest total error 6.1e-10  [15 s]
+  [   27 s] L3_2D .... S=0 (1,): dimension 4881, lowest eigenvalue >= 9.29990e-06; errors: factorization 6.8e-13, assembly 1.4e-13, operator 2.9e-16, basis 8.9e-12
+  [   39 s] L3_2D .... S=0 (-1,): dimension 4708, lowest eigenvalue >= 9.29990e-06; errors: factorization 5.5e-13, assembly 1.4e-13, operator 2.9e-16, basis 7.0e-12
+  [   84 s] L3_2D .... S=1 (1,): dimension 10242, lowest eigenvalue >= 9.29989e-06; errors: factorization 1.2e-12, assembly 2.0e-13, operator 2.9e-16, basis 1.6e-11
+  [  125 s] L3_2D .... S=1 (-1,): dimension 10362, lowest eigenvalue >= 9.29989e-06; errors: factorization 1.2e-12, assembly 2.1e-13, operator 2.9e-16, basis 1.6e-11
+  [  146 s] L3_2D .... S=2 (1,): dimension 9148, lowest eigenvalue >= 9.29989e-06; errors: factorization 1.0e-12, assembly 1.9e-13, operator 2.9e-16, basis 1.4e-11
+  [  161 s] L3_2D .... S=2 (-1,): dimension 9028, lowest eigenvalue >= 9.29989e-06; errors: factorization 1.0e-12, assembly 1.9e-13, operator 2.9e-16, basis 1.4e-11
+  [  165 s] L3_2D .... S=3 (1,): dimension 4989, lowest eigenvalue >= 9.29990e-06; errors: factorization 5.3e-13, assembly 1.4e-13, operator 2.9e-16, basis 7.5e-12
+  [  169 s] L3_2D .... S=3 (-1,): dimension 5036, lowest eigenvalue >= 9.29990e-06; errors: factorization 5.4e-13, assembly 1.4e-13, operator 2.9e-16, basis 7.6e-12
+  [  170 s] L3_2D .... S=4 (1,): dimension 1911, lowest eigenvalue >= 9.29990e-06; errors: factorization 2.0e-13, assembly 8.5e-14, operator 2.9e-16, basis 2.6e-12
+  [  170 s] L3_2D .... S=4 (-1,): dimension 1864, lowest eigenvalue >= 9.29990e-06; errors: factorization 2.0e-13, assembly 8.4e-14, operator 2.9e-16, basis 2.6e-12
+L3_2D: H_c >= 9.29989e-06 (1 - |Phi><Phi|); 776 blocks, largest 10362, dimensions with multiplicity add up to 4^16, largest total error 1.7e-11  [172 s]
+  [   220 s] L1 (1,): matrices of the nine dimers ready
+  [  221 s] L1 Se=0 n=0 J=0 (1,): dimension 2368, lowest eigenvalue >= 3.74595e-06; errors: factorization 8.1e-11, assembly 2.0e-10, operator 9.6e-14, basis 3.7e-09
+  [  222 s] L1 Se=0 n=0 J=1 (1,): dimension 6030, lowest eigenvalue >= 3.73991e-06; errors: factorization 2.1e-10, assembly 4.7e-10, operator 9.6e-14, basis 9.4e-09
+  [  224 s] L1 Se=0 n=0 J=2 (1,): dimension 6588, lowest eigenvalue >= 3.74079e-06; errors: factorization 2.5e-10, assembly 4.6e-10, operator 9.6e-14, basis 8.5e-09
+  [  225 s] L1 Se=0 n=0 J=3 (1,): dimension 5040, lowest eigenvalue >= 3.74463e-06; errors: factorization 2.1e-10, assembly 3.0e-10, operator 9.6e-14, basis 4.8e-09
+  [  226 s] L1 Se=0 n=0 J=4 (1,): dimension 2736, lowest eigenvalue >= 3.74804e-06; errors: factorization 1.3e-10, assembly 1.3e-10, operator 9.6e-14, basis 1.7e-09
+  [   310 s] L1 (-1,): matrices of the nine dimers ready
+  [  310 s] L1 Se=0 n=0 J=0 (-1,): dimension 2494, lowest eigenvalue >= 3.74555e-06; errors: factorization 8.5e-11, assembly 2.1e-10, operator 9.6e-14, basis 4.1e-09
+  [  312 s] L1 Se=0 n=0 J=1 (-1,): dimension 5904, lowest eigenvalue >= 3.74032e-06; errors: factorization 2.1e-10, assembly 4.6e-10, operator 9.6e-14, basis 9.0e-09
+  [  315 s] L1 Se=0 n=0 J=2 (-1,): dimension 6672, lowest eigenvalue >= 3.74061e-06; errors: factorization 2.6e-10, assembly 4.7e-10, operator 9.6e-14, basis 8.6e-09
+  [  316 s] L1 Se=0 n=0 J=3 (-1,): dimension 4956, lowest eigenvalue >= 3.74480e-06; errors: factorization 2.1e-10, assembly 2.9e-10, operator 9.6e-14, basis 4.7e-09
+  [  317 s] L1 Se=0 n=0 J=4 (-1,): dimension 2772, lowest eigenvalue >= 3.74802e-06; errors: factorization 1.3e-10, assembly 1.3e-10, operator 9.6e-14, basis 1.7e-09
+L1: H_c >= 3.73991e-06 (1 - |Phi><Phi|); 19 blocks, largest 6672, dimensions with multiplicity add up to 4^9, largest total error 1.0e-08  [317 s]
+PROVED for g = 2600747/4000000 (larger couplings are not covered): the product of dimer singlets is the unique ground state, with a gap of at least 6.243e-06, for all these boxes  [317 s]
+ 
+../../certificate_2d/check.py exit code 0 
+2D model, g = 2600747/4000000 = 0.650187
+the weighted cluster operators add up to H, in rational arithmetic, on every periodic box with even sides of at least (4, 4)
+distance of the operators to their exact symmetry class: at most 1.1e-14; plaquette states 9.1e-13; spin projectors 2.6e-11
+  [   10 s] L2_H S=1: dimension 3432, lowest eigenvalue >= 3.69389e-07; errors: factorization 6.4e-12, assembly 5.1e-11, operator 7.5e-12, basis 5.4e-10
+  [   14 s] L2_H S=2: dimension 3640, lowest eigenvalue >= 3.69462e-07; errors: factorization 7.1e-12, assembly 4.7e-11, operator 7.5e-12, basis 4.7e-10
+  [   15 s] L2_H S=3: dimension 2548, lowest eigenvalue >= 3.69727e-07; errors: factorization 5.1e-12, assembly 2.1e-11, operator 7.5e-12, basis 2.4e-10
+L2_H: H_c >= 3.69389e-07 (1 - |Phi><Phi|); 9 blocks, largest 3640, dimensions with multiplicity add up to 4^8, largest total error 6.1e-10  [15 s]
+  [   30 s] L3_2D .... S=0 (1,): dimension 4881, lowest eigenvalue >= 9.29990e-06; errors: factorization 6.8e-13, assembly 1.4e-13, operator 2.9e-16, basis 8.9e-12
+  [   55 s] L3_2D .... S=0 (-1,): dimension 4708, lowest eigenvalue >= 9.29990e-06; errors: factorization 5.5e-13, assembly 1.4e-13, operator 2.9e-16, basis 7.0e-12
+  [  104 s] L3_2D .... S=1 (1,): dimension 10242, lowest eigenvalue >= 9.29989e-06; errors: factorization 1.2e-12, assembly 2.0e-13, operator 2.9e-16, basis 1.6e-11
+  [  144 s] L3_2D .... S=1 (-1,): dimension 10362, lowest eigenvalue >= 9.29989e-06; errors: factorization 1.2e-12, assembly 2.1e-13, operator 2.9e-16, basis 1.6e-11
+  [  167 s] L3_2D .... S=2 (1,): dimension 9148, lowest eigenvalue >= 9.29989e-06; errors: factorization 1.0e-12, assembly 1.9e-13, operator 2.9e-16, basis 1.4e-11
+  [  185 s] L3_2D .... S=2 (-1,): dimension 9028, lowest eigenvalue >= 9.29989e-06; errors: factorization 1.0e-12, assembly 1.9e-13, operator 2.9e-16, basis 1.4e-11
+  [  189 s] L3_2D .... S=3 (1,): dimension 4989, lowest eigenvalue >= 9.29990e-06; errors: factorization 5.3e-13, assembly 1.4e-13, operator 2.9e-16, basis 7.5e-12
+  [  194 s] L3_2D .... S=3 (-1,): dimension 5036, lowest eigenvalue >= 9.29990e-06; errors: factorization 5.4e-13, assembly 1.4e-13, operator 2.9e-16, basis 7.6e-12
+  [  194 s] L3_2D .... S=4 (1,): dimension 1911, lowest eigenvalue >= 9.29990e-06; errors: factorization 2.0e-13, assembly 8.5e-14, operator 2.9e-16, basis 2.6e-12
+  [  195 s] L3_2D .... S=4 (-1,): dimension 1864, lowest eigenvalue >= 9.29990e-06; errors: factorization 2.0e-13, assembly 8.4e-14, operator 2.9e-16, basis 2.6e-12
+L3_2D: H_c >= 9.29989e-06 (1 - |Phi><Phi|); 776 blocks, largest 10362, dimensions with multiplicity add up to 4^16, largest total error 1.7e-11  [199 s]
+  [   265 s] L1 (1,): matrices of the nine dimers ready
+  [  265 s] L1 Se=0 n=0 J=0 (1,): dimension 2368, lowest eigenvalue >= 3.74595e-06; errors: factorization 8.1e-11, assembly 2.0e-10, operator 9.6e-14, basis 3.7e-09
+  [  267 s] L1 Se=0 n=0 J=1 (1,): dimension 6030, lowest eigenvalue >= 3.73991e-06; errors: factorization 2.1e-10, assembly 4.7e-10, operator 9.6e-14, basis 9.4e-09
+  [  269 s] L1 Se=0 n=0 J=2 (1,): dimension 6588, lowest eigenvalue >= 3.74079e-06; errors: factorization 2.5e-10, assembly 4.6e-10, operator 9.6e-14, basis 8.5e-09
+  [  270 s] L1 Se=0 n=0 J=3 (1,): dimension 5040, lowest eigenvalue >= 3.74463e-06; errors: factorization 2.1e-10, assembly 3.0e-10, operator 9.6e-14, basis 4.8e-09
+  [  271 s] L1 Se=0 n=0 J=4 (1,): dimension 2736, lowest eigenvalue >= 3.74804e-06; errors: factorization 1.3e-10, assembly 1.3e-10, operator 9.6e-14, basis 1.7e-09
+  [   336 s] L1 (-1,): matrices of the nine dimers ready
+  [  336 s] L1 Se=0 n=0 J=0 (-1,): dimension 2494, lowest eigenvalue >= 3.74555e-06; errors: factorization 8.5e-11, assembly 2.1e-10, operator 9.6e-14, basis 4.1e-09
+  [  338 s] L1 Se=0 n=0 J=1 (-1,): dimension 5904, lowest eigenvalue >= 3.74032e-06; errors: factorization 2.1e-10, assembly 4.6e-10, operator 9.6e-14, basis 9.0e-09
+  [  340 s] L1 Se=0 n=0 J=2 (-1,): dimension 6672, lowest eigenvalue >= 3.74061e-06; errors: factorization 2.6e-10, assembly 4.7e-10, operator 9.6e-14, basis 8.6e-09
+  [  342 s] L1 Se=0 n=0 J=3 (-1,): dimension 4956, lowest eigenvalue >= 3.74480e-06; errors: factorization 2.1e-10, assembly 2.9e-10, operator 9.6e-14, basis 4.7e-09
+  [  342 s] L1 Se=0 n=0 J=4 (-1,): dimension 2772, lowest eigenvalue >= 3.74802e-06; errors: factorization 1.3e-10, assembly 1.3e-10, operator 9.6e-14, basis 1.7e-09
+L1: H_c >= 3.73991e-06 (1 - |Phi><Phi|); 19 blocks, largest 6672, dimensions with multiplicity add up to 4^9, largest total error 1.0e-08  [342 s]
+PROVED for g = 2600747/4000000 (larger couplings are not covered): the product of dimer singlets is the unique ground state, with a gap of at least 6.243e-06, for all these boxes  [342 s]
+ 
+ok    32 and 32 lines, 0 differ
+      661.73 real       839.29 user        14.58 sys
+          3470262272  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+             3778658  page reclaims
+                 288  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                1273  voluntary context switches
+              441470  involuntary context switches
+          1377044365  instructions retired
+           821275617  cycles elapsed
+            20300280  peak memory footprint

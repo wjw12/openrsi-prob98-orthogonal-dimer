@@ -1,0 +1,8 @@
+PT, ST agree with the package: 2.220446049250313e-16 1.1102230246251565e-16
+flip of ST: 0.0
+retained space invariant under the turns: 4.0245584642661925e-15  and under spin: 2.1094237467877974e-15 [0 s]
+turns commute with the projectors on spin classes: 2.3314683517128287e-15 [0 s]
+full operator on two plaquettes = reduced operator with labels, frames 0..3: largest difference 2.2876665839444144e-17  completeness 1.3322676295501878e-15 [0 s]
+exchange of the plaquettes with a half turn: 1.7564075194265172e-17 0.002137072228388569 [0 s]
+[S+, MH2D]: 2.8189256484623115e-18 [0 s]
+package transforms agree with mine: 1.691355389077387e-17 [0 s]

@@ -1,0 +1,15 @@
+PT, ST agree with the package: 2.220446049250313e-16 1.1102230246251565e-16
+flip of ST: 0.0
+retained space invariant under the turns: 4.0245584642661925e-15  and under spin: 2.1094237467877974e-15 [0 s]
+turns commute with the projectors on spin classes: 2.3314683517128287e-15 [0 s]
+full operator on two plaquettes = reduced operator with labels, frames 0..3: largest difference 2.2876665839444144e-17  completeness 1.3322676295501878e-15 [0 s]
+exchange of the plaquettes with a half turn: 1.7564075194265172e-17 0.002137072228388569 [0 s]
+[S+, MH2D]: 2.8189256484623115e-18 [0 s]
+package transforms agree with mine: 1.691355389077387e-17 [0 s]
+states with labels outside plus 23^4 = 4^16: True  lowest eigenvalues by number of retained plaquettes: {3: (np.float64(9.772640250273878e-06), '(None, None, None, 1)'), 2: (np.float64(1.0403999156841123e-05), '(None, None, 1, 1)'), 1: (np.float64(3.0350664921972234e-05), '(1, None, 1, 0)'), 0: (np.float64(1.892165947481317e-05), '(2, 2, 2, 2)')} [12 s]
+four retained plaquettes, S^z = 0: dimension 63349  |H_c Phi| = 0.0 [12 s]
+commutes with spin reversal, half turn: 3.469446951953614e-18 5.412879346133881e-17 [12 s]
+signs 1 1 dimension 16033 Phi in block 1.0 [(9.2999e-06, 'positive'), (9.31e-06, 'positive'), (9.5e-06, 'positive'), (1.2e-05, 'fails at 15250')] [59 s]
+signs 1 -1 dimension 15682 Phi in block 0.0 [(9.2999e-06, 'positive'), (9.31e-06, 'positive'), (9.5e-06, 'positive'), (1.2e-05, 'positive'), (3e-05, 'fails at 15525')] [114 s]
+signs -1 1 dimension 15728 Phi in block 0.0 [(9.2999e-06, 'positive'), (9.31e-06, 'positive'), (9.5e-06, 'positive'), (1.2e-05, 'positive'), (3e-05, 'fails at 14149')] [179 s]
+signs -1 -1 dimension 15906 Phi in block 0.0 [(9.2999e-06, 'positive'), (9.31e-06, 'positive'), (9.5e-06, 'positive'), (1.2e-05, 'positive'), (3e-05, 'fails at 14115')] [252 s]

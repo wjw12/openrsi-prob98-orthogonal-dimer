@@ -1,0 +1,1 @@
+MH3D_QQ_changed_L3_3D              exit 1 PROVED=False |   [  174 s] L3_3D ..00 S=0 (): dimension 53, lowest eigenvalue >= -inf; errors: factorization 0.0e+00, assembly 1.2e-14, operator 1.9e-16, basis 5.2e-14 | CERTIFICATE REJECTED: L3_3D ..00 S=0 () is not proved positive

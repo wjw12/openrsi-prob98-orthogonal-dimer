@@ -1,0 +1,121 @@
+--- the parameters of WVT and WS
+  [   21 s] L2_V S=1: dimension 3432, lowest eigenvalue >= 3.29930e-06; errors: factorization 4.4e-12, assembly 3.0e-11, operator 1.8e-11, basis 6.1e-10
+  [   29 s] L2_V S=2: dimension 3640, lowest eigenvalue >= 3.29938e-06; errors: factorization 4.4e-12, assembly 2.7e-11, operator 1.8e-11, basis 5.4e-10
+  [   32 s] L2_V S=3: dimension 2548, lowest eigenvalue >= 3.29967e-06; errors: factorization 2.8e-12, assembly 1.2e-11, operator 1.8e-11, basis 2.7e-10
+L2_V: H_c >= 3.29930e-06 (1 - |Phi><Phi|); 9 blocks, largest 3640, dimensions with multiplicity add up to 4^8, largest total error 6.7e-10  [33 s]
+ok    L2_V unchanged passes | accepted; distances 1.2e-13, 7.1e-14
+  [    6 s] L2_V S=0: dimension 1430, lowest eigenvalue >= -1.09839e-04; errors: factorization 2.0e-12, assembly 2.0e-11, operator 1.1e-04, basis 2.7e-10
+ok    WVT: coefficient 3 changed by 1e-5 | CERTIFICATE REJECTED: L2_V S=0 is not proved positive; distances 1.4e-05, 7.1e-14
+  [    7 s] L2_V S=0: dimension 1430, lowest eigenvalue >= -1.09839e-04; errors: factorization 2.0e-12, assembly 2.0e-11, operator 1.1e-04, basis 2.7e-10
+ok    WVT: coefficient 200 changed by 1e-5 | CERTIFICATE REJECTED: L2_V S=0 is not proved positive; distances 1.4e-05, 7.1e-14
+  [   22 s] L2_V S=1: dimension 3432, lowest eigenvalue >= 3.28799e-06; errors: factorization 4.4e-12, assembly 3.0e-11, operator 1.1e-08, basis 6.1e-10
+  [   32 s] L2_V S=2: dimension 3640, lowest eigenvalue >= 3.28807e-06; errors: factorization 4.4e-12, assembly 2.7e-11, operator 1.1e-08, basis 5.4e-10
+  [   34 s] L2_V S=3: dimension 2548, lowest eigenvalue >= 3.28836e-06; errors: factorization 2.8e-12, assembly 1.2e-11, operator 1.1e-08, basis 2.7e-10
+L2_V: H_c >= 3.28799e-06 (1 - |Phi><Phi|); 9 blocks, largest 3640, dimensions with multiplicity add up to 4^8, largest total error 1.2e-08  [35 s]
+ok    WVT: coefficient 200 changed by 1e-9 passes, and the change appears in the distance | accepted; distances 1.4e-09, 7.1e-14
+  [    7 s] L2_V S=0: dimension 1430, lowest eigenvalue >= nan; errors: factorization nan, assembly nan, operator nan, basis 2.5e-10
+ok    WVT: one coefficient is nan | CERTIFICATE REJECTED: L2_V S=0 is not proved positive; distances nan, 7.1e-14
+  [    7 s] L2_V S=0: dimension 1430, lowest eigenvalue >= nan; errors: factorization nan, assembly nan, operator nan, basis 2.5e-10
+ok    WVT: one coefficient is inf | CERTIFICATE REJECTED: L2_V S=0 is not proved positive; distances nan, 7.1e-14
+ok    WVT missing | KeyError: 'WVT'
+ok    WVT: one coefficient missing | ValueError: shape mismatch: value array of shape (0,) could not be broadcast to indexing result of shape (1,)
+ok    WVT: one coefficient too many | CERTIFICATE REJECTED: size of WVT
+  [    8 s] L2_V S=0: dimension 1430, lowest eigenvalue >= -1.89840e-04; errors: factorization 2.0e-12, assembly 2.0e-11, operator 1.9e-04, basis 2.7e-10
+ok    WS: coefficient 3 changed by 1e-5 | CERTIFICATE REJECTED: L2_V S=0 is not proved positive; distances 1.2e-13, 4.8e-05
+  [    6 s] L2_V S=0: dimension 1430, lowest eigenvalue >= -1.35266e-04; errors: factorization 2.0e-12, assembly 2.0e-11, operator 1.4e-04, basis 2.7e-10
+ok    WS: coefficient 200 changed by 1e-5 | CERTIFICATE REJECTED: L2_V S=0 is not proved positive; distances 1.2e-13, 3.5e-05
+  [   21 s] L2_V S=1: dimension 3432, lowest eigenvalue >= 3.28545e-06; errors: factorization 4.4e-12, assembly 3.0e-11, operator 1.4e-08, basis 6.1e-10
+  [   29 s] L2_V S=2: dimension 3640, lowest eigenvalue >= 3.28553e-06; errors: factorization 4.4e-12, assembly 2.7e-11, operator 1.4e-08, basis 5.4e-10
+  [   32 s] L2_V S=3: dimension 2548, lowest eigenvalue >= 3.28581e-06; errors: factorization 2.8e-12, assembly 1.2e-11, operator 1.4e-08, basis 2.7e-10
+L2_V: H_c >= 3.28545e-06 (1 - |Phi><Phi|); 9 blocks, largest 3640, dimensions with multiplicity add up to 4^8, largest total error 1.5e-08  [33 s]
+ok    WS: coefficient 200 changed by 1e-9 passes, and the change appears in the distance | accepted; distances 1.2e-13, 3.5e-09
+  [    7 s] L2_V S=0: dimension 1430, lowest eigenvalue >= nan; errors: factorization nan, assembly nan, operator nan, basis 2.7e-10
+ok    WS: one coefficient is nan | CERTIFICATE REJECTED: L2_V S=0 is not proved positive; distances 1.2e-13, nan
+  [    6 s] L2_V S=0: dimension 1430, lowest eigenvalue >= nan; errors: factorization nan, assembly nan, operator nan, basis 2.7e-10
+ok    WS: one coefficient is inf | CERTIFICATE REJECTED: L2_V S=0 is not proved positive; distances 1.2e-13, nan
+ok    WS missing | KeyError: 'WS'
+ok    WS: one coefficient missing | ValueError: shape mismatch: value array of shape (0,) could not be broadcast to indexing result of shape (1,)
+ok    WS: one coefficient too many | CERTIFICATE REJECTED: size of WS
+  [    5 s] L2_V S=0: dimension 1430, lowest eigenvalue >= -inf; errors: factorization 0.0e+00, assembly 2.0e-11, operator 2.9e-02, basis 2.7e-10
+ok    WS with a part that is even under the reflection of the wall | CERTIFICATE REJECTED: L2_V S=0 is not proved positive; distances 1.2e-13, 7.3e-03
+  [    6 s] L2_V S=0: dimension 1430, lowest eigenvalue >= -inf; errors: factorization 0.0e+00, assembly 2.0e-11, operator 4.7e-02, basis 2.7e-10
+ok    WVT with a part that is scalar on the outer dimer | CERTIFICATE REJECTED: L2_V S=0 is not proved positive; distances 5.9e-03, 7.1e-14
+  [    6 s] L2_V S=0: dimension 1430, lowest eigenvalue >= -2.40844e-04; errors: factorization 2.0e-12, assembly 2.0e-11, operator 2.4e-04, basis 2.7e-10
+ok    WS that does not annihilate the product of singlets | CERTIFICATE REJECTED: L2_V S=0 is not proved positive; distances 1.2e-13, 6.1e-05
+  [    5 s] L2_V S=0: dimension 1430, lowest eigenvalue >= -inf; errors: factorization 0.0e+00, assembly 2.0e-11, operator 1.8e-11, basis 2.7e-10
+ok    WVT with the opposite sign in L2_V, without error in the class | CERTIFICATE REJECTED: L2_V S=0 is not proved positive; distances 1.2e-13, 7.1e-14
+  [    6 s] L2_V S=0: dimension 1430, lowest eigenvalue >= -inf; errors: factorization 0.0e+00, assembly 2.0e-11, operator 1.8e-11, basis 2.7e-10
+ok    WS with the opposite sign in L2_V, without error in the class | CERTIFICATE REJECTED: L2_V S=0 is not proved positive; distances 1.2e-13, 7.1e-14
+  [    8 s] L2_V S=0: dimension 1430, lowest eigenvalue >= -inf; errors: factorization 0.0e+00, assembly 2.0e-11, operator 1.8e-11, basis 2.7e-10
+ok    WS set to zero in L2_V | CERTIFICATE REJECTED: L2_V S=0 is not proved positive; distances 1.2e-13, 0.0e+00
+--- shifts and couplings
+  [   22 s] L2_V S=1: dimension 3432, lowest eigenvalue >= 3.42930e-06; errors: factorization 4.4e-12, assembly 3.0e-11, operator 1.8e-11, basis 6.1e-10
+  [   31 s] L2_V S=2: dimension 3640, lowest eigenvalue >= -inf; errors: factorization 0.0e+00, assembly 2.7e-11, operator 1.8e-11, basis 5.4e-10
+ok    L2_V with a shift above the lowest eigenvalue 3.4228e-6 | CERTIFICATE REJECTED: L2_V S=2 is not proved positive
+  [    94 s] L1 (-1, -1): matrices of the nine dimers ready
+  [  122 s] L1 Se=2 n=2 J=2 (-1, -1): dimension 11371, lowest eigenvalue >= 9.87877e-07; errors: factorization 4.3e-10, assembly 3.8e-09, operator 9.7e-14, basis 7.9e-09
+  [  138 s] L1 Se=2 n=2 J=2 (-1, -1): dimension 11371, lowest eigenvalue >= -inf; errors: factorization 0.0e+00, assembly 3.8e-09, operator 9.7e-14, basis 7.9e-09
+ok    tightest block of L1 passes | accepted
+ok    tightest block of L1 with a shift above the lowest eigenvalue 1.0407e-6 | CERTIFICATE REJECTED: L1 Se=2 n=2 J=2 (-1, -1) is not proved positive
+  [   170 s] L1 (-1, -1): matrices of the nine dimers ready
+  [  189 s] L1 Se=2 n=2 J=2 (-1, -1): dimension 11371, lowest eigenvalue >= -inf; errors: factorization 0.0e+00, assembly 3.8e-09, operator 9.7e-14, basis 7.9e-09
+  [  206 s] L1 Se=2 n=2 J=2 (-1, -1): dimension 11371, lowest eigenvalue >= -inf; errors: factorization 0.0e+00, assembly 3.8e-09, operator 9.7e-14, basis 7.9e-09
+ok    g = 31091/50000, h = 8883/100000 | CERTIFICATE REJECTED: L1 Se=2 n=2 J=2 (-1, -1) is not proved positive; with shift 1e-12: CERTIFICATE REJECTED: L1 Se=2 n=2 J=2 (-1, -1) is not proved positive
+  [   154 s] L1 (-1, -1): matrices of the nine dimers ready
+  [  165 s] L1 Se=2 n=2 J=2 (-1, -1): dimension 11371, lowest eigenvalue >= -inf; errors: factorization 0.0e+00, assembly 3.8e-09, operator 9.7e-14, basis 7.9e-09
+  [  172 s] L1 Se=2 n=2 J=2 (-1, -1): dimension 11371, lowest eigenvalue >= -inf; errors: factorization 0.0e+00, assembly 3.8e-09, operator 9.7e-14, basis 7.9e-09
+ok    g = 63/100, h = 9/100 | CERTIFICATE REJECTED: L1 Se=2 n=2 J=2 (-1, -1) is not proved positive; with shift 1e-12: CERTIFICATE REJECTED: L1 Se=2 n=2 J=2 (-1, -1) is not proved positive
+  [    71 s] L1 (-1, -1): matrices of the nine dimers ready
+  [   79 s] L1 Se=2 n=2 J=2 (-1, -1): dimension 11371, lowest eigenvalue >= -inf; errors: factorization 0.0e+00, assembly 3.8e-09, operator 9.7e-14, basis 7.9e-09
+ok    WVT with the opposite sign in L1 | CERTIFICATE REJECTED: L1 Se=2 n=2 J=2 (-1, -1) is not proved positive
+  [    74 s] L1 (-1, -1): matrices of the nine dimers ready
+  [   83 s] L1 Se=2 n=2 J=2 (-1, -1): dimension 11371, lowest eigenvalue >= -inf; errors: factorization 0.0e+00, assembly 9.3e-10, operator 9.7e-14, basis 7.9e-09
+ok    WVT set to zero in L1 | CERTIFICATE REJECTED: L1 Se=2 n=2 J=2 (-1, -1) is not proved positive
+--- the tests of certify/tests/must_fail.py
+ok    matrix of dimension 300 with lowest eigenvalue -1e-07 | bounds [-inf, -inf, -inf]
+ok    matrix of dimension 300 with lowest eigenvalue -1e-09 | bounds [-inf, -inf, -inf]
+ok    matrix of dimension 300 with lowest eigenvalue 0 | bounds [-inf, -inf, -inf]
+ok    matrix of dimension 300 with lowest eigenvalue 1e-9 passes | bound 8.934e-10
+ok    matrix of dimension 2500 with lowest eigenvalue -1e-07 | bounds [-inf, -inf, -inf]
+ok    matrix of dimension 2500 with lowest eigenvalue -1e-09 | bounds [-inf, -inf, -inf]
+ok    matrix of dimension 2500 with lowest eigenvalue 0 | bounds [-4.9520601439371696e-11, -inf, -inf]
+ok    matrix of dimension 2500 with lowest eigenvalue 1e-9 passes | bound 8.505e-10
+  [    5 s] L2_V S=0: dimension 1430, lowest eigenvalue >= -3.11215e-10; errors: factorization 2.0e-12, assembly 2.0e-11, operator 1.8e-11, basis 2.7e-10
+ok    L2_V with coupling ct1 moved until its lowest eigenvalue is -1.000e-07 | CERTIFICATE REJECTED: L2_V S=0 is not proved positive
+  [    4 s] L2_V S=0: dimension 1430, lowest eigenvalue >= -3.11214e-10; errors: factorization 2.0e-12, assembly 2.0e-11, operator 1.8e-11, basis 2.7e-10
+ok    L2_V with coupling ct1 moved until its lowest eigenvalue is -1.000e-09 | CERTIFICATE REJECTED: L2_V S=0 is not proved positive
+  [   14 s] L2_V S=1: dimension 3432, lowest eigenvalue >= 8.33467e-09; errors: factorization 4.4e-12, assembly 3.0e-11, operator 1.8e-11, basis 6.1e-10
+  [   19 s] L2_V S=2: dimension 3640, lowest eigenvalue >= 8.41520e-09; errors: factorization 4.4e-12, assembly 2.7e-11, operator 1.8e-11, basis 5.4e-10
+  [   20 s] L2_V S=3: dimension 2548, lowest eigenvalue >= 8.70129e-09; errors: factorization 2.8e-12, assembly 1.2e-11, operator 1.8e-11, basis 2.7e-10
+L2_V: H_c >= 8.33467e-09 (1 - |Phi><Phi|); 9 blocks, largest 3640, dimensions with multiplicity add up to 4^8, largest total error 6.7e-10  [21 s]
+ok    L2_V with coupling ct1 moved until its lowest eigenvalue is 1.000e-08 | accepted
+  [    4 s] L2_H S=0: dimension 1430, lowest eigenvalue >= -inf; errors: factorization 0.0e+00, assembly 8.1e-11, operator 5.2e-11, basis 2.5e-10
+ok    sign of WB reversed in the matrices of L2_H | CERTIFICATE REJECTED: L2_H S=0 is not proved positive
+  [   11 s] L3_2D .... S=0 (1,): dimension 4881, lowest eigenvalue >= -inf; errors: factorization 0.0e+00, assembly 1.2e-13, operator 1.4e-16, basis 8.8e-12
+ok    sign of MH2D reversed in the matrices of L3_2D | CERTIFICATE REJECTED: L3_2D .... S=0 (1,) is not proved positive
+  [    7 s] L2_H S=1: dimension 3432, lowest eigenvalue >= 1.99924e-06; errors: factorization 5.8e-12, assembly 1.1e-10, operator 5.2e-11, basis 5.6e-10
+  [   11 s] L2_H S=2: dimension 3640, lowest eigenvalue >= 1.99933e-06; errors: factorization 6.3e-12, assembly 1.0e-10, operator 5.2e-11, basis 4.9e-10
+  [   12 s] L2_H S=3: dimension 2548, lowest eigenvalue >= 1.99963e-06; errors: factorization 4.5e-12, assembly 4.4e-11, operator 5.2e-11, basis 2.5e-10
+ok    block S=6 of L2_H left out | CERTIFICATE REJECTED: L2_H: the dimensions add up to 64184, not 4^8
+  [    8 s] L2_H S=1: dimension 3432, lowest eigenvalue >= 1.99924e-06; errors: factorization 5.8e-12, assembly 1.1e-10, operator 5.2e-11, basis 5.6e-10
+  [   14 s] L2_H S=2: dimension 3640, lowest eigenvalue >= 1.99933e-06; errors: factorization 6.3e-12, assembly 1.0e-10, operator 5.2e-11, basis 4.9e-10
+  [   16 s] L2_H S=3: dimension 2548, lowest eigenvalue >= 1.99963e-06; errors: factorization 4.5e-12, assembly 4.4e-11, operator 5.2e-11, basis 2.5e-10
+L2_H: H_c >= 1.99924e-06 (1 - |Phi><Phi|); 9 blocks, largest 3640, dimensions with multiplicity add up to 4^8, largest total error 7.4e-10  [17 s]
+ok    L2_H unchanged passes | accepted
+  [   14 s] L2_H S=1: dimension 3432, lowest eigenvalue >= 1.99924e-06; errors: factorization 5.8e-12, assembly 1.1e-10, operator 5.2e-11, basis 5.6e-10
+  [   22 s] L2_H S=2: dimension 3640, lowest eigenvalue >= 1.99933e-06; errors: factorization 6.3e-12, assembly 1.0e-10, operator 5.2e-11, basis 4.9e-10
+  [   24 s] L2_H S=3: dimension 2548, lowest eigenvalue >= 1.99963e-06; errors: factorization 4.5e-12, assembly 4.4e-11, operator 5.2e-11, basis 2.5e-10
+ok    basis: one vector left out | CERTIFICATE REJECTED: dimension of a sector
+  [   34 s] L2_H S=1: dimension 3432, lowest eigenvalue >= 1.99924e-06; errors: factorization 5.8e-12, assembly 1.1e-10, operator 5.2e-11, basis 5.6e-10
+  [   52 s] L2_H S=2: dimension 3640, lowest eigenvalue >= 1.99933e-06; errors: factorization 6.3e-12, assembly 1.0e-10, operator 5.2e-11, basis 4.9e-10
+  [   56 s] L2_H S=3: dimension 2548, lowest eigenvalue >= 1.99963e-06; errors: factorization 4.5e-12, assembly 4.4e-11, operator 5.2e-11, basis 2.5e-10
+ok    basis: one coefficient changed by 1e-5 | CERTIFICATE REJECTED: basis
+  [   15 s] L2_H S=1: dimension 3432, lowest eigenvalue >= 1.99924e-06; errors: factorization 5.8e-12, assembly 1.1e-10, operator 5.2e-11, basis 5.6e-10
+  [   22 s] L2_H S=2: dimension 3640, lowest eigenvalue >= 1.99933e-06; errors: factorization 6.3e-12, assembly 1.0e-10, operator 5.2e-11, basis 4.9e-10
+  [   23 s] L2_H S=3: dimension 2548, lowest eigenvalue >= 1.99963e-06; errors: factorization 4.5e-12, assembly 4.4e-11, operator 5.2e-11, basis 2.5e-10
+ok    basis: one vector used twice | CERTIFICATE REJECTED: overlapping blocks
+  [    7 s] L2_V S=0: dimension 1430, lowest eigenvalue >= -3.90730e-02; errors: factorization 2.0e-12, assembly 2.0e-11, operator 3.9e-02, basis 2.7e-10
+ok    one coefficient of the plaquette states changed by 4e-3 | CERTIFICATE REJECTED: L2_V S=0 is not proved positive
+ok    wrong reflection of L1 | CERTIFICATE REJECTED: L1: not of order two
+all tests as expected
+     1664.93 real      1615.31 user        17.30 sys

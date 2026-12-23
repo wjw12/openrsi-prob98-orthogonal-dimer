@@ -1,0 +1,34 @@
+unchanged: ACCEPTED [4, 4, 4]
+WS even under the reflection: CERTIFICATE REJECTED: the cluster operators do not add up to H
+WS without its rotation symmetry: ACCEPTED [4, 4, 4]
+WS without its reflection: CERTIFICATE REJECTED: the cluster operators do not add up to H
+WS: contradictory signs (product of the generators declared even): CERTIFICATE REJECTED: the operator vanishes by symmetry
+WS odd under the rotation instead: CERTIFICATE REJECTED: the cluster operators do not add up to H
+wall 0 reflected: CERTIFICATE REJECTED: the cluster operators do not add up to H
+wall 1 reflected: CERTIFICATE REJECTED: the cluster operators do not add up to H
+wall 2 reflected: CERTIFICATE REJECTED: the cluster operators do not add up to H
+wall 3 reflected: CERTIFICATE REJECTED: the cluster operators do not add up to H
+all walls with the in-plane dimers reversed: ACCEPTED [4, 4, 4]
+all walls reflected (only a sign of WS, must be accepted): ACCEPTED [4, 4, 4]
+one wall missing: CERTIFICATE REJECTED: the cluster operators do not add up to H
+WVT below missing in L1: CERTIFICATE REJECTED: the cluster operators do not add up to H
+WVT sign in L1: CERTIFICATE REJECTED: the cluster operators do not add up to H
+WVT outer dimer reversed in L2_V (a symmetry, must be accepted): ACCEPTED [4, 4, 4]
+WVT frame of the mirror image in L2_V: CERTIFICATE REJECTED: the cluster operators do not add up to H
+weight of L2_V changed: CERTIFICATE REJECTED: the cluster operators do not add up to H
+L2_V missing: CERTIFICATE REJECTED: the cluster operators do not add up to H
+weight of L2_H changed: CERTIFICATE REJECTED: the cluster operators do not add up to H
+L2_H missing: CERTIFICATE REJECTED: the cluster operators do not add up to H
+weight of L3_3D changed: CERTIFICATE REJECTED: the cluster operators do not add up to H
+L3_3D missing: CERTIFICATE REJECTED: the cluster operators do not add up to H
+weight of L3_2D changed: CERTIFICATE REJECTED: the cluster operators do not add up to H
+L3_2D missing: CERTIFICATE REJECTED: the cluster operators do not add up to H
+weight of L1 changed: CERTIFICATE REJECTED: the cluster operators do not add up to H
+L1 missing: CERTIFICATE REJECTED: the cluster operators do not add up to H
+--- reflections
+L2_V reflections: ACCEPTED None
+L2_H reflections: ACCEPTED None
+L3_3D reflections: ACCEPTED None
+L3_2D reflections: ACCEPTED None
+L1 reflections: ACCEPTED None
+L1 reflection with a wrong flip on the central dimer: CERTIFICATE REJECTED: L1: not a symmetry

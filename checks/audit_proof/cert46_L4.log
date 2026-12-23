@@ -1,0 +1,30 @@
+=== PHASE 46 EXACT DENSE BLOCK-CHOLESKY CERTIFIER (mode=L4) ===
+Checkpoint: phase46_3d_wv_best.bin | target delta = 5.000000e-05
+Loaded (g=0.630000, h=0.090000, ckpt_fc=-3.796546e-03, np=6782770)
+cv0=0.019103 alpha=0.022306 ct1=0.000030 ct2=-0.000050 wv=-0.007350 wq=-0.007350
+
+[L4_2D SuperRect4x6]
+  [FAIL] L4_kQ>=2_wv                dim=    1 lam_low=-3.6752e-03 err=0.00e+00 asym=0.00e+00
+  [FAIL] L4_kQ>=2_wq                dim=    1 lam_low=-3.6752e-03 err=0.00e+00 asym=0.00e+00
+  [FAIL] L4_kQ1_wv_S0               dim=  150 lam_low=-1.0000e+30 err=0.00e+00 asym=0.00e+00
+  [FAIL] L4_kQ1_wq_S0               dim=  150 lam_low=-1.0000e+30 err=0.00e+00 asym=0.00e+00
+  [FAIL] L4_kQ1_wv_S1               dim=  204 lam_low=-1.0000e+30 err=0.00e+00 asym=0.00e+00
+  [FAIL] L4_kQ1_wq_S1               dim=  204 lam_low=-1.0000e+30 err=0.00e+00 asym=0.00e+00
+  [FAIL] L4_kQ1_wv_S2               dim=   84 lam_low=-1.0000e+30 err=0.00e+00 asym=0.00e+00
+  [FAIL] L4_kQ1_wq_S2               dim=   84 lam_low=-1.0000e+30 err=0.00e+00 asym=0.00e+00
+  [FAIL] L4_kQ1_wv_S3               dim=   15 lam_low=-1.0000e+30 err=0.00e+00 asym=0.00e+00
+  [FAIL] L4_kQ1_wq_S3               dim=   15 lam_low=-1.0000e+30 err=0.00e+00 asym=0.00e+00
+  [FAIL] L4_kQ1_wv_S4               dim=    1 lam_low=-1.0000e+30 err=0.00e+00 asym=0.00e+00
+  [FAIL] L4_kQ1_wq_S4               dim=    1 lam_low=-1.0000e+30 err=0.00e+00 asym=0.00e+00
+  [FAIL] L4_kQ0_S0                  dim= 3012 lam_low=-1.0000e+30 err=0.00e+00 asym=1.08e-19
+  [FAIL] L4_kQ0_S1                  dim= 5409 lam_low=-1.0000e+30 err=0.00e+00 asym=8.13e-20
+  [FAIL] L4_kQ0_S2                  dim= 3415 lam_low=-1.0000e+30 err=0.00e+00 asym=8.13e-20
+  [FAIL] L4_kQ0_S3                  dim= 1154 lam_low=-1.0000e+30 err=0.00e+00 asym=5.42e-20
+  [FAIL] L4_kQ0_S4                  dim=  222 lam_low=-1.0000e+30 err=0.00e+00 asym=3.05e-20
+  [FAIL] L4_kQ0_S5                  dim=   23 lam_low=-1.0000e+30 err=0.00e+00 asym=1.36e-20
+  [FAIL] L4_kQ0_S6                  dim=    1 lam_low=-1.0000e+30 err=0.00e+00 asym=0.00e+00
+
+========================================================================
+SUMMARY (mode=L4): 0/19 blocks PASSED | global_min_lam_low = -1.0000e+30 | elapsed = 29.79s
+========================================================================
+VECLIB_MAXIMUM_THREADS=1 nice ./audit_proof/cert46_1thread  --only L4  29.03s user 0.20s system 97% cpu 29.937 total

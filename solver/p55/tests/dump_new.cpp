@@ -1,0 +1,11 @@
+// Random WVT and WS: matrices of the operators, products with random vectors in the clusters that contain them, and the gradient. Usage: dump_new <folder>. Run from prob98/.
+#include "problem.hpp"
+int main(int, char** a) { NT = 4; Setup S; S.build(false, false); Engine& E = S.E; const ParamSet& P = E.P; std::mt19937_64 r(11); std::normal_distribution<double> nd; std::string dir = a[1];
+    auto wr = [&](const std::string& f, const Vd& v) { std::ofstream o(dir + "/" + f, std::ios::binary); o.write((char*)v.data(), 8 * v.size()); };
+    Vd p(P.N, 0.0); const auto& V = P.V[S.WVT]; for (size_t i = V.diag[0]; i < P.N; ++i) p[i] = 0.1 * nd(r); P.project(p); Vd q = p; P.project(q); double e = 0, big = 0; for (size_t i = 0; i < P.N; ++i) e = std::max(e, std::abs(p[i] - q[i])), big = std::max(big, std::abs(p[i])); printf("projection applied twice: %.1e (largest parameter %.2f)\n", e, big);
+    const auto np = S.spT.npair; S.spT.npair.clear(); E.set_params(p); for (auto& o : E.ops) if (o.uv->sp == &S.spT) { Vd X(1 << 20, 0.0); for (int M = -5; M <= 5; ++M) { const Vi& st = S.spT.st[M + 5]; size_t n = st.size(); for (size_t i = 0; i < n; ++i) for (size_t j = 0; j < n; ++j) X[(size_t)st[i] * 1024 + st[j]] = -o.D[M + 5][i * n + j]; } wr("wvt.bin", X); }
+    S.spT.npair = np; E.set_params(p); wr("ws.bin", expand(P.F[S.WS], p, 256)); double v = 0; Acc A; E.init(A);
+    for (auto& s : E.sec) if (s.cl < 2) { Vd x(s.n), y(s.n); for (double& z : x) z = nd(r); E.apply(s, x.data(), y.data(), 1); v += dot(s.n, x.data(), y.data()); E.grad(s, x.data(), 1, 1.0, A); wr(s.name + ".x", x); wr(s.name + ".y", y); Vf xf(x.begin(), x.end()), yf(s.n); E.apply(s, xf.data(), yf.data(), 1); double d = 0; for (int i = 0; i < s.n; ++i) d = std::max(d, std::abs(yf[i] - y[i])); printf("%s n %d single precision %.1e\n", s.name.c_str(), s.n, d); }
+    Vd g = E.collect(A); printf("x.H.x %.12e gradient times parameters %.12e\n", v, dot(P.N, g.data(), p.data()));
+    Vd z(P.N, 0.0); for (size_t i = 0; i < P.N; ++i) z[i] = P.imet[i] > 0 && i >= V.diag[0] ? p[i] * p[i] / P.imet[i] : 0; double w = 0, u = 0; for (size_t i = 0; i < P.N; ++i) (i < (size_t)P.F[S.WS].off[0] ? w : u) += z[i]; printf("metric WVT %.10e WS %.10e\n", w, u);
+    save_p4(dir + "/new.bin", p, 0); }

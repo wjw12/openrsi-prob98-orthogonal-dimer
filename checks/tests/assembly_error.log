@@ -1,0 +1,6 @@
+ok    L2_V S=2, dimension 3640 | error 5.0e-16, claimed bound 2.7e-11, ratio 1.9e-05
+ok    L2_V S=6, dimension 104 | error 1.9e-17, claimed bound 2.2e-13, ratio 8.6e-05
+  [    94 s] L1 (-1, -1): matrices of the nine dimers ready
+ok    L1 Se=2 n=2 J=2 (-1, -1), dimension 11371 | error 6.8e-14, claimed bound 3.8e-09, ratio 1.8e-05
+all tests as expected
+      344.65 real       339.10 user         4.02 sys

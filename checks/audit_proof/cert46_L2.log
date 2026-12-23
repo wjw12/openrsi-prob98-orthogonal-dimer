@@ -1,0 +1,21 @@
+=== PHASE 46 EXACT DENSE BLOCK-CHOLESKY CERTIFIER (mode=L2) ===
+Checkpoint: phase46_3d_wv_best.bin | target delta = 5.000000e-05
+Loaded (g=0.630000, h=0.090000, ckpt_fc=-3.796546e-03, np=6782770)
+cv0=0.019103 alpha=0.022306 ct1=0.000030 ct2=-0.000050 wv=-0.007350 wq=-0.007350
+
+[L2_V Cube8_3D] ||H|Phi_D>|| = 6.513567e-19
+  [FAIL] L2_V_sec0                  dim= 3299 lam_low=-1.0000e+30 err=0.00e+00 asym=3.47e-18
+  [FAIL] L2_V_sec1                  dim= 3136 lam_low=-1.0000e+30 err=0.00e+00 asym=1.42e-18
+  [FAIL] L2_V_sec2                  dim= 3171 lam_low=-1.0000e+30 err=0.00e+00 asym=7.05e-19
+  [FAIL] L2_V_sec3                  dim= 3264 lam_low=-1.0000e+30 err=0.00e+00 asym=1.42e-18
+
+[L2_H Rect2x4] ||H|Phi_D>|| = 3.97e-18
+  [FAIL] L2_H_sec0                  dim= 3299 lam_low=-1.0000e+30 err=0.00e+00 asym=4.34e-18
+  [FAIL] L2_H_sec1                  dim= 3136 lam_low=-1.0000e+30 err=0.00e+00 asym=3.47e-18
+  [FAIL] L2_H_sec2                  dim= 3171 lam_low=-1.0000e+30 err=0.00e+00 asym=4.34e-18
+  [FAIL] L2_H_sec3                  dim= 3264 lam_low=-1.0000e+30 err=0.00e+00 asym=3.47e-18
+
+========================================================================
+SUMMARY (mode=L2): 0/8 blocks PASSED | global_min_lam_low = -1.0000e+30 | elapsed = 287.04s
+========================================================================
+VECLIB_MAXIMUM_THREADS=1 nice ./audit_proof/cert46_1thread  --only L2  282.81s user 0.72s system 98% cpu 4:47.06 total

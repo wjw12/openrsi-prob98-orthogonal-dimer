@@ -1,0 +1,63 @@
+p55/run4/x_t0.9900.bin at t = 0.99000, (g, h) = (0.62370, 0.08910): phi = 1.9872e-05, |g| = 1.38e-03, t_low = 0.95129
+dphi/dg = 2.2723e-02, dphi/dh = 9.2804e-03; estimate of the largest scale 0.98390; estimated boundary at h = 0, 0.045, 0.09: g = 0.6560, 0.6376, 0.6193
+  L1    share of phi  42.9%  lowest -1.914e-03
+  L2V   share of phi  40.3%  lowest -1.583e-03
+  L2H   share of phi  13.8%  lowest -1.141e-03
+  L32D  share of phi   0.4%  lowest -1.134e-04
+  L33D  share of phi   2.6%  lowest -2.454e-04
+L2V            share  40.3%  74 states below the shift
+    -1.583e-03  J(J+1) 0.00  triplets 6.87  S_A.S_B -1.97  sum of T.T on vertical bonds -3.12
+    -1.374e-03  J(J+1) 2.00  triplets 6.94  S_A.S_B -1.22  sum of T.T on vertical bonds -2.80
+    -1.173e-03  J(J+1) 2.00  triplets 6.28  S_A.S_B -0.92  sum of T.T on vertical bonds -2.35
+L1:S2          share  35.2%  34 states below the shift
+    -1.914e-03  J(J+1) 2.00  triplets in the layer 7.28  P_T(centre) 0.83  T0.T(neighbours) -2.73  T0.T(diagonal) +1.81  T0.T(vertical) -1.39
+    -1.826e-03  J(J+1) 6.00  triplets in the layer 7.15  P_T(centre) 0.78  T0.T(neighbours) -2.70  T0.T(diagonal) +1.26  T0.T(vertical) -1.26
+    -1.356e-03  J(J+1) 6.00  triplets in the layer 6.33  P_T(centre) 0.80  T0.T(neighbours) -2.47  T0.T(diagonal) +1.03  T0.T(vertical) -1.29
+L2H            share  13.8%  98 states below the shift
+    -1.141e-03  J(J+1) 2.00  triplets 6.04  S_A.S_B -1.00
+    -1.002e-03  J(J+1) 0.00  triplets 6.17  S_A.S_B -1.09
+    -9.825e-04  J(J+1) 2.00  triplets 6.45  S_A.S_B -0.87
+L1:S0          share   7.7%  27 states below the shift
+    -7.704e-04  J(J+1) 0.00  triplets in the layer 5.54  P_T(centre) 0.57  T0.T(neighbours) -1.51  T0.T(diagonal) +0.37  T0.T(vertical) +0.00
+    -7.669e-04  J(J+1) 2.00  triplets in the layer 5.60  P_T(centre) 0.55  T0.T(neighbours) -1.50  T0.T(diagonal) +0.27  T0.T(vertical) +0.00
+    -6.677e-04  J(J+1) 0.00  triplets in the layer 6.31  P_T(centre) 0.48  T0.T(neighbours) -1.49  T0.T(diagonal) +0.52  T0.T(vertical) +0.00
+L33D:PPPP      share   1.1%  99 states below the shift
+    -2.454e-04  J(J+1) 0.00  [0: triplets 3.34 dimer 0.02 S0/1/2 0.36/0.47/0.17] [1: triplets 3.34 dimer 0.02 S0/1/2 0.36/0.47/0.17] [2: triplets 3.34 dimer 0.02 S0/1/2 0.36/0.47/0.17] [3: triplets 3.34 dimer 0.02 S0/1/2 0.36/0.47/0.17]  S.S 01 -0.61 02 -1.24 03 -0.13 12 -0.13 13 -1.24 23 -0.61
+    -2.009e-04  J(J+1) 2.00  [0: triplets 3.34 dimer 0.01 S0/1/2 0.32/0.50/0.18] [1: triplets 3.34 dimer 0.01 S0/1/2 0.32/0.50/0.18] [2: triplets 3.34 dimer 0.01 S0/1/2 0.32/0.50/0.18] [3: triplets 3.34 dimer 0.01 S0/1/2 0.32/0.50/0.18]  S.S 01 -0.58 02 -0.84 03 -0.17 12 -0.17 13 -0.84 23 -0.58
+    -1.932e-04  J(J+1) 0.00  [0: triplets 3.13 dimer 0.01 S0/1/2 0.30/0.59/0.11] [1: triplets 3.13 dimer 0.01 S0/1/2 0.30/0.59/0.11] [2: triplets 3.13 dimer 0.01 S0/1/2 0.30/0.59/0.11] [3: triplets 3.13 dimer 0.01 S0/1/2 0.30/0.59/0.11]  S.S 01 -0.64 02 -0.95 03 -0.24 12 -0.24 13 -0.95 23 -0.64
+L33D:PPP1      share   0.6%  82 states below the shift
+    -2.005e-04  J(J+1) 0.00  [0: triplets 3.29 dimer 0.01 S0/1/2 0.35/0.49/0.16] [1: triplets 1.67 dimer 0.42 S0/1/2 0.74/0.23/0.03] [2: triplets 3.32 dimer 0.01 S0/1/2 0.39/0.47/0.15]  S.S 01 -0.38 02 -1.56 12 -0.25
+    -1.634e-04  J(J+1) 0.00  [0: triplets 3.27 dimer 0.01 S0/1/2 0.32/0.50/0.18] [1: triplets 2.84 dimer 0.01 S0/1/2 0.53/0.45/0.02] [2: triplets 3.31 dimer 0.02 S0/1/2 0.40/0.45/0.15]  S.S 01 -0.64 02 -1.45 12 -0.36
+    -1.604e-04  J(J+1) 2.00  [0: triplets 3.30 dimer 0.01 S0/1/2 0.32/0.51/0.17] [1: triplets 2.46 dimer 0.12 S0/1/2 0.25/0.65/0.09] [2: triplets 3.34 dimer 0.01 S0/1/2 0.32/0.51/0.17]  S.S 01 -0.42 02 -1.47 12 -0.10
+L33D:P1P1      share   0.3%  31 states below the shift
+    -2.268e-04  J(J+1) 0.00  [0: triplets 3.32 dimer 0.00 S0/1/2 0.33/0.46/0.21] [2: triplets 3.32 dimer 0.00 S0/1/2 0.33/0.46/0.21]  S.S 02 -2.19
+    -1.541e-04  J(J+1) -0.00  [0: triplets 2.85 dimer 0.00 S0/1/2 0.24/0.76/0.00] [2: triplets 2.85 dimer 0.00 S0/1/2 0.24/0.76/0.00]  S.S 02 -1.53
+    -1.243e-04  J(J+1) 0.00  [0: triplets 2.64 dimer 0.02 S0/1/2 0.43/0.57/0.00] [2: triplets 2.64 dimer 0.02 S0/1/2 0.43/0.57/0.00]  S.S 02 -1.15
+L33D:PPP2      share   0.2%  46 states below the shift
+    -1.158e-04  J(J+1) 2.00  [0: triplets 3.21 dimer 0.01 S0/1/2 0.30/0.51/0.19] [1: triplets 3.35 dimer 0.00 S0/1/2 0.34/0.62/0.04] [2: triplets 3.27 dimer 0.01 S0/1/2 0.19/0.52/0.30]  S.S 01 -0.89 02 -1.15 12 -0.19
+    -1.136e-04  J(J+1) 0.00  [0: triplets 3.31 dimer 0.01 S0/1/2 0.31/0.51/0.18] [1: triplets 3.36 dimer 0.01 S0/1/2 0.49/0.47/0.04] [2: triplets 3.37 dimer 0.01 S0/1/2 0.37/0.47/0.16]  S.S 01 -0.69 02 -1.42 12 -0.50
+    -1.100e-04  J(J+1) 2.00  [0: triplets 3.19 dimer 0.01 S0/1/2 0.29/0.52/0.19] [1: triplets 3.01 dimer 0.00 S0/1/2 0.09/0.71/0.19] [2: triplets 3.25 dimer 0.01 S0/1/2 0.29/0.51/0.20]  S.S 01 -0.55 02 -1.52 12 -0.44
+L32D:PPPP      share   0.1%  68 states below the shift
+    -1.029e-04  J(J+1) 0.01  [0: triplets 3.11 dimer 0.02 S0/1/2 0.40/0.53/0.07] [1: triplets 3.11 dimer 0.02 S0/1/2 0.40/0.54/0.07] [2: triplets 3.12 dimer 0.02 S0/1/2 0.40/0.54/0.07] [3: triplets 3.11 dimer 0.03 S0/1/2 0.40/0.53/0.07]  S.S 01 -0.66 02 -0.66 03 -0.16 12 -0.16 13 -0.65 23 -0.66
+    -9.975e-05  J(J+1) 0.01  [0: triplets 3.09 dimer 0.01 S0/1/2 0.28/0.60/0.12] [1: triplets 3.09 dimer 0.01 S0/1/2 0.28/0.60/0.12] [2: triplets 3.09 dimer 0.01 S0/1/2 0.28/0.60/0.12] [3: triplets 3.09 dimer 0.01 S0/1/2 0.28/0.60/0.12]  S.S 01 -0.78 02 -0.78 03 -0.34 12 -0.34 13 -0.78 23 -0.78
+    -9.777e-05  J(J+1) 2.01  [0: triplets 3.11 dimer 0.01 S0/1/2 0.30/0.58/0.12] [1: triplets 3.11 dimer 0.01 S0/1/2 0.30/0.58/0.12] [2: triplets 3.11 dimer 0.01 S0/1/2 0.29/0.58/0.12] [3: triplets 3.11 dimer 0.01 S0/1/2 0.29/0.58/0.12]  S.S 01 -0.63 02 -0.63 03 -0.13 12 -0.13 13 -0.63 23 -0.63
+L32D:PPP1      share   0.1%  77 states below the shift
+    -9.204e-05  J(J+1) 2.00  [0: triplets 2.95 dimer 0.01 S0/1/2 0.23/0.62/0.16] [1: triplets 3.05 dimer 0.00 S0/1/2 0.11/0.66/0.23] [2: triplets 2.78 dimer 0.01 S0/1/2 0.23/0.74/0.03]  S.S 01 -0.87 02 -1.36
+    -8.982e-05  J(J+1) 0.01  [0: triplets 2.93 dimer 0.02 S0/1/2 0.26/0.58/0.16] [1: triplets 3.34 dimer 0.01 S0/1/2 0.46/0.54/0.01] [2: triplets 2.78 dimer 0.01 S0/1/2 0.33/0.65/0.03]  S.S 01 -0.90 02 -1.23 12 -0.21
+    -8.116e-05  J(J+1) 2.00  [0: triplets 2.97 dimer 0.01 S0/1/2 0.28/0.60/0.12] [1: triplets 3.13 dimer 0.01 S0/1/2 0.39/0.56/0.04] [2: triplets 3.07 dimer 0.01 S0/1/2 0.13/0.67/0.20]  S.S 01 -1.06 02 -0.89
+L33D:PP11      share   0.1%  18 states below the shift
+    -1.581e-04  J(J+1) -0.00  [0: triplets 2.74 dimer 0.07 S0/1/2 0.43/0.54/0.03] [1: triplets 2.74 dimer 0.07 S0/1/2 0.43/0.54/0.03]  S.S 01 -1.26
+    -1.184e-04  J(J+1) -0.00  [0: triplets 2.79 dimer 0.07 S0/1/2 0.35/0.63/0.02] [1: triplets 2.79 dimer 0.07 S0/1/2 0.35/0.63/0.02]  S.S 01 -1.37
+    -1.067e-04  J(J+1) 0.00  [0: triplets 2.73 dimer 0.09 S0/1/2 0.46/0.53/0.01] [1: triplets 2.73 dimer 0.09 S0/1/2 0.46/0.53/0.01]  S.S 01 -1.13
+L33D:P1P2      share   0.1%  20 states below the shift
+    -1.785e-04  J(J+1) 0.00  [0: triplets 3.26 dimer 0.00 S0/1/2 0.32/0.45/0.23] [2: triplets 3.26 dimer 0.00 S0/1/2 0.32/0.45/0.23]  S.S 02 -2.28
+    -1.043e-04  J(J+1) 0.00  [0: triplets 2.86 dimer 0.01 S0/1/2 0.25/0.75/0.00] [2: triplets 2.81 dimer 0.00 S0/1/2 0.25/0.75/0.00]  S.S 02 -1.50
+    -8.028e-05  J(J+1) 6.00  [0: triplets 3.28 dimer 0.00 S0/1/2 0.18/0.48/0.34] [2: triplets 3.29 dimer 0.00 S0/1/2 0.13/0.47/0.40]  S.S 02 -0.16
+L33D:PP12      share   0.1%  20 states below the shift
+    -1.545e-04  J(J+1) 0.00  [0: triplets 2.96 dimer 0.03 S0/1/2 0.37/0.59/0.04] [1: triplets 3.10 dimer 0.00 S0/1/2 0.37/0.59/0.04]  S.S 01 -1.44
+    -1.134e-04  J(J+1) -0.00  [0: triplets 2.64 dimer 0.06 S0/1/2 0.32/0.68/0.00] [1: triplets 2.91 dimer 0.00 S0/1/2 0.32/0.68/0.00]  S.S 01 -1.36
+    -1.063e-04  J(J+1) 0.00  [0: triplets 2.59 dimer 0.12 S0/1/2 0.41/0.53/0.06] [1: triplets 3.27 dimer 0.00 S0/1/2 0.41/0.53/0.06]  S.S 01 -1.42
+L32D:PP11      share   0.1%  42 states below the shift
+    -8.714e-05  J(J+1) 0.00  [0: triplets 2.94 dimer 0.02 S0/1/2 0.30/0.62/0.09] [1: triplets 2.88 dimer 0.03 S0/1/2 0.30/0.62/0.09]  S.S 01 -1.76
+    -8.307e-05  J(J+1) 0.00  [0: triplets 2.87 dimer 0.06 S0/1/2 0.43/0.53/0.04] [1: triplets 2.67 dimer 0.08 S0/1/2 0.43/0.53/0.04]  S.S 01 -1.27
+    -7.678e-05  J(J+1) 2.00  [0: triplets 3.03 dimer 0.00 S0/1/2 0.10/0.68/0.23] [1: triplets 3.02 dimer 0.01 S0/1/2 0.11/0.67/0.22]  S.S 01 -1.70

@@ -1,0 +1,20 @@
+commutator with reflections [np.float64(1.021405182655144e-14), np.float64(2.0325408023325053e-13)] |Hv| 4.021760619579588
+   basis (43758, 3029) orthonormality 1.2656542480726785e-14 25.0 s
+      asymmetry of the block 6.765421556309548e-16
+L1 n,Se,J,chi = 0,0,1,1,1 dim 3029 lowest [2.24137607e-05 3.01560314e-05 3.28530858e-05] 57.5 s
+commutator with reflections [np.float64(1.1546319456101628e-14), np.float64(1.9345636204093353e-13)] |Hv| 3.9770587811828886
+   basis (31824, 3315) orthonormality 9.658940314238862e-15 13.7 s
+      asymmetry of the block 6.38378239159465e-16
+L1 n,Se,J,chi = 0,0,2,1,1 dim 3315 lowest [2.14471307e-05 1.00821889e-03 3.63280188e-03] 51.4 s
+commutator with reflections [np.float64(5.551115123125783e-15), np.float64(1.3655743202889425e-13)] |Hv| 4.6719985110716165
+   basis (12615, 2183) orthonormality 7.105427357601002e-15 9.0 s
+      asymmetry of the block 9.992007221626409e-16
+L1 n,Se,J,chi = 2,2,6,1,1 dim 2183 lowest [0.05696791 0.06374965 0.06876936] 20.9 s
+commutator with reflections [np.float64(1.2434497875801753e-14), np.float64(2.240430063693566e-13)] |Hv| 4.017544329816769
+   basis (199784, 3315) orthonormality 2.5757174171303632e-14 17.1 s
+      asymmetry of the block 8.465450562766819e-16
+L1 n,Se,J,chi = 2,2,0,1,1 dim 3315 lowest [0.00024536 0.00400223 0.01143017] 332.0 s
+commutator with reflections [np.float64(1.1102230246251565e-14), np.float64(2.0367041386748497e-13)] |Hv| 4.18335250246764
+   basis (43758, 3029) orthonormality 1.2656542480726785e-14 5.5 s
+      asymmetry of the block 9.922618282587337e-16
+L1 n,Se,J,chi = 2,0,1,1,1 dim 3029 lowest [0.02996966 0.03098124 0.03155794] 30.7 s

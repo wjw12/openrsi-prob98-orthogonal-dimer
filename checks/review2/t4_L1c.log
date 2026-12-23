@@ -1,0 +1,6 @@
+n=0 Se=0 J=0 chi=(-1, -1): states 48620, dimension 1247, commutators with the reflections 1e-14 2e-13 (|Hv| 3.6), 4 s
+    lowest [-2.13690678e-16  1.39513084e-05  1.58039266e-05  2.22630128e-05] largest 1.24820; asymmetry 5e-16, leaves the space 1e-15; 15 + 0 s
+n=0 Se=0 J=0 chi=(1, -1): states 48620, dimension 1177, commutators with the reflections 1e-14 2e-13 (|Hv| 3.6), 4 s
+    lowest [0.00012564 0.00033196 0.00107908 0.00265267] largest 1.21198; asymmetry 5e-16, leaves the space 2e-15; 14 + 0 s
+n=0 Se=0 J=0 chi=(-1, 1): states 48620, dimension 1247, commutators with the reflections 1e-14 2e-13 (|Hv| 3.6), 4 s
+    lowest [1.31140084e-05 1.43901560e-05 2.40454071e-05 3.65634371e-04] largest 1.23911; asymmetry 1e-15, leaves the space 2e-15; 15 + 0 s

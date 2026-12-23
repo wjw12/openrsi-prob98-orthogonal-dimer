@@ -1,0 +1,23 @@
+  [     1 s] L1 (1, 1): matrices of the nine dimers ready
+  [     1 s] L1 (1, -1): matrices of the nine dimers ready
+  [     1 s] L1 (-1, 1): matrices of the nine dimers ready
+  [   114 s] L1 (-1, -1): matrices of the nine dimers ready
+   own eigenvalue of Phi -2.1369067818457192e-16
+L1 Se=0 n=0 J=0 (-1, -1) dim 1247 1247 lowest 1.395130836908067e-05 1.3951308382411352e-05 largest difference in the spectrum 1.3330682450919326e-14 claimed error 4.0e-09
+L1 Se=0 n=0 J=7 (-1, -1) dim 31 31 lowest 0.5793854050819361 0.5793854050819365 largest difference in the spectrum 5.329070518200751e-15 claimed error 6.6e-12
+L1 Se=0 n=0 J=8 (-1, -1) dim 4 4 lowest 0.8263861928090268 0.8263861928090236 largest difference in the spectrum 3.219646771412954e-15 claimed error 1.8e-12
+L1 Se=1 n=1 J=7 (-1, -1) dim 200 200 lowest 0.25007654048536443 0.25007654048536887 largest difference in the spectrum 6.217248937900877e-15 claimed error 5.7e-11
+L1 Se=1 n=1 J=8 (-1, -1) dim 35 35 lowest 0.5876314546084977 0.5876314546084984 largest difference in the spectrum 4.884981308350689e-15 claimed error 1.7e-11
+L1 Se=1 n=1 J=9 (-1, -1) dim 4 4 lowest 0.8230249504075717 0.8230249504075684 largest difference in the spectrum 3.3306690738754696e-15 claimed error 2.3e-12
+L1 Se=0 n=2 J=2 (-1, -1) dim 3329 3329 lowest 0.015684739673086822 0.015684739673097674 largest difference in the spectrum 1.128958038165706e-14 claimed error 8.5e-09
+L1 Se=0 n=2 J=7 (-1, -1) dim 31 31 lowest 0.582143255605057 0.5821432556050583 largest difference in the spectrum 5.218048215738236e-15 claimed error 6.7e-12
+L1 Se=0 n=2 J=8 (-1, -1) dim 4 4 lowest 0.8049822702623866 0.8049822702623833 largest difference in the spectrum 3.219646771412954e-15 claimed error 1.8e-12
+L1 Se=1 n=2 J=7 (-1, -1) dim 200 200 lowest 0.2547664587097922 0.2547664587097944 largest difference in the spectrum 5.329070518200751e-15 claimed error 5.8e-11
+L1 Se=1 n=2 J=8 (-1, -1) dim 35 35 lowest 0.5886061731826291 0.5886061731826302 largest difference in the spectrum 5.10702591327572e-15 claimed error 1.7e-11
+L1 Se=1 n=2 J=9 (-1, -1) dim 4 4 lowest 0.8121762324565024 0.812176232456499 largest difference in the spectrum 3.4416913763379853e-15 claimed error 2.3e-12
+L1 Se=2 n=2 J=2 (-1, -1) dim 11371 11371 lowest 9.345307047412946e-06 9.345307057501744e-06 largest difference in the spectrum 1.1546319456101628e-14 claimed error 1.5e-08
+L1 Se=2 n=2 J=3 (-1, -1) dim 10673 10673 lowest 1.1313824391003211e-05 1.131382440197636e-05 largest difference in the spectrum 1.354472090042691e-14 claimed error 1.6e-08
+L1 Se=2 n=2 J=7 (-1, -1) dim 749 749 lowest 0.0825590652109372 0.0825590652109386 largest difference in the spectrum 8.43769498715119e-15 claimed error 3.9e-10
+L1 Se=2 n=2 J=8 (-1, -1) dim 200 200 lowest 0.24325871988468006 0.24325871988468345 largest difference in the spectrum 5.10702591327572e-15 claimed error 6.7e-11
+L1 Se=2 n=2 J=9 (-1, -1) dim 35 35 lowest 0.5947429067479911 0.5947429067479921 largest difference in the spectrum 5.10702591327572e-15 claimed error 2.3e-11
+L1 Se=2 n=2 J=10 (-1, -1) dim 4 4 lowest 0.819352675512147 0.8193526755121439 largest difference in the spectrum 3.1086244689504383e-15 claimed error 2.8e-12

@@ -1,0 +1,4 @@
+commutator with reflections [np.float64(1.199040866595169e-14), np.float64(2.0766721675613553e-13)] |Hv| 4.349524702787517
+   basis (151334, 11371) orthonormality 2.6423307986078726e-14 107.8 s
+      asymmetry of the block 9.853229343548264e-16
+L1 n,Se,J,chi = 2,2,2,-1,-1 dim 11371 lowest [4.77377024e-07 2.81721625e-05 1.07680258e-04] 1232.9 s

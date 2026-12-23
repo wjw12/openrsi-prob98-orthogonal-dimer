@@ -1,0 +1,153 @@
+turn convention [np.float64(0.0), np.float64(1.2434497875801753e-14), np.float64(1.5182299861749016e-14), np.float64(1.3988810110276972e-14)]
+L3_3D S 1 commutator with reflections [np.float64(1.0096090630185017e-14), np.float64(6.938893903907228e-18)]
+   basis (53760, 5181) orthonormality 1.4432899320127035e-15 0.3 s
+      asymmetry of the block 1.3010426069826053e-18
+   L3_3D S 1 [1, -1] dim 5181 lowest [3.17648525e-05 3.55312576e-05 4.31075187e-05] 28.7 s
+L3_3D S 1 commutator with reflections [np.float64(1.0096090630185017e-14), np.float64(6.938893903907228e-18)]
+   basis (53760, 5181) orthonormality 1.4432899320127035e-15 0.3 s
+      asymmetry of the block 9.75781955236954e-19
+   L3_3D S 1 [-1, 1] dim 5181 lowest [1.34469531e-05 2.34404543e-05 2.69814131e-05] 28.8 s
+L3_3D S 1 commutator with reflections [np.float64(1.0096090630185017e-14), np.float64(6.938893903907228e-18)]
+   basis (53760, 5181) orthonormality 1.4432899320127035e-15 0.3 s
+      asymmetry of the block 7.047314121155779e-19
+   L3_3D S 1 [-1, -1] dim 5181 lowest [3.26982808e-05 4.04911978e-05 4.40661128e-05] 28.7 s
+L3_3D S 2 commutator with reflections [np.float64(8.99714330815371e-15), np.float64(6.071532165918825e-18)]
+   basis (33156, 4514) orthonormality 1.5543122344752192e-15 0.3 s
+      asymmetry of the block 7.589415207398531e-19
+   L3_3D S 2 [1, -1] dim 4514 lowest [3.73764198e-05 3.85909068e-05 4.61963016e-05] 15.6 s
+L3_3D S 2 commutator with reflections [np.float64(8.99714330815371e-15), np.float64(6.071532165918825e-18)]
+   basis (33156, 4514) orthonormality 1.5543122344752192e-15 0.2 s
+      asymmetry of the block 5.963111948670274e-19
+   L3_3D S 2 [-1, 1] dim 4514 lowest [2.45149776e-05 3.09618040e-05 3.39303958e-05] 16.4 s
+L3_3D S 2 commutator with reflections [np.float64(8.99714330815371e-15), np.float64(6.071532165918825e-18)]
+   basis (33156, 4514) orthonormality 1.5543122344752192e-15 0.2 s
+      asymmetry of the block 5.963111948670274e-19
+   L3_3D S 2 [-1, -1] dim 4514 lowest [3.37985113e-05 4.42252421e-05 4.72656186e-05] 15.3 s
+L3_3D S 4 commutator with reflections [np.float64(5.974821332133118e-15), np.float64(3.469446951953614e-18)]
+   basis (4955, 979) orthonormality 1.5543122344752192e-15 0.1 s
+      asymmetry of the block 7.047314121155779e-19
+   L3_3D S 4 [1, 1] dim 979 lowest [1.49895381e-05 3.67058353e-05 3.99699503e-05] 0.2 s
+L3_3D S 4 commutator with reflections [np.float64(5.974821332133118e-15), np.float64(3.469446951953614e-18)]
+   basis (4955, 932) orthonormality 1.5543122344752192e-15 0.1 s
+      asymmetry of the block 7.047314121155779e-19
+   L3_3D S 4 [1, -1] dim 932 lowest [6.20718686e-05 8.58175424e-05 1.23715931e-04] 0.2 s
+L3_3D S 4 commutator with reflections [np.float64(5.974821332133118e-15), np.float64(3.469446951953614e-18)]
+   basis (4955, 932) orthonormality 1.5543122344752192e-15 0.0 s
+      asymmetry of the block 7.047314121155779e-19
+   L3_3D S 4 [-1, 1] dim 932 lowest [5.02707065e-05 5.43296419e-05 6.50946913e-05] 0.1 s
+L3_3D S 4 commutator with reflections [np.float64(5.974821332133118e-15), np.float64(3.469446951953614e-18)]
+   basis (4955, 932) orthonormality 1.5543122344752192e-15 0.1 s
+      asymmetry of the block 7.047314121155779e-19
+   L3_3D S 4 [-1, -1] dim 932 lowest [8.37415498e-05 1.05365058e-04 1.11334724e-04] 0.2 s
+L3_3D S 5 commutator with reflections [np.float64(5.752343046339092e-15), np.float64(1.734723475976807e-18)]
+   basis (1180, 239) orthonormality 1.1102230246251565e-15 0.0 s
+      asymmetry of the block 4.336808689942018e-19
+   L3_3D S 5 [1, 1] dim 239 lowest [0.00014327 0.00016151 0.00018073] 0.0 s
+L3_3D S 5 commutator with reflections [np.float64(5.752343046339092e-15), np.float64(1.734723475976807e-18)]
+   basis (1180, 249) orthonormality 1.1102230246251565e-15 0.0 s
+      asymmetry of the block 6.505213034913027e-19
+   L3_3D S 5 [1, -1] dim 249 lowest [0.00017696 0.00022908 0.0002478 ] 0.0 s
+L3_3D S 5 commutator with reflections [np.float64(5.752343046339092e-15), np.float64(1.734723475976807e-18)]
+   basis (1180, 249) orthonormality 1.1102230246251565e-15 0.0 s
+      asymmetry of the block 3.7947076036992655e-19
+   L3_3D S 5 [-1, 1] dim 249 lowest [0.0001083  0.00012325 0.0001446 ] 0.0 s
+L3_3D S 5 commutator with reflections [np.float64(5.752343046339092e-15), np.float64(1.734723475976807e-18)]
+   basis (1180, 249) orthonormality 1.1102230246251565e-15 0.0 s
+      asymmetry of the block 6.505213034913027e-19
+   L3_3D S 5 [-1, -1] dim 249 lowest [0.00010766 0.00018171 0.00021527] 0.0 s
+L3_3D S 6 commutator with reflections [np.float64(5.100954381109801e-15), np.float64(3.469446951953614e-18)]
+   basis (194, 51) orthonormality 4.440892098500626e-16 0.0 s
+      asymmetry of the block 5.022905377218001e-19
+   L3_3D S 6 [1, 1] dim 51 lowest [0.0001955  0.00041752 0.00074285] 0.0 s
+L3_3D S 6 commutator with reflections [np.float64(5.100954381109801e-15), np.float64(3.469446951953614e-18)]
+   basis (194, 41) orthonormality 4.440892098500626e-16 0.0 s
+      asymmetry of the block 2.0328790734103208e-19
+   L3_3D S 6 [1, -1] dim 41 lowest [0.0007646  0.00096476 0.00166704] 0.0 s
+L3_3D S 6 commutator with reflections [np.float64(5.100954381109801e-15), np.float64(3.469446951953614e-18)]
+   basis (194, 41) orthonormality 3.3306690738754696e-16 0.0 s
+      asymmetry of the block 2.676624113323589e-19
+   L3_3D S 6 [-1, 1] dim 41 lowest [0.00027244 0.00077467 0.00088403] 0.0 s
+L3_3D S 6 commutator with reflections [np.float64(5.100954381109801e-15), np.float64(3.469446951953614e-18)]
+   basis (194, 41) orthonormality 4.440892098500626e-16 0.0 s
+      asymmetry of the block 2.710505431213761e-19
+   L3_3D S 6 [-1, -1] dim 41 lowest [0.00042721 0.00082883 0.00092428] 0.1 s
+L3_3D S 7 commutator with reflections [np.float64(8.673617379884035e-19), np.float64(4.336808689942018e-19)]
+   basis (20, 4) orthonormality 0.0 0.0 s
+      asymmetry of the block 0.0
+   L3_3D S 7 [1, 1] dim 4 lowest [0.00203428 0.00269345 0.00357149] 0.0 s
+L3_3D S 7 commutator with reflections [np.float64(8.673617379884035e-19), np.float64(4.336808689942018e-19)]
+   basis (20, 5) orthonormality 0.0 0.0 s
+      asymmetry of the block 0.0
+   L3_3D S 7 [1, -1] dim 5 lowest [0.00231821 0.00269746 0.00396903] 0.0 s
+L3_3D S 7 commutator with reflections [np.float64(8.673617379884035e-19), np.float64(4.336808689942018e-19)]
+   basis (20, 5) orthonormality 0.0 0.0 s
+      asymmetry of the block 1.0842021724855044e-19
+   L3_3D S 7 [-1, 1] dim 5 lowest [0.00203414 0.00257132 0.00339453] 0.0 s
+L3_3D S 7 commutator with reflections [np.float64(8.673617379884035e-19), np.float64(4.336808689942018e-19)]
+   basis (20, 5) orthonormality 2.220446049250313e-16 0.0 s
+      asymmetry of the block 5.421010862427522e-20
+   L3_3D S 7 [-1, -1] dim 5 lowest [0.00215456 0.00275276 0.00351382] 0.0 s
+L3_3D S 8 commutator with reflections [np.float64(0.0), np.float64(0.0)]
+   basis (1, 1) orthonormality 0.0 0.0 s
+      asymmetry of the block 0.0
+   L3_3D S 8 [1, 1] dim 1 lowest [0.00390066] 0.0 s
+L3_3D S 8 commutator with reflections [np.float64(0.0), np.float64(0.0)]
+   empty sector L3_3D 8 [1, -1] need at least one array to concatenate
+L3_3D S 8 commutator with reflections [np.float64(0.0), np.float64(0.0)]
+   empty sector L3_3D 8 [-1, 1] need at least one array to concatenate
+L3_3D S 8 commutator with reflections [np.float64(0.0), np.float64(0.0)]
+   empty sector L3_3D 8 [-1, -1] need at least one array to concatenate
+L3_2D S 5 commutator with reflections [np.float64(8.673617379884035e-19)]
+   basis (1180, 488) orthonormality 8.881784197001252e-16 0.1 s
+      asymmetry of the block 7.115076756936123e-20
+   L3_2D S 5 [1] dim 488 lowest [8.73330650e-05 1.00009347e-04 1.29519551e-04] 0.1 s
+L3_2D S 5 commutator with reflections [np.float64(8.673617379884035e-19)]
+   basis (1180, 498) orthonormality 8.881784197001252e-16 0.0 s
+      asymmetry of the block 7.115076756936123e-20
+   L3_2D S 5 [-1] dim 498 lowest [0.00010408 0.00010408 0.00014035] 0.1 s
+L3_2D S 6 commutator with reflections [np.float64(2.168404344971009e-19)]
+   basis (194, 92) orthonormality 7.771561172376096e-16 0.1 s
+      asymmetry of the block 6.352747104407253e-20
+   L3_2D S 6 [1] dim 92 lowest [0.00018082 0.00019408 0.00025402] 0.1 s
+L3_2D S 6 commutator with reflections [np.float64(2.168404344971009e-19)]
+   basis (194, 82) orthonormality 7.771561172376096e-16 0.0 s
+      asymmetry of the block 6.352747104407253e-20
+   L3_2D S 6 [-1] dim 82 lowest [0.00023305 0.00023305 0.00028197] 0.0 s
+L3_2D S 7 commutator with reflections [np.float64(5.421010862427522e-20)]
+   basis (20, 9) orthonormality 2.220446049250313e-16 0.0 s
+      asymmetry of the block 3.3881317890172014e-21
+   L3_2D S 7 [1] dim 9 lowest [0.00033303 0.0004509  0.0004685 ] 0.0 s
+L3_2D S 7 commutator with reflections [np.float64(5.421010862427522e-20)]
+   basis (20, 10) orthonormality 2.220446049250313e-16 0.0 s
+      asymmetry of the block 6.776263578034403e-21
+   L3_2D S 7 [-1] dim 10 lowest [0.00039936 0.00039936 0.00048354] 0.0 s
+L3_2D S 8 commutator with reflections [np.float64(0.0)]
+   basis (1, 1) orthonormality 0.0 0.0 s
+      asymmetry of the block 0.0
+   L3_2D S 8 [1] dim 1 lowest [0.00056495] 0.0 s
+L3_2D S 8 commutator with reflections [np.float64(0.0)]
+   empty sector L3_2D 8 [-1] need at least one array to concatenate
+L3_2D S 3 commutator with reflections [np.float64(4.817435513004842e-15)]
+   basis (14980, 4989) orthonormality 1.3322676295501878e-15 0.2 s
+      asymmetry of the block 1.1689054672109345e-19
+   L3_2D S 3 [1] dim 4989 lowest [4.35386803e-05 4.50553970e-05 5.12200930e-05] 13.7 s
+L3_2D S 3 commutator with reflections [np.float64(4.817435513004842e-15)]
+   basis (14980, 5036) orthonormality 1.3322676295501878e-15 0.2 s
+      asymmetry of the block 1.1689054672109345e-19
+   L3_2D S 3 [-1] dim 5036 lowest [4.41570397e-05 4.41570397e-05 5.32939454e-05] 14.5 s
+L3_2D S 2 commutator with reflections [np.float64(5.959642501718321e-15)]
+   basis (33156, 9148) orthonormality 1.6653345369377348e-15 0.4 s
+      asymmetry of the block 1.4907779871675686e-19
+   L3_2D S 2 [1] dim 9148 lowest [2.28387946e-05 3.00603398e-05 3.07216328e-05] 72.5 s
+L3_2D S 2 commutator with reflections [np.float64(5.959642501718321e-15)]
+   basis (33156, 9028) orthonormality 1.6653345369377348e-15 0.4 s
+      asymmetry of the block 1.3891340334970526e-19
+   L3_2D S 2 [-1] dim 9028 lowest [3.17097970e-05 3.17097970e-05 3.79859406e-05] 68.5 s
+L3_2D S 1 commutator with reflections [np.float64(6.2993772524666536e-15)]
+   basis (53760, 10242) orthonormality 1.3322676295501878e-15 0.3 s
+      asymmetry of the block 2.0328790734103208e-19
+   L3_2D S 1 [1] dim 10242 lowest [1.85023633e-05 2.32635379e-05 2.50825327e-05] 118.5 s
+L3_2D S 1 commutator with reflections [np.float64(6.2993772524666536e-15)]
+   basis (53760, 10362) orthonormality 1.3322676295501878e-15 0.4 s
+      asymmetry of the block 2.0328790734103208e-19
+   L3_2D S 1 [-1] dim 10362 lowest [1.66181912e-05 1.66181912e-05 2.43773376e-05] 117.8 s

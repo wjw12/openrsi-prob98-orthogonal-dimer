@@ -1,0 +1,12 @@
+3D model, g = 1247/2000 = 0.623500, h = 9/100 = 0.090000
+the weighted cluster operators add up to H, in rational arithmetic, on every periodic box with even sides of at least (4, 4, 4)
+distance of the operators to their exact symmetry class: at most 1.2e-13; plaquette states 9.1e-13; spin projectors 2.6e-11
+  [    6 s] L2_V S=1: dimension 3432, lowest eigenvalue >= 1.99918e-06; errors: factorization 6.6e-12, assembly 4.6e-11, operator 2.8e-11, basis 7.2e-10
+  [    8 s] L2_V S=2: dimension 3640, lowest eigenvalue >= 1.99928e-06; errors: factorization 6.8e-12, assembly 4.1e-11, operator 2.8e-11, basis 6.2e-10
+  [    9 s] L2_V S=3: dimension 2548, lowest eigenvalue >= 1.99962e-06; errors: factorization 4.5e-12, assembly 1.8e-11, operator 2.8e-11, basis 3.1e-10
+L2_V: H_c >= 1.99918e-06 (1 - |Phi><Phi|); 9 blocks, largest 3640, dimensions with multiplicity add up to 4^8, largest total error 8.0e-10  [9 s]
+  [   13 s] L2_H S=1: dimension 3432, lowest eigenvalue >= 1.99927e-06; errors: factorization 4.6e-12, assembly 5.9e-11, operator 5.7e-11, basis 5.9e-10
+  [   14 s] L2_H S=2: dimension 3640, lowest eigenvalue >= 1.99935e-06; errors: factorization 5.0e-12, assembly 5.3e-11, operator 5.7e-11, basis 5.1e-10
+  [   15 s] L2_H S=3: dimension 2548, lowest eigenvalue >= 1.99964e-06; errors: factorization 3.6e-12, assembly 2.4e-11, operator 5.7e-11, basis 2.6e-10
+L2_H: H_c >= 1.99927e-06 (1 - |Phi><Phi|); 9 blocks, largest 3640, dimensions with multiplicity add up to 4^8, largest total error 7.1e-10  [15 s]
+INCOMPLETE: only the clusters L2_V L2_H

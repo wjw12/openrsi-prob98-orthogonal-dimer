@@ -1,0 +1,44 @@
+== inversion, spin reversal: 1 1
+PT, ST agree with the package: 2.220446049250313e-16 1.1102230246251565e-16
+flip of ST: 0.0
+L1 dim 48620 symmetric: 2.2026824808563106e-13
+norm of Phi 1.0000000000000004   |H_c Phi| = 3.154965411188831e-16
+commutes with the symmetry: 1.3322676295501878e-15
+commutes with the symmetry: 1.7763568394002505e-15
+block 12283 asymmetry 1.6653345369377348e-16 142 s
+weight of Phi in the block 1.1376470732239863e-34
+lowest eigenvalues of H_c + |Phi><Phi| : [3.89488070e-06 6.99360309e-06 9.19516857e-06 1.14134403e-05
+ 1.27850262e-05 1.36842128e-05 1.67194186e-05 1.80797396e-05]  largest 1.6294251742231007 195 s
+== inversion, spin reversal: 1 -1
+PT, ST agree with the package: 2.220446049250313e-16 1.1102230246251565e-16
+flip of ST: 0.0
+L1 dim 48620 symmetric: 2.2026824808563106e-13
+norm of Phi 1.0000000000000004   |H_c Phi| = 3.154965411188831e-16
+commutes with the symmetry: 1.3322676295501878e-15
+commutes with the symmetry: 1.7763568394002505e-15
+block 12027 asymmetry 1.3877787807814457e-16 139 s
+weight of Phi in the block 0.0
+lowest eigenvalues of H_c + |Phi><Phi| : [1.12535780e-05 1.50447196e-05 1.70277421e-05 1.97584485e-05
+ 2.05675186e-05 2.51559589e-05 3.13347024e-05 4.37824791e-05]  largest 1.583310794574508 189 s
+== inversion, spin reversal: -1 1
+PT, ST agree with the package: 2.220446049250313e-16 1.1102230246251565e-16
+flip of ST: 0.0
+L1 dim 48620 symmetric: 2.2026824808563106e-13
+norm of Phi 1.0000000000000004   |H_c Phi| = 3.154965411188831e-16
+commutes with the symmetry: 1.3322676295501878e-15
+commutes with the symmetry: 1.7763568394002505e-15
+block 12027 asymmetry 1.3877787807814457e-16 139 s
+weight of Phi in the block 0.0
+lowest eigenvalues of H_c + |Phi><Phi| : [6.18182164e-06 1.22592806e-05 1.37842571e-05 1.67237741e-05
+ 1.92625625e-05 2.02418381e-05 2.03663451e-05 2.32152578e-05]  largest 1.5477310899441599 189 s
+== inversion, spin reversal: -1 -1
+PT, ST agree with the package: 2.220446049250313e-16 1.1102230246251565e-16
+flip of ST: 0.0
+L1 dim 48620 symmetric: 2.2026824808563106e-13
+norm of Phi 1.0000000000000004   |H_c Phi| = 3.154965411188831e-16
+commutes with the symmetry: 1.3322676295501878e-15
+commutes with the symmetry: 1.7763568394002505e-15
+block 12283 asymmetry 1.6653345369377348e-16 142 s
+weight of Phi in the block 1.0000000000000004
+lowest eigenvalues of H_c + |Phi><Phi| : [5.74619392e-06 1.04180393e-05 1.13642608e-05 1.52202258e-05
+ 1.56147633e-05 1.75162348e-05 1.86251035e-05 1.89011715e-05]  largest 1.5965688268494282 195 s

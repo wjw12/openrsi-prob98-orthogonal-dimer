@@ -1,0 +1,29 @@
+{
+  "elapsed_s": 6.656038999557495,
+  "summary": [
+    {
+      "h": 0.09,
+      "g_max_float": 0.5159027099609375,
+      "g_certified_exact": 0.5154,
+      "lam_min_at_g_cert": 4.898479857197367e-05,
+      "weyl_frob_over_sigma": 7.766319995791717e-05,
+      "cert_passed": true
+    },
+    {
+      "h": 0.05,
+      "g_max_float": 0.5479595184326171,
+      "g_certified_exact": 0.5474,
+      "lam_min_at_g_cert": 3.559249788585037e-05,
+      "weyl_frob_over_sigma": 0.00019447002563696401,
+      "cert_passed": true
+    },
+    {
+      "h": 0.0,
+      "g_max_float": 0.5878345489501953,
+      "g_certified_exact": 0.5873,
+      "lam_min_at_g_cert": 1.870836779964201e-05,
+      "weyl_frob_over_sigma": 0.00046282218784172465,
+      "cert_passed": true
+    }
+  ]
+}

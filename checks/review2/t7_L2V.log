@@ -1,0 +1,100 @@
+./review2/run/check.py:685: RuntimeWarning: divide by zero encountered in matmul
+  X.mats[M] += U_[J, M].T @ (p @ U_[J, M])
+./review2/run/check.py:685: RuntimeWarning: overflow encountered in matmul
+  X.mats[M] += U_[J, M].T @ (p @ U_[J, M])
+./review2/run/check.py:685: RuntimeWarning: invalid value encountered in matmul
+  X.mats[M] += U_[J, M].T @ (p @ U_[J, M])
+./review2/run/check.py:719: RuntimeWarning: divide by zero encountered in matmul
+  V[np.ix_(first + (2 * J + 1) * np.arange(n) + M + J, space(four, M).states)] = c.reshape(n, -1) @ U_[J, M]
+./review2/run/check.py:719: RuntimeWarning: overflow encountered in matmul
+  V[np.ix_(first + (2 * J + 1) * np.arange(n) + M + J, space(four, M).states)] = c.reshape(n, -1) @ U_[J, M]
+./review2/run/check.py:719: RuntimeWarning: invalid value encountered in matmul
+  V[np.ix_(first + (2 * J + 1) * np.arange(n) + M + J, space(four, M).states)] = c.reshape(n, -1) @ U_[J, M]
+./review2/run/check.py:727: RuntimeWarning: divide by zero encountered in matmul
+  spin = 0.5 * sqrt(fro(V @ Sp - S23 @ V) ** 2 + fro(V @ Sp.T - S23.T @ V) ** 2)  # X -> S X - X S has gap 2 as above
+./review2/run/check.py:727: RuntimeWarning: overflow encountered in matmul
+  spin = 0.5 * sqrt(fro(V @ Sp - S23 @ V) ** 2 + fro(V @ Sp.T - S23.T @ V) ** 2)  # X -> S X - X S has gap 2 as above
+./review2/run/check.py:727: RuntimeWarning: invalid value encountered in matmul
+  spin = 0.5 * sqrt(fro(V @ Sp - S23 @ V) ** 2 + fro(V @ Sp.T - S23.T @ V) ** 2)  # X -> S X - X S has gap 2 as above
+./review2/run/check.py:737: RuntimeWarning: divide by zero encountered in matmul
+  turn = 2 * fro(V[:, y] * sign - R.T @ V)
+./review2/run/check.py:737: RuntimeWarning: overflow encountered in matmul
+  turn = 2 * fro(V[:, y] * sign - R.T @ V)
+./review2/run/check.py:737: RuntimeWarning: invalid value encountered in matmul
+  turn = 2 * fro(V[:, y] * sign - R.T @ V)
+./review2/run/check.py:742: RuntimeWarning: divide by zero encountered in matmul
+  rows = {J: np.concatenate([np.eye(256)[space(four, M).states].T @ U_[J, M].T for M in range(-J, J + 1)], 1).T for J in range(5)}
+./review2/run/check.py:742: RuntimeWarning: overflow encountered in matmul
+  rows = {J: np.concatenate([np.eye(256)[space(four, M).states].T @ U_[J, M].T for M in range(-J, J + 1)], 1).T for J in range(5)}
+./review2/run/check.py:742: RuntimeWarning: invalid value encountered in matmul
+  rows = {J: np.concatenate([np.eye(256)[space(four, M).states].T @ U_[J, M].T for M in range(-J, J + 1)], 1).T for J in range(5)}
+./review2/run/check.py:746: RuntimeWarning: divide by zero encountered in matmul
+  cas = Sp.T @ Sp + np.diag(mz * (mz + 1.0))
+./review2/run/check.py:746: RuntimeWarning: overflow encountered in matmul
+  cas = Sp.T @ Sp + np.diag(mz * (mz + 1.0))
+./review2/run/check.py:746: RuntimeWarning: invalid value encountered in matmul
+  cas = Sp.T @ Sp + np.diag(mz * (mz + 1.0))
+./review2/run/check.py:747: RuntimeWarning: divide by zero encountered in matmul
+  r = UP * (sum(fro(rows[J] @ cas - J * (J + 1) * rows[J]) for J in range(5)) / 2 + gam(30) * 16 * 60)
+./review2/run/check.py:747: RuntimeWarning: overflow encountered in matmul
+  r = UP * (sum(fro(rows[J] @ cas - J * (J + 1) * rows[J]) for J in range(5)) / 2 + gam(30) * 16 * 60)
+./review2/run/check.py:747: RuntimeWarning: invalid value encountered in matmul
+  r = UP * (sum(fro(rows[J] @ cas - J * (J + 1) * rows[J]) for J in range(5)) / 2 + gam(30) * 16 * 60)
+./review2/run/check.py:748: RuntimeWarning: divide by zero encountered in matmul
+  o = fro(full @ full.T - np.eye(256)) + gam(72) * 115
+./review2/run/check.py:748: RuntimeWarning: overflow encountered in matmul
+  o = fro(full @ full.T - np.eye(256)) + gam(72) * 115
+./review2/run/check.py:748: RuntimeWarning: invalid value encountered in matmul
+  o = fro(full @ full.T - np.eye(256)) + gam(72) * 115
+./review2/run/check.py:751: RuntimeWarning: divide by zero encountered in matmul
+  P = [rows[0].T @ rows[0], rows[1].T @ rows[1], sum(rows[J].T @ rows[J] for J in (2, 3, 4))]
+./review2/run/check.py:751: RuntimeWarning: overflow encountered in matmul
+  P = [rows[0].T @ rows[0], rows[1].T @ rows[1], sum(rows[J].T @ rows[J] for J in (2, 3, 4))]
+./review2/run/check.py:751: RuntimeWarning: invalid value encountered in matmul
+  P = [rows[0].T @ rows[0], rows[1].T @ rows[1], sum(rows[J].T @ rows[J] for J in (2, 3, 4))]
+./review2/run/check.py:1133: RuntimeWarning: divide by zero encountered in matmul
+  y = V.T @ (X[k] - np.diag(Q[cls, k])) @ V
+./review2/run/check.py:1133: RuntimeWarning: overflow encountered in matmul
+  y = V.T @ (X[k] - np.diag(Q[cls, k])) @ V
+./review2/run/check.py:1133: RuntimeWarning: invalid value encountered in matmul
+  y = V.T @ (X[k] - np.diag(Q[cls, k])) @ V
+./review2/run/check.py:962: RuntimeWarning: divide by zero encountered in matmul
+  sqrt(sum(fro(np.matmul(c.transpose(0, 2, 1), c) - np.eye(c.shape[2])) ** 2 for _, c, _ in B.batches))
+./review2/run/check.py:962: RuntimeWarning: overflow encountered in matmul
+  sqrt(sum(fro(np.matmul(c.transpose(0, 2, 1), c) - np.eye(c.shape[2])) ** 2 for _, c, _ in B.batches))
+./review2/run/check.py:962: RuntimeWarning: invalid value encountered in matmul
+  sqrt(sum(fro(np.matmul(c.transpose(0, 2, 1), c) - np.eye(c.shape[2])) ** 2 for _, c, _ in B.batches))
+./review2/run/check.py:820: RuntimeWarning: divide by zero encountered in matmul
+  Y[i] += (m @ B[i].reshape(len(t), -1)).reshape(len(i), -1)
+./review2/run/check.py:820: RuntimeWarning: overflow encountered in matmul
+  Y[i] += (m @ B[i].reshape(len(t), -1)).reshape(len(i), -1)
+./review2/run/check.py:820: RuntimeWarning: invalid value encountered in matmul
+  Y[i] += (m @ B[i].reshape(len(t), -1)).reshape(len(i), -1)
+./review2/run/check.py:1161: RuntimeWarning: divide by zero encountered in matmul
+  Y[i] = (m @ X[i].reshape(len(t), -1)).reshape(len(i), -1)
+./review2/run/check.py:1161: RuntimeWarning: overflow encountered in matmul
+  Y[i] = (m @ X[i].reshape(len(t), -1)).reshape(len(i), -1)
+./review2/run/check.py:1161: RuntimeWarning: invalid value encountered in matmul
+  Y[i] = (m @ X[i].reshape(len(t), -1)).reshape(len(i), -1)
+./review2/run/check.py:1165: RuntimeWarning: divide by zero encountered in matmul
+  return Y if s.m is None else Y + s.WS.T @ (s.m @ (s.WS @ X))
+./review2/run/check.py:1165: RuntimeWarning: overflow encountered in matmul
+  return Y if s.m is None else Y + s.WS.T @ (s.m @ (s.WS @ X))
+./review2/run/check.py:1165: RuntimeWarning: invalid value encountered in matmul
+  return Y if s.m is None else Y + s.WS.T @ (s.m @ (s.WS @ X))
+./review2/run/check.py:854: RuntimeWarning: divide by zero encountered in matmul
+  out[first : first + k * nc] = np.matmul(coef.transpose(0, 2, 1), Y[rows.ravel()].reshape(k, nr, -1)).reshape(k * nc, -1)
+./review2/run/check.py:854: RuntimeWarning: overflow encountered in matmul
+  out[first : first + k * nc] = np.matmul(coef.transpose(0, 2, 1), Y[rows.ravel()].reshape(k, nr, -1)).reshape(k * nc, -1)
+./review2/run/check.py:854: RuntimeWarning: invalid value encountered in matmul
+  out[first : first + k * nc] = np.matmul(coef.transpose(0, 2, 1), Y[rows.ravel()].reshape(k, nr, -1)).reshape(k * nc, -1)
+   own eigenvalue of Phi -3.879334739337973e-18
+L2_V S=0 dim 1430 1430 lowest 8.20746181055878e-06 8.207461810589235e-06 largest difference in the spectrum 7.355227538141662e-16 claimed error 3.8e-10
+L2_V S=1 dim 3432 3432 lowest 8.081896523901245e-06 8.081896523895135e-06 largest difference in the spectrum 7.494005416219807e-16 claimed error 8.1e-10
+L2_V S=2 dim 3640 3640 lowest 8.32592072785208e-06 8.325920727966841e-06 largest difference in the spectrum 5.635123850834464e-16 claimed error 7.1e-10
+L2_V S=3 dim 2548 2548 lowest 9.178752780954706e-06 9.178752781016693e-06 largest difference in the spectrum 6.689527404235562e-16 claimed error 3.6e-10
+L2_V S=4 dim 1260 1260 lowest 4.93973623322003e-05 4.939736233220384e-05 largest difference in the spectrum 7.771561172376096e-16 claimed error 1.3e-10
+L2_V S=5 dim 440 440 lowest 1.7634701234905528e-05 1.7634701234911955e-05 largest difference in the spectrum 6.696032617270475e-16 claimed error 4.6e-11
+L2_V S=6 dim 104 104 lowest 0.005037137070156772 0.0050371370701567785 largest difference in the spectrum 9.75781955236954e-16 claimed error 3.1e-11
+L2_V S=7 dim 15 15 lowest 0.011371925912062354 0.011371925912062347 largest difference in the spectrum 4.49293380277993e-16 claimed error 2.9e-11
+L2_V S=8 dim 1 1 lowest 0.017080514134420355 0.017080514134420355 largest difference in the spectrum 0.0 claimed error 2.9e-11

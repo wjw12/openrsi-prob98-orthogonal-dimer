@@ -1,0 +1,4 @@
+g, h 63/100 9/100 lattice sum [4, 4, 4]
+  [   171 s] L1 (1, 1): matrices of the nine dimers ready
+  [  172 s] L1 Se=0 n=0 J=0 (1, 1): dimension 1191, lowest eigenvalue >= -inf; errors: factorization 0.0e+00, assembly 1.7e-10, operator 1.3e-13, basis 3.8e-09
+CERTIFICATE REJECTED: L1 Se=0 n=0 J=0 (1, 1) is not proved positive

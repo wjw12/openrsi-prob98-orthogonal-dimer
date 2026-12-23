@@ -1,0 +1,165 @@
+undamaged: ACCEPTED {'L2_V': 2e-07, 'L2_H': 2e-07, 'L3_3D': 3e-08, 'L3_2D': 3e-08, 'L1': 2e-07}
+O4[0] = nan: rejected: CERTIFICATE REJECTED: L1 Se=0 n=0 J=7 (1, 1) is not proved positive
+O4[375] = nan: rejected: CERTIFICATE REJECTED: L1 Se=0 n=0 J=7 (1, 1) is not proved positive
+O4[749] = nan: rejected: CERTIFICATE REJECTED: L1 Se=0 n=0 J=7 (1, 1) is not proved positive
+O4[last] = inf: rejected: CERTIFICATE REJECTED: L1 Se=0 n=0 J=7 (1, 1) is not proved positive
+O4 missing: rejected: KeyError 'O4 is not a file in the archive'
+WP[0] = nan: rejected: CERTIFICATE REJECTED: L2_H S=6 is not proved positive
+WP[375] = nan: rejected: CERTIFICATE REJECTED: L2_H S=6 is not proved positive
+WP[749] = nan: rejected: CERTIFICATE REJECTED: L2_H S=6 is not proved positive
+WP[last] = inf: rejected: CERTIFICATE REJECTED: L2_H S=6 is not proved positive
+WP missing: rejected: KeyError 'WP is not a file in the archive'
+WB[0] = nan: rejected: CERTIFICATE REJECTED: L2_H S=6 is not proved positive
+WB[375] = nan: rejected: CERTIFICATE REJECTED: L2_H S=6 is not proved positive
+WB[749] = nan: rejected: CERTIFICATE REJECTED: L2_H S=6 is not proved positive
+WB[last] = inf: rejected: CERTIFICATE REJECTED: L2_H S=6 is not proved positive
+WB missing: rejected: KeyError 'WB is not a file in the archive'
+O4R[0] = nan: rejected: CERTIFICATE REJECTED: L2_H S=6 is not proved positive
+O4R[375] = nan: rejected: CERTIFICATE REJECTED: L2_H S=6 is not proved positive
+O4R[749] = nan: rejected: CERTIFICATE REJECTED: L2_H S=6 is not proved positive
+O4R[last] = inf: rejected: CERTIFICATE REJECTED: L2_H S=6 is not proved positive
+O4R missing: rejected: KeyError 'O4R is not a file in the archive'
+WC[0] = nan: rejected: CERTIFICATE REJECTED: L2_V S=6 is not proved positive
+WC[375] = nan: rejected: CERTIFICATE REJECTED: L2_V S=6 is not proved positive
+WC[749] = nan: rejected: CERTIFICATE REJECTED: L2_V S=6 is not proved positive
+WC[last] = inf: rejected: CERTIFICATE REJECTED: L2_V S=6 is not proved positive
+WC missing: rejected: KeyError 'WC is not a file in the archive'
+MH2D[0] = nan: rejected: CERTIFICATE REJECTED: L2_H S=6 is not proved positive
+MH2D[2440] = nan: rejected: CERTIFICATE REJECTED: L2_H S=6 is not proved positive
+MH2D[4880] = nan: rejected: CERTIFICATE REJECTED: L2_H S=6 is not proved positive
+MH2D[last] = inf: rejected: CERTIFICATE REJECTED: L2_H S=6 is not proved positive
+MH2D missing: rejected: KeyError 'MH2D is not a file in the archive'
+MH2D.PQ0[0] = nan: rejected: CERTIFICATE REJECTED: L2_H S=6 is not proved positive
+MH2D.PQ0[16] = nan: rejected: CERTIFICATE REJECTED: L2_H S=6 is not proved positive
+MH2D.PQ0[31] = nan: rejected: CERTIFICATE REJECTED: L2_H S=6 is not proved positive
+MH2D.PQ0[last] = inf: rejected: CERTIFICATE REJECTED: L2_H S=6 is not proved positive
+MH2D.PQ0 missing: rejected: KeyError 'MH2D.PQ0 is not a file in the archive'
+MH2D.PQ1[0] = nan: rejected: CERTIFICATE REJECTED: L2_H S=6 is not proved positive
+MH2D.PQ1[16] = nan: rejected: CERTIFICATE REJECTED: L2_H S=6 is not proved positive
+MH2D.PQ1[31] = nan: rejected: CERTIFICATE REJECTED: L2_H S=6 is not proved positive
+MH2D.PQ1[last] = inf: rejected: CERTIFICATE REJECTED: L2_H S=6 is not proved positive
+MH2D.PQ1 missing: rejected: KeyError 'MH2D.PQ1 is not a file in the archive'
+MH2D.PQ2[0] = nan: rejected: CERTIFICATE REJECTED: L2_H S=6 is not proved positive
+MH2D.PQ2[16] = nan: rejected: CERTIFICATE REJECTED: L2_H S=6 is not proved positive
+MH2D.PQ2[31] = nan: rejected: CERTIFICATE REJECTED: L2_H S=6 is not proved positive
+MH2D.PQ2[last] = inf: rejected: CERTIFICATE REJECTED: L2_H S=6 is not proved positive
+MH2D.PQ2 missing: rejected: KeyError 'MH2D.PQ2 is not a file in the archive'
+MH2D.QQ[0] = nan: rejected: CERTIFICATE REJECTED: L2_H S=6 is not proved positive
+MH2D.QQ[3] = nan: rejected: CERTIFICATE REJECTED: L2_H S=6 is not proved positive
+MH2D.QQ[5] = nan: rejected: CERTIFICATE REJECTED: L2_H S=6 is not proved positive
+MH2D.QQ[last] = inf: rejected: CERTIFICATE REJECTED: L2_H S=6 is not proved positive
+MH2D.QQ missing: rejected: KeyError 'MH2D.QQ is not a file in the archive'
+MH3D[0] = nan: rejected: CERTIFICATE REJECTED: L2_H S=6 is not proved positive
+MH3D[2440] = nan: rejected: CERTIFICATE REJECTED: L2_H S=6 is not proved positive
+MH3D[4880] = nan: rejected: CERTIFICATE REJECTED: L2_H S=6 is not proved positive
+MH3D[last] = inf: rejected: CERTIFICATE REJECTED: L2_H S=6 is not proved positive
+MH3D missing: rejected: KeyError 'MH3D is not a file in the archive'
+MH3D.PQ0[0] = nan: rejected: CERTIFICATE REJECTED: L2_H S=6 is not proved positive
+MH3D.PQ0[16] = nan: rejected: CERTIFICATE REJECTED: L2_H S=6 is not proved positive
+MH3D.PQ0[31] = nan: rejected: CERTIFICATE REJECTED: L2_H S=6 is not proved positive
+MH3D.PQ0[last] = inf: rejected: CERTIFICATE REJECTED: L2_H S=6 is not proved positive
+MH3D.PQ0 missing: rejected: KeyError 'MH3D.PQ0 is not a file in the archive'
+MH3D.PQ1[0] = nan: rejected: CERTIFICATE REJECTED: L2_H S=6 is not proved positive
+MH3D.PQ1[16] = nan: rejected: CERTIFICATE REJECTED: L2_H S=6 is not proved positive
+MH3D.PQ1[31] = nan: rejected: CERTIFICATE REJECTED: L2_H S=6 is not proved positive
+MH3D.PQ1[last] = inf: rejected: CERTIFICATE REJECTED: L2_H S=6 is not proved positive
+MH3D.PQ1 missing: rejected: KeyError 'MH3D.PQ1 is not a file in the archive'
+MH3D.PQ2[0] = nan: rejected: CERTIFICATE REJECTED: L2_H S=6 is not proved positive
+MH3D.PQ2[16] = nan: rejected: CERTIFICATE REJECTED: L2_H S=6 is not proved positive
+MH3D.PQ2[31] = nan: rejected: CERTIFICATE REJECTED: L2_H S=6 is not proved positive
+MH3D.PQ2[last] = inf: rejected: CERTIFICATE REJECTED: L2_H S=6 is not proved positive
+MH3D.PQ2 missing: rejected: KeyError 'MH3D.PQ2 is not a file in the archive'
+MH3D.QQ[0] = nan: rejected: CERTIFICATE REJECTED: L2_H S=6 is not proved positive
+MH3D.QQ[3] = nan: rejected: CERTIFICATE REJECTED: L2_H S=6 is not proved positive
+MH3D.QQ[5] = nan: rejected: CERTIFICATE REJECTED: L2_H S=6 is not proved positive
+MH3D.QQ[last] = inf: rejected: CERTIFICATE REJECTED: L2_H S=6 is not proved positive
+MH3D.QQ missing: rejected: KeyError 'MH3D.QQ is not a file in the archive'
+MV[0] = nan: rejected: CERTIFICATE REJECTED: L2_V S=6 is not proved positive
+MV[2440] = nan: rejected: CERTIFICATE REJECTED: L2_V S=6 is not proved positive
+MV[4880] = nan: rejected: CERTIFICATE REJECTED: L2_V S=6 is not proved positive
+MV[last] = inf: rejected: CERTIFICATE REJECTED: L2_V S=6 is not proved positive
+MV missing: rejected: KeyError 'MV is not a file in the archive'
+MV.PQ0[0] = nan: rejected: CERTIFICATE REJECTED: L2_V S=6 is not proved positive
+MV.PQ0[16] = nan: rejected: CERTIFICATE REJECTED: L2_V S=6 is not proved positive
+MV.PQ0[31] = nan: rejected: CERTIFICATE REJECTED: L2_V S=6 is not proved positive
+MV.PQ0[last] = inf: rejected: CERTIFICATE REJECTED: L2_V S=6 is not proved positive
+MV.PQ0 missing: rejected: KeyError 'MV.PQ0 is not a file in the archive'
+MV.PQ1[0] = nan: rejected: CERTIFICATE REJECTED: L2_V S=6 is not proved positive
+MV.PQ1[16] = nan: rejected: CERTIFICATE REJECTED: L2_V S=6 is not proved positive
+MV.PQ1[31] = nan: rejected: CERTIFICATE REJECTED: L2_V S=6 is not proved positive
+MV.PQ1[last] = inf: rejected: CERTIFICATE REJECTED: L2_V S=6 is not proved positive
+MV.PQ1 missing: rejected: KeyError 'MV.PQ1 is not a file in the archive'
+MV.PQ2[0] = nan: rejected: CERTIFICATE REJECTED: L2_V S=6 is not proved positive
+MV.PQ2[16] = nan: rejected: CERTIFICATE REJECTED: L2_V S=6 is not proved positive
+MV.PQ2[31] = nan: rejected: CERTIFICATE REJECTED: L2_V S=6 is not proved positive
+MV.PQ2[last] = inf: rejected: CERTIFICATE REJECTED: L2_V S=6 is not proved positive
+MV.PQ2 missing: rejected: KeyError 'MV.PQ2 is not a file in the archive'
+MV.QQ[0] = nan: rejected: CERTIFICATE REJECTED: L2_V S=6 is not proved positive
+MV.QQ[3] = nan: rejected: CERTIFICATE REJECTED: L2_V S=6 is not proved positive
+MV.QQ[5] = nan: rejected: CERTIFICATE REJECTED: L2_V S=6 is not proved positive
+MV.QQ[last] = inf: rejected: CERTIFICATE REJECTED: L2_V S=6 is not proved positive
+MV.QQ missing: rejected: KeyError 'MV.QQ is not a file in the archive'
+O6[0] = nan: rejected: CERTIFICATE REJECTED: L1 Se=0 n=0 J=7 (1, 1) is not proved positive
+O6[52234] = nan: rejected: CERTIFICATE REJECTED: L1 Se=0 n=0 J=7 (1, 1) is not proved positive
+O6[104467] = nan: rejected: CERTIFICATE REJECTED: L1 Se=0 n=0 J=7 (1, 1) is not proved positive
+O6[last] = inf: rejected: CERTIFICATE REJECTED: L1 Se=0 n=0 J=7 (1, 1) is not proved positive
+O6 missing: rejected: KeyError 'O6 is not a file in the archive'
+W6[0] = nan: rejected: CERTIFICATE REJECTED: L2_H S=6 is not proved positive
+W6[52234] = nan: rejected: CERTIFICATE REJECTED: L2_H S=6 is not proved positive
+W6[104467] = nan: rejected: CERTIFICATE REJECTED: L2_H S=6 is not proved positive
+W6[last] = inf: rejected: CERTIFICATE REJECTED: L2_H S=6 is not proved positive
+W6 missing: rejected: KeyError 'W6 is not a file in the archive'
+WV[0] = nan: rejected: CERTIFICATE REJECTED: L2_V S=6 is not proved positive
+WV[375] = nan: rejected: CERTIFICATE REJECTED: L2_V S=6 is not proved positive
+WV[749] = nan: rejected: CERTIFICATE REJECTED: L2_V S=6 is not proved positive
+WV[last] = inf: rejected: CERTIFICATE REJECTED: L2_V S=6 is not proved positive
+WV missing: rejected: KeyError 'WV is not a file in the archive'
+cv0[0] = nan: rejected: ValueError cannot convert float NaN to integer
+cv0[last] = inf: rejected: OverflowError cannot convert float infinity to integer
+cv0 missing: rejected: KeyError 'cv0 is not a file in the archive'
+a[0] = nan: rejected: ValueError cannot convert float NaN to integer
+a[last] = inf: rejected: OverflowError cannot convert float infinity to integer
+a missing: rejected: KeyError 'a is not a file in the archive'
+ct1[0] = nan: rejected: ValueError cannot convert float NaN to integer
+ct1[last] = inf: rejected: OverflowError cannot convert float infinity to integer
+ct1 missing: rejected: KeyError 'ct1 is not a file in the archive'
+ct2[0] = nan: rejected: ValueError cannot convert float NaN to integer
+ct2[last] = inf: rejected: OverflowError cannot convert float infinity to integer
+ct2 missing: rejected: KeyError 'ct2 is not a file in the archive'
+WVT[0] = nan: rejected: CERTIFICATE REJECTED: L2_V S=6 is not proved positive
+WVT[4262] = nan: rejected: CERTIFICATE REJECTED: L2_V S=6 is not proved positive
+WVT[8523] = nan: rejected: CERTIFICATE REJECTED: L2_V S=6 is not proved positive
+WVT[last] = inf: rejected: CERTIFICATE REJECTED: L2_V S=6 is not proved positive
+WVT missing: rejected: KeyError 'WVT is not a file in the archive'
+WS[0] = nan: rejected: CERTIFICATE REJECTED: L2_V S=6 is not proved positive
+WS[375] = nan: rejected: CERTIFICATE REJECTED: L2_V S=6 is not proved positive
+WS[749] = nan: rejected: CERTIFICATE REJECTED: L2_V S=6 is not proved positive
+WS[last] = inf: rejected: CERTIFICATE REJECTED: L2_V S=6 is not proved positive
+WS missing: rejected: KeyError 'WS is not a file in the archive'
+V0[0] = nan: rejected: CERTIFICATE REJECTED: state 0 of the plaquette is the product of singlets
+V0[42] = nan: rejected: CERTIFICATE REJECTED: state 0 of the plaquette is the product of singlets
+V0[83] = nan: rejected: CERTIFICATE REJECTED: state 0 of the plaquette is the product of singlets
+V0[last] = inf: rejected: CERTIFICATE REJECTED: state 0 of the plaquette is the product of singlets
+V0 missing: rejected: KeyError 'V0 is not a file in the archive'
+V1[0] = nan: rejected: CERTIFICATE REJECTED: state 0 of the plaquette is the product of singlets
+V1[56] = nan: rejected: CERTIFICATE REJECTED: state 0 of the plaquette is the product of singlets
+V1[111] = nan: rejected: CERTIFICATE REJECTED: state 0 of the plaquette is the product of singlets
+V1[last] = inf: rejected: CERTIFICATE REJECTED: state 0 of the plaquette is the product of singlets
+V1 missing: rejected: KeyError 'V1 is not a file in the archive'
+V2[0] = nan: rejected: CERTIFICATE REJECTED: state 0 of the plaquette is the product of singlets
+V2[10] = nan: rejected: CERTIFICATE REJECTED: state 0 of the plaquette is the product of singlets
+V2[19] = nan: rejected: CERTIFICATE REJECTED: state 0 of the plaquette is the product of singlets
+V2[last] = inf: rejected: CERTIFICATE REJECTED: state 0 of the plaquette is the product of singlets
+V2 missing: rejected: KeyError 'V2 is not a file in the archive'
+WVT all zero (allowed): ACCEPTED {'L2_V': 2e-07, 'L2_H': 2e-07, 'L3_3D': 3e-08, 'L3_2D': 3e-08, 'L1': 2e-07}
+WVT one entry changed by 0.01: rejected: CERTIFICATE REJECTED: L2_V S=6 is not proved positive
+WVT too long: rejected: CERTIFICATE REJECTED: size of WVT
+WS all zero (allowed): ACCEPTED {'L2_V': 2e-07, 'L2_H': 2e-07, 'L3_3D': 3e-08, 'L3_2D': 3e-08, 'L1': 2e-07}
+WS one entry changed by 0.01: rejected: CERTIFICATE REJECTED: L2_V S=6 is not proved positive
+WS too long: rejected: CERTIFICATE REJECTED: size of WS
+all shifts nan: rejected: CERTIFICATE REJECTED: L2_V S=6 is not proved positive
+all shifts inf: rejected: CERTIFICATE REJECTED: L2_V S=6 is not proved positive
+all shifts -1e-07: rejected: CERTIFICATE REJECTED: L2_V S=6 is not proved positive
+all shifts 0.0: rejected: CERTIFICATE REJECTED: L2_V S=6 is not proved positive
+all shifts 1e-13: rejected: CERTIFICATE REJECTED: L2_V S=6 is not proved positive
+all shifts 1.0: rejected: CERTIFICATE REJECTED: L2_V S=6 is not proved positive

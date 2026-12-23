@@ -1,0 +1,28 @@
+      asymmetry of the block 0.0
+L2_H S 8 dim 1 lowest [0.03877741] |A| [0.03877741] 2.7 s
+      asymmetry of the block 7.806255641895632e-18
+L2_H S 7 dim 15 lowest [0.03171137 0.03395564 0.03433821] |A| [0.04194705] 0.4 s
+      asymmetry of the block 7.914675859144182e-18
+L2_H S 6 dim 104 lowest [0.01319471 0.02076719 0.02235059] |A| [0.04605652] 0.7 s
+      asymmetry of the block 8.890457814381136e-18
+L2_H S 5 dim 440 lowest [0.00636706 0.00700303 0.00754894] |A| [0.0493661] 2.3 s
+      asymmetry of the block 8.890457814381136e-18
+L2_H S 4 dim 1260 lowest [3.96173613e-05 1.71962168e-03 1.86643612e-03] |A| [0.05344896] 6.9 s
+      asymmetry of the block 1.1384122811097797e-17
+L2_H S 3 dim 2548 lowest [2.40693881e-05 2.59934072e-05 6.36407717e-05] |A| [0.05566507] 16.4 s
+      asymmetry of the block 1.0625181290357943e-17
+L2_H S 2 dim 3640 lowest [1.21670512e-05 1.63701723e-05 1.69815160e-05] |A| [0.05837986] 31.6 s
+      asymmetry of the block 1.1492543028346347e-17
+L2_H S 1 dim 3432 lowest [3.30615730e-07 1.05822741e-05 1.07573666e-05] |A| [0.06122] 26.1 s
+      asymmetry of the block 1.0842021724855044e-17
+L2_H S 0 dim 1430 lowest [0.00000000e+00 1.72184203e-05 2.04117120e-05] |A| [0.06159804] 4.3 s
+Traceback (most recent call last):
+  File "./review/t3_L2.py", line 5, in <module>
+    t=time.time(); s,ex=L2(name,S); B=s.basis(S); A=s.block(B,ex); w=lowest(A,3)
+  File "./review/blocks.py", line 129, in L2
+    s.add(c*embed(matrix(o),F,sorted(d for d,_ in F)),sorted(d for d,_ in F))
+  File "./review/blocks.py", line 101, in embed
+    return frame_op(Y,[(host.index(d),f) for d,f in F]+[(host.index(r_),0) for r_ in rest],n)
+  File "./review/own.py", line 79, in frame_op
+    s=flipvec(n,[f for _,f in src]); Y=(X*s).T*s; Y=Y.T
+ValueError: operands could not be broadcast together with shapes (256,256) (1024,) 

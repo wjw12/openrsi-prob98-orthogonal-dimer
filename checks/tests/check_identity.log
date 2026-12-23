@@ -1,0 +1,13 @@
+ok    3D: the unaltered terms are accepted 
+ok    3D: altered terms are rejected {('old', 'sign'): 119, ('old', 'spins of one dimer exchanged'): 320, ('new', 'sign'): 20, ('new', 'spins of one dimer exchanged'): 80, ('new', 'order of the dimers'): 460, ('new', 'another dimer'): 424}, 0 not noticed; 147 more leave the operator unchanged
+ok    2D: the unaltered terms are accepted 
+ok    2D: altered terms are rejected {('old', 'sign'): 48, ('old', 'spins of one dimer exchanged'): 168}, 0 not noticed; 20 more leave the operator unchanged
+ok    WS even instead of odd under the reflection of the wall is rejected 
+ok    WS odd under the rotation and even under the reflection is rejected 
+ok    3D: the unaltered terms are accepted again 
+ok    one dimer of every neighbouring pair in a layer lies along the bond 
+ok    random product state on the box (6, 6, 4) sum of the cluster energies 108.657700568995, energy of H 108.657700568995, difference -7.1e-14
+ok    WVT contributes and cancels sum -5.6e-19, sum of the absolute values 3.41e-01
+ok    WS contributes and cancels sum 3.3e-19, sum of the absolute values 3.84e-02
+all tests as expected
+       41.76 real        41.33 user         0.26 sys

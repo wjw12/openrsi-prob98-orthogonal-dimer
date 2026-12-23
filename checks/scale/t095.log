@@ -1,0 +1,380 @@
+built 7 clusters: 6029 sectors, 551499 parameters, 102 operators (0.6 s, 0.29 GB)
+loaded parameters: recorded f_c -2.851582e-03, distance to the symmetric subspace 2.35e-15
+  |H phi| L1:S0        dim   48620  5.27e-17
+  |H phi| L2V          dim   12870  7.65e-19
+  |H phi| L2H          dim   12870  6.70e-18
+  |H phi| L32D:PPPP    dim   63349  0.00e+00
+  |H phi| L33D:PPPP    dim   63349  0.00e+00
+  |H phi| L42D:PPPPPP  dim   13236  0.00e+00
+  |H phi| L43D:PPPPPPPP dim   86515  0.00e+00
+dimer state check: largest |H phi| 5.27e-17
+start: f_c -2.872380e-03  (115.9 s, 4.03 GB)
+    L1 -2.8331e-03(3e-04,407s) L2V -2.8310e-03(2e-05,1s) L2H -2.8724e-03(1e-04,1s) L32D -2.8349e-03(2e-05,4s) L33D -2.8354e-03(0e+00,4s) L42D -2.8162e-03(0e+00,2s) L43D -2.8111e-03(0e+00,18s)
+    L1:S0 -2.8331e-03 L1:S1 +1.1222e-03 L1:S2 -2.8764e-06 L1:S0n2 +2.9975e-02 L1:S1n2 +1.8438e-02
+      step penalty: O4 0.05 WP 0.05 WB 0.05 O4R 0.05 WC 0.05 WV 0.13 O6 0.05 W6 0.05 MH2D.PP 0.05 MH2D.PQ0 0.058 MH2D.PQ1 0.072 MH2D.PQ2 0.05 MH3D.PP 0.05 MH3D.PQ0 0.063 MH3D.PQ1 0.062 MH3D.PQ2 0.05 MV.PP 0.05 MV.PQ0 0.062 MV.PQ1 0.05 MV.PQ2 0.05 UH3D.PP 0.21 UH3D.PQ0 1 UH3D.PQ1 0.33 UH3D.PQ2 0.33 UV3D.PP 0.35 UV3D.PQ0 1 UV3D.PQ1 0.53 UV3D.PQ2 0.55 W4H3D 0.14 W4V3D 0.93 U2D.PP 0.082 U2D.PQ0 0.25 U2D.PQ1 0.25 U2D.PQ2 0.083 W42D 0.059 cv0 0.05 alpha 0.05 ct1 0.05 ct2 0.068
+      L1 large 223 MB, L2V large 129 MB, L2H large 323 MB, L32D small 1 MB, L32D large 99 MB, L33D small 1 MB, L33D large 70 MB, L42D small 11 MB, L42D large 135 MB, L43D small 50 MB, L43D large 404 MB,
+      t 1e-04 step  20  primal -1.128703e-02 (best -2.872380e-03)  dual +1.412816e-02  sectors +200
+      t 1e-04 step  40  primal -5.961897e-03 (best -2.872380e-03)  dual +8.518023e-03  sectors +200
+      t 1e-04 step  50  primal -3.409813e-03 (best -2.872380e-03)  dual +8.518023e-03  sectors +51
+      t 3e-05 step  20  primal -7.347897e-04 (best -7.347897e-04)  dual +8.372419e-03  sectors +7
+      t 3e-05 step  40  primal -4.119055e-04 (best -4.119055e-04)  dual +6.916119e-03  sectors +18
+      t 3e-05 step  60  primal -6.214029e-05 (best -6.214029e-05)  dual +6.916119e-03  sectors +4
+      t 1e-05 step  20  primal +3.491237e-04 (best +3.491237e-04)  dual +6.916119e-03  sectors +17
+      t 1e-05 step  40  primal +4.622197e-04 (best +4.622197e-04)  dual +6.916119e-03  sectors +2
+      t 1e-05 step  60  primal +5.866832e-04 (best +5.866832e-04)  dual +6.916119e-03  sectors +9
+      t 1e-05 step  80  primal +7.153056e-04 (best +7.153056e-04)  dual +6.049816e-03  sectors +17
+      t 1e-05 step  90  primal +7.855553e-04 (best +7.855553e-04)  dual +6.049816e-03  sectors +9
+      200 steps: adjoint 4.5 s, forward 4.3, eigenproblems 2.4, full checks 0.5
+      t 3e-05 step  20  primal -1.954056e-03 (best -1.954056e-03)  dual +1.192620e-01  sectors +79
+      t 3e-05 step  30  primal -2.846249e-04 (best -2.846249e-04)  dual +9.137666e-02  sectors +0
+      t 1e-05 step  20  primal -2.060627e-04 (best -2.060627e-04)  dual +2.069289e-02  sectors +7
+      t 1e-05 step  40  primal +2.754265e-04 (best +2.754265e-04)  dual +1.652938e-02  sectors +0
+      t 1e-05 step  45  primal +3.525383e-04 (best +3.525383e-04)  dual +1.652938e-02  sectors +3
+      75 steps: adjoint 1.2 s, forward 1.1, eigenproblems 0.7, full checks 0.2
+      t 3e-05 step  20  primal -4.989711e-03 (best -2.872380e-03)  dual +4.136335e-01  sectors +200
+      t 3e-05 step  30  primal -8.875992e-04 (best -8.875992e-04)  dual +1.568193e-01  sectors +1
+      t 1e-05 step  20  primal -1.849106e-04 (best -1.849106e-04)  dual +2.927410e-02  sectors +10
+      t 1e-05 step  40  primal +2.497194e-04 (best +2.497194e-04)  dual +2.434772e-02  sectors +0
+      t 1e-05 step  45  primal +3.274924e-04 (best +3.274924e-04)  dual +2.434772e-02  sectors +0
+      75 steps: adjoint 1.9 s, forward 1.6, eigenproblems 1.0, full checks 0.3
+      t 3e-05 step  20  primal -4.809544e-03 (best -2.872380e-03)  dual +1.213745e-01  sectors +6
+      t 3e-05 step  30  primal -1.647687e-03 (best -1.647687e-03)  dual +1.116932e-01  sectors +3
+      t 1e-05 step  20  primal -1.377537e-03 (best -1.377537e-03)  dual +1.116932e-01  sectors +8
+      t 1e-05 step  40  primal -4.587101e-04 (best -4.587101e-04)  dual +6.975075e-02  sectors +2
+      t 1e-05 step  45  primal -2.356263e-04 (best -2.356263e-04)  dual +6.975075e-02  sectors +0
+      75 steps: adjoint 2.3 s, forward 1.9, eigenproblems 1.4, full checks 0.3
+it   1 nul f_trial -5.797956e-02 f_c -2.872380e-03 model +1.814199e-03 bound +6.975075e-02 ratio -11.76 mu 4 |step| 0.032 steps 425 rounds 4 | build 1.9 inner 27.7 eval 19.4 total 49.1 s, blocks 56407/1085 MB, 6.30 GB, t 165
+    L1 -5.7980e-02(1e-02,30s) L2V -3.7844e-02(3e-04,0s) L2H -1.9331e-02(1e-03,0s) L32D -2.9104e-03(1e-04,1s) L33D -6.6571e-04(0e+00,1s) L42D -5.3786e-05(0e+00,1s) L43D -5.9014e-04(5e-04,9s)
+    L1:S0 -1.6863e-03 L1:S1 -2.0527e-02 L1:S2 -5.2364e-02 L1:S0n2 -5.7980e-02 L1:S1n2 -2.7590e-02
+      L1 large 274 MB, L2V large 0 MB, L2H large 1 MB, L32D small 0 MB, L32D large 55 MB, L33D small 0 MB, L33D large 10 MB, L42D large 2 MB,
+      t 1e-04 step  20  primal +1.583180e-03 (best +1.583180e-03)  dual +1.380790e-02  sectors +0
+      t 1e-04 step  40  primal +3.949565e-03 (best +3.949565e-03)  dual +8.122654e-03  sectors +0
+      t 1e-04 step  50  primal +4.220614e-03 (best +4.220614e-03)  dual +6.128860e-03  sectors +0
+      t 3e-05 step  20  primal +4.530223e-03 (best +4.530223e-03)  dual +6.128860e-03  sectors +0
+      t 3e-05 step  40  primal +4.716572e-03 (best +4.716572e-03)  dual +5.738187e-03  sectors +0
+      t 3e-05 step  60  primal +4.778476e-03 (best +4.778476e-03)  dual +4.968636e-03  sectors +0
+      t 1e-05 step   1  primal +4.793835e-03 (best +4.793835e-03)  dual +4.968636e-03  sectors +0
+      111 steps: adjoint 1.3 s, forward 0.7, eigenproblems 0.1, full checks 0.1
+      t 3e-05 step  20  primal -1.038290e-02 (best -2.872380e-03)  dual +1.525756e-01  sectors +22
+      t 3e-05 step  30  primal -8.401160e-03 (best -2.872380e-03)  dual +1.525756e-01  sectors +22
+      t 1e-05 step  20  primal -6.846478e-03 (best -2.872380e-03)  dual +1.525756e-01  sectors +4
+      t 1e-05 step  40  primal -4.446193e-03 (best -2.872380e-03)  dual +2.108784e-02  sectors +3
+      t 1e-05 step  45  primal -4.133453e-03 (best -2.872380e-03)  dual +2.108784e-02  sectors +0
+      75 steps: adjoint 1.1 s, forward 0.7, eigenproblems 0.3, full checks 0.1
+it   2 SER f_trial -2.835385e-03 f_c -2.835385e-03 model -2.872380e-03 bound +2.108784e-02 ratio +inf mu 6.4 |step| 0 steps 186 rounds 2 | build 0.7 inner 5.8 eval 11.9 total 18.4 s, blocks 5659/458 MB, 6.30 GB, t 183
+    L1 -2.8065e-03(1e-03,27s) L2V -2.8157e-03(7e-05,0s) L2H -2.7917e-03(3e-04,0s) L32D -2.8228e-03(6e-05,1s) L33D -2.8354e-03(0e+00,1s) L42D -2.8162e-03(0e+00,1s) L43D -2.8111e-03(0e+00,8s)
+    L1:S0 -2.8065e-03 L1:S1 +1.3099e-03 L1:S2 +1.9421e-04 L1:S0n2 +3.0550e-02 L1:S1n2 +1.8923e-02
+      L1 large 223 MB, L2V large 31 MB, L2H large 94 MB, L32D small 1 MB, L32D large 99 MB, L33D small 1 MB, L33D large 76 MB, L42D small 11 MB, L42D large 135 MB, L43D small 50 MB, L43D large 404 MB,
+      t 1e-04 step  20  primal -6.905109e-03 (best -2.835385e-03)  dual +1.198935e-02  sectors +200
+      t 1e-04 step  40  primal -3.535235e-03 (best -2.835385e-03)  dual +1.198935e-02  sectors +200
+      t 1e-04 step  50  primal -1.733755e-03 (best -1.733755e-03)  dual +1.198935e-02  sectors +133
+      t 3e-05 step  20  primal -6.978060e-04 (best -6.978060e-04)  dual +1.198935e-02  sectors +23
+      t 3e-05 step  40  primal -2.416314e-04 (best -2.416314e-04)  dual +1.198935e-02  sectors +13
+      t 3e-05 step  60  primal +6.767613e-05 (best +6.767613e-05)  dual +8.820397e-03  sectors +5
+      t 1e-05 step  20  primal +4.112447e-04 (best +4.112447e-04)  dual +8.820397e-03  sectors +4
+      t 1e-05 step  40  primal +4.487420e-04 (best +4.487420e-04)  dual +8.820397e-03  sectors +10
+      t 1e-05 step  60  primal +5.659186e-04 (best +5.659186e-04)  dual +8.820397e-03  sectors +20
+      t 1e-05 step  80  primal +6.735337e-04 (best +6.735337e-04)  dual +4.659895e-03  sectors +2
+      t 1e-05 step  90  primal +8.207910e-04 (best +8.207910e-04)  dual +4.659895e-03  sectors +3
+      200 steps: adjoint 4.9 s, forward 4.2, eigenproblems 3.1, full checks 0.6
+      t 3e-05 step  20  primal -1.714185e-03 (best -1.714185e-03)  dual +4.382226e-01  sectors +0
+      t 3e-05 step  30  primal -7.198993e-04 (best -7.198993e-04)  dual +2.470779e-01  sectors +0
+      t 1e-05 step  20  primal -6.567016e-04 (best -6.567016e-04)  dual +1.937750e-01  sectors +49
+      t 1e-05 step  40  primal +7.265115e-05 (best +7.265115e-05)  dual +6.750779e-02  sectors +0
+      t 1e-05 step  45  primal +1.561554e-07 (best +7.265115e-05)  dual +2.650148e-02  sectors +3
+      75 steps: adjoint 1.4 s, forward 1.3, eigenproblems 0.9, full checks 0.2
+      t 3e-05 step  20  primal -1.553235e-03 (best -1.553235e-03)  dual +2.134949e-01  sectors +1
+      t 3e-05 step  30  primal -3.263073e-04 (best -3.263073e-04)  dual +5.570924e-02  sectors +2
+      t 1e-05 step  20  primal +1.026412e-04 (best +1.026412e-04)  dual +4.015155e-02  sectors +0
+      t 1e-05 step  40  primal +4.863993e-05 (best +1.026412e-04)  dual +2.197651e-02  sectors +71
+      t 1e-05 step  45  primal +2.090337e-04 (best +2.090337e-04)  dual +2.197651e-02  sectors +0
+      75 steps: adjoint 1.6 s, forward 1.5, eigenproblems 1.0, full checks 0.2
+      t 3e-05 step  20  primal -3.146237e-03 (best -2.835385e-03)  dual +5.083058e-01  sectors +4
+      t 3e-05 step  30  primal -1.371181e-03 (best -1.371181e-03)  dual +5.083058e-01  sectors +0
+      t 1e-05 step  20  primal -6.961842e-04 (best -6.961842e-04)  dual +3.803814e-01  sectors +6
+      t 1e-05 step  40  primal -3.721217e-04 (best -3.721217e-04)  dual +1.174397e-01  sectors +4
+      t 1e-05 step  45  primal -1.229598e-04 (best -1.229598e-04)  dual +2.720295e-02  sectors +2
+      75 steps: adjoint 1.3 s, forward 1.2, eigenproblems 1.0, full checks 0.2
+it   3 nul f_trial -3.542448e-02 f_c -2.835385e-03 model +1.393388e-03 bound +2.720295e-02 ratio -7.71 mu 3.84 |step| 0.0281 steps 425 rounds 4 | build 2.3 inner 26.2 eval 8.4 total 37.1 s, blocks 55603/905 MB, 6.30 GB, t 221
+    L1 -3.5424e-02(7e-03,12s) L2V -8.6199e-04(5e-04,1s) L2H -5.5606e-03(3e-04,0s) L32D -1.2024e-02(1e-05,1s) L33D -1.5515e-03(2e-04,1s) L42D -6.8363e-03(4e-04,1s) L43D -4.5304e-03(9e-04,5s)
+    L1:S0 +8.2583e-05 L1:S1 -1.4696e-02 L1:S2 -3.5424e-02 L1:S0n2 -2.8222e-02 L1:S1n2 -1.7597e-02
+      L1 large 391 MB, L2V large 135 MB, L2H large 61 MB, L32D small 0 MB, L32D large 24 MB, L33D small 0 MB, L33D large 78 MB, L42D small 0 MB, L42D large 123 MB, L43D small 0 MB, L43D large 94 MB,
+      t 1e-04 step  20  primal -8.768013e-04 (best -8.768013e-04)  dual +1.813843e-02  sectors +0
+      t 1e-04 step  40  primal +3.806266e-04 (best +3.806266e-04)  dual +1.045355e-02  sectors +0
+      t 1e-04 step  50  primal +7.145281e-04 (best +7.145281e-04)  dual +7.934475e-03  sectors +0
+      t 3e-05 step  20  primal +9.898179e-04 (best +9.898179e-04)  dual +6.270320e-03  sectors +0
+      t 3e-05 step  40  primal +1.173166e-03 (best +1.173166e-03)  dual +3.751205e-03  sectors +0
+      t 3e-05 step  60  primal +1.286356e-03 (best +1.286356e-03)  dual +2.475333e-03  sectors +0
+      t 1e-05 step  20  primal +1.322725e-03 (best +1.322725e-03)  dual +2.402028e-03  sectors +0
+      t 1e-05 step  40  primal +1.335688e-03 (best +1.335688e-03)  dual +2.402028e-03  sectors +0
+      t 1e-05 step  60  primal +1.346973e-03 (best +1.346973e-03)  dual +2.143230e-03  sectors +0
+      t 1e-05 step  80  primal +1.357531e-03 (best +1.357531e-03)  dual +2.088310e-03  sectors +0
+      t 1e-05 step  90  primal +1.363869e-03 (best +1.363869e-03)  dual +1.910160e-03  sectors +0
+      200 steps: adjoint 2.8 s, forward 2.5, eigenproblems 0.6, full checks 0.2
+      t 3e-05 step  20  primal -1.069861e-02 (best -2.835385e-03)  dual +5.733605e-01  sectors +1
+      t 3e-05 step  30  primal -8.675163e-03 (best -2.835385e-03)  dual +5.733605e-01  sectors +0
+      t 1e-05 step  20  primal -7.348669e-03 (best -2.835385e-03)  dual +2.287117e-01  sectors +2
+      t 1e-05 step  40  primal -5.937057e-03 (best -2.835385e-03)  dual +2.248736e-01  sectors +11
+      t 1e-05 step  45  primal -5.331886e-03 (best -2.835385e-03)  dual +2.248736e-01  sectors +0
+      75 steps: adjoint 0.9 s, forward 0.8, eigenproblems 0.2, full checks 0.1
+      t 3e-05 step  20  primal -3.357526e-03 (best -2.835385e-03)  dual +1.647485e-02  sectors +200
+      t 3e-05 step  30  primal -2.480817e-03 (best -2.480817e-03)  dual +1.647485e-02  sectors +83
+      t 1e-05 step  20  primal -2.138839e-03 (best -2.138839e-03)  dual +1.647485e-02  sectors +13
+      t 1e-05 step  40  primal -1.942676e-03 (best -1.942676e-03)  dual +1.466064e-02  sectors +3
+      t 1e-05 step  45  primal -1.921107e-03 (best -1.921107e-03)  dual +1.466064e-02  sectors +4
+      75 steps: adjoint 1.3 s, forward 1.1, eigenproblems 0.4, full checks 0.1
+      t 3e-05 step  20  primal -2.672802e-03 (best -2.672802e-03)  dual +4.370916e-02  sectors +3
+      t 3e-05 step  30  primal -2.230946e-03 (best -2.230946e-03)  dual +2.551508e-02  sectors +0
+      t 1e-05 step  20  primal -2.061786e-03 (best -2.061786e-03)  dual +2.551508e-02  sectors +2
+      t 1e-05 step  40  primal -1.887784e-03 (best -1.887784e-03)  dual +9.502401e-03  sectors +3
+      t 1e-05 step  45  primal -1.856306e-03 (best -1.856306e-03)  dual +8.285063e-03  sectors +0
+      75 steps: adjoint 1.4 s, forward 1.3, eigenproblems 0.4, full checks 0.1
+it   4 nul f_trial -5.424231e-03 f_c -2.835385e-03 model -1.742161e-03 bound +8.285063e-03 ratio -2.37 mu 6.14 |step| 0.0061 steps 425 rounds 4 | build 1.6 inner 15.4 eval 8.3 total 25.2 s, blocks 13200/1250 MB, 6.30 GB, t 246
+    L1 -4.5348e-03(3e-03,14s) L2V -2.4700e-03(2e-04,1s) L2H -4.2444e-03(2e-03,0s) L32D -2.1243e-03(1e-04,1s) L33D -1.9094e-03(2e-04,1s) L42D -1.8907e-03(3e-05,0s) L43D -5.4242e-03(5e-05,4s)
+    L1:S0 -2.5709e-03 L1:S1 -5.5310e-04 L1:S2 -4.5348e-03 L1:S0n2 +2.3894e-02 L1:S1n2 +1.3962e-02
+      step penalty: O4 0.05 WP 0.05 WB 0.05 O4R 0.05 WC 0.05 WV 0.16 O6 0.05 W6 0.05 MH2D.PP 0.05 MH2D.PQ0 0.05 MH2D.PQ1 0.05 MH2D.PQ2 0.05 MH3D.PP 0.05 MH3D.PQ0 0.05 MH3D.PQ1 0.05 MH3D.PQ2 0.05 MV.PP 0.05 MV.PQ0 0.05 MV.PQ1 0.05 MV.PQ2 0.05 UH3D.PP 0.52 UH3D.PQ0 0.67 UH3D.PQ1 0.17 UH3D.PQ2 0.17 UV3D.PP 0.43 UV3D.PQ0 0.67 UV3D.PQ1 0.54 UV3D.PQ2 0.61 W4H3D 0.35 W4V3D 1 U2D.PP 0.065 U2D.PQ0 0.05 U2D.PQ1 0.17 U2D.PQ2 0.055 W42D 0.06 cv0 0.05 alpha 0.05 ct1 0.05 ct2 0.054
+      L1 large 370 MB, L2V large 137 MB, L2H large 346 MB, L32D small 1 MB, L32D large 118 MB, L33D small 2 MB, L33D large 78 MB, L42D small 11 MB, L42D large 169 MB, L43D small 49 MB, L43D large 404 MB,
+      t 1e-04 step  20  primal -5.574749e-03 (best -2.835385e-03)  dual +2.096516e-03  sectors +200
+      t 1e-04 step  40  primal -2.602786e-03 (best -2.602786e-03)  dual +2.096516e-03  sectors +14
+      t 1e-04 step  50  primal -2.367930e-03 (best -2.367930e-03)  dual +1.298580e-03  sectors +1
+      t 3e-05 step  20  primal -2.167989e-03 (best -2.167989e-03)  dual +1.298580e-03  sectors +0
+      t 3e-05 step  40  primal -2.085018e-03 (best -2.085018e-03)  dual +4.856293e-04  sectors +31
+      t 3e-05 step  60  primal -2.042136e-03 (best -2.042136e-03)  dual -1.671418e-04  sectors +1
+      t 1e-05 step  20  primal -1.979296e-03 (best -1.979296e-03)  dual -1.671418e-04  sectors +1
+      t 1e-05 step  40  primal -1.987029e-03 (best -1.979296e-03)  dual -3.531630e-04  sectors +21
+      t 1e-05 step  55  primal -1.951261e-03 (best -1.951261e-03)  dual -3.531630e-04  sectors +4
+      t 1e-05 step  60  primal -1.949787e-03 (best -1.949787e-03)  dual -3.531630e-04  sectors +0
+      t 1e-05 step  80  primal -1.934076e-03 (best -1.934076e-03)  dual -8.657259e-04  sectors +0
+      t 1e-05 step  90  primal -1.971748e-03 (best -1.934076e-03)  dual -8.657259e-04  sectors +59
+      200 steps: adjoint 5.3 s, forward 5.1, eigenproblems 2.4, full checks 0.6
+      t 3e-05 step  20  primal -1.333786e-02 (best -2.835385e-03)  dual +3.463437e-02  sectors +25
+      t 3e-05 step  30  primal -2.578876e-03 (best -2.578876e-03)  dual +3.463437e-02  sectors +6
+      t 1e-05 step  20  primal -2.515333e-03 (best -2.515333e-03)  dual +2.833414e-02  sectors +15
+      t 1e-05 step  40  primal -2.327486e-03 (best -2.327486e-03)  dual +1.659706e-02  sectors +0
+      t 1e-05 step  45  primal -2.307046e-03 (best -2.307046e-03)  dual +1.659706e-02  sectors +4
+      75 steps: adjoint 2.3 s, forward 2.1, eigenproblems 1.1, full checks 0.3
+      t 3e-05 step  20  primal -2.798971e-03 (best -2.798971e-03)  dual +5.307076e-02  sectors +10
+      t 3e-05 step  30  primal -2.467736e-03 (best -2.467736e-03)  dual +3.210187e-02  sectors +0
+      t 1e-05 step  20  primal -2.358821e-03 (best -2.358821e-03)  dual +1.620473e-02  sectors +23
+      t 1e-05 step  40  primal -2.308097e-03 (best -2.308097e-03)  dual +9.195227e-03  sectors +24
+      t 1e-05 step  45  primal -2.270387e-03 (best -2.270387e-03)  dual +8.347761e-03  sectors +0
+      75 steps: adjoint 2.5 s, forward 2.3, eigenproblems 1.5, full checks 0.3
+      t 3e-05 step  20  primal -2.444422e-03 (best -2.444422e-03)  dual +4.655519e-03  sectors +200
+      t 3e-05 step  30  primal -2.337963e-03 (best -2.337963e-03)  dual +4.655519e-03  sectors +0
+      t 1e-05 step  20  primal -2.292585e-03 (best -2.292585e-03)  dual +4.655519e-03  sectors +23
+      t 1e-05 step  40  primal -2.224382e-03 (best -2.224382e-03)  dual +1.370143e-03  sectors +0
+      t 1e-05 step  45  primal -2.214825e-03 (best -2.214825e-03)  dual +1.370143e-03  sectors +4
+      75 steps: adjoint 2.7 s, forward 2.6, eigenproblems 1.7, full checks 0.4
+it   5 nul f_trial -3.327693e-03 f_c -2.835385e-03 model -2.110767e-03 bound +1.370143e-03 ratio -0.68 mu 9.83 |step| 0.0046 steps 425 rounds 4 | build 3.8 inner 35.3 eval 17.1 total 56.3 s, blocks 68285/1715 MB, 6.30 GB, t 302
+    L1 -3.3277e-03(4e-03,25s) L2V -2.2201e-03(4e-05,2s) L2H -2.7355e-03(7e-04,1s) L32D -2.3331e-03(1e-04,2s) L33D -2.1524e-03(8e-05,2s) L42D -2.1144e-03(0e+00,1s) L43D -2.4037e-03(9e-05,9s)
+    L1:S0 -2.4378e-03 L1:S1 -3.1385e-04 L1:S2 -3.3277e-03 L1:S0n2 +2.5110e-02 L1:S1n2 +1.5605e-02
+      L1 large 430 MB, L2V large 164 MB, L2H large 395 MB, L32D small 1 MB, L32D large 147 MB, L33D small 1 MB, L33D large 78 MB, L42D small 11 MB, L42D large 165 MB, L43D small 51 MB, L43D large 407 MB,
+      t 1e-04 step  20  primal -3.666745e-03 (best -2.835385e-03)  dual -1.957773e-04  sectors +200
+      t 1e-04 step  40  primal -2.583895e-03 (best -2.583895e-03)  dual -1.716797e-03  sectors +0
+      t 1e-04 step  50  primal -2.559057e-03 (best -2.559057e-03)  dual -1.901306e-03  sectors +0
+      t 3e-05 step  20  primal -2.357997e-03 (best -2.357997e-03)  dual -1.901306e-03  sectors +4
+      t 3e-05 step  40  primal -2.311298e-03 (best -2.311298e-03)  dual -1.901306e-03  sectors +1
+      t 3e-05 step  60  primal -2.295240e-03 (best -2.295240e-03)  dual -1.901306e-03  sectors +0
+      t 1e-05 step  20  primal -2.229673e-03 (best -2.229673e-03)  dual -1.901306e-03  sectors +0
+      t 1e-05 step  40  primal -2.236101e-03 (best -2.229673e-03)  dual -1.901306e-03  sectors +1
+      t 1e-05 step  60  primal -2.223753e-03 (best -2.223753e-03)  dual -1.958069e-03  sectors +0
+      t 1e-05 step  80  primal -2.217773e-03 (best -2.217773e-03)  dual -1.958069e-03  sectors +1
+      t 1e-05 step  81  primal -2.220939e-03 (best -2.217773e-03)  dual -1.958069e-03  sectors +0
+      191 steps: adjoint 8.2 s, forward 8.1, eigenproblems 4.6, full checks 1.0
+      t 3e-05 step  20  primal -2.360782e-03 (best -2.360782e-03)  dual -2.214516e-04  sectors +1
+      t 3e-05 step  30  primal -2.338068e-03 (best -2.338068e-03)  dual -1.089384e-03  sectors +0
+      t 1e-05 step  20  primal -2.289325e-03 (best -2.289325e-03)  dual -1.089384e-03  sectors +10
+      t 1e-05 step  40  primal -2.263021e-03 (best -2.263021e-03)  dual -1.281243e-03  sectors +1
+      t 1e-05 step  45  primal -2.259768e-03 (best -2.259768e-03)  dual -1.411942e-03  sectors +0
+      75 steps: adjoint 4.2 s, forward 4.0, eigenproblems 2.9, full checks 0.6
+      t 3e-05 step  20  primal -2.345724e-03 (best -2.345724e-03)  dual -1.262252e-03  sectors +0
+      t 3e-05 step  30  primal -2.333610e-03 (best -2.333610e-03)  dual -1.688093e-03  sectors +0
+      t 1e-05 step  20  primal -2.299184e-03 (best -2.299184e-03)  dual -1.688093e-03  sectors +32
+      t 1e-05 step  40  primal -2.266958e-03 (best -2.266958e-03)  dual -1.763356e-03  sectors +1
+      t 1e-05 step  45  primal -2.266521e-03 (best -2.266521e-03)  dual -2.027026e-03  sectors +0
+      75 steps: adjoint 4.2 s, forward 4.1, eigenproblems 3.0, full checks 0.5
+it   6 SER f_trial -2.471511e-03 f_c -2.471511e-03 model -2.185937e-03 bound -2.027026e-03 ratio +0.56 mu 15.7 |step| 0.0032 steps 341 rounds 3 | build 9.9 inner 50.1 eval 24.7 total 84.9 s, blocks 70717/1931 MB, 6.30 GB, t 387
+    L1 -2.4715e-03(3e-03,31s) L2V -2.3076e-03(3e-05,4s) L2H -2.3945e-03(4e-04,1s) L32D -2.2269e-03(5e-05,4s) L33D -2.1851e-03(6e-05,3s) L42D -2.1767e-03(2e-05,2s) L43D -2.1725e-03(4e-06,10s)
+    L1:S0 -2.3630e-03 L1:S1 +1.3948e-04 L1:S2 -2.4715e-03 L1:S0n2 +2.6378e-02 L1:S1n2 +1.5744e-02
+      L1 large 521 MB, L2V large 204 MB, L2H large 335 MB, L32D small 2 MB, L32D large 220 MB, L33D small 2 MB, L33D large 104 MB, L42D small 11 MB, L42D large 216 MB, L43D small 51 MB, L43D large 466 MB,
+      t 1e-04 step  20  primal -2.544972e-03 (best -2.471511e-03)  dual -1.330902e-03  sectors +0
+      t 1e-04 step  40  primal -2.512026e-03 (best -2.471511e-03)  dual -1.732740e-03  sectors +1
+      t 1e-04 step  50  primal -2.508158e-03 (best -2.471511e-03)  dual -1.980083e-03  sectors +0
+      t 3e-05 step  20  primal -2.299290e-03 (best -2.299290e-03)  dual -1.980083e-03  sectors +0
+      t 3e-05 step  40  primal -2.275171e-03 (best -2.275171e-03)  dual -1.980083e-03  sectors +2
+      t 3e-05 step  60  primal -2.245974e-03 (best -2.245974e-03)  dual -1.980083e-03  sectors +0
+      t 1e-05 step  20  primal -2.201452e-03 (best -2.201452e-03)  dual -1.980083e-03  sectors +1
+      t 1e-05 step  40  primal -2.227385e-03 (best -2.201452e-03)  dual -1.980083e-03  sectors +9
+      t 1e-05 step  60  primal -2.185682e-03 (best -2.185682e-03)  dual -1.980083e-03  sectors +0
+      t 1e-05 step  80  primal -2.178145e-03 (best -2.178145e-03)  dual -1.980083e-03  sectors +0
+      t 1e-05 step  90  primal -2.184008e-03 (best -2.178145e-03)  dual -1.980083e-03  sectors +1
+      200 steps: adjoint 10.9 s, forward 10.6, eigenproblems 7.3, full checks 1.3
+      t 3e-05 step  20  primal -2.280145e-03 (best -2.280145e-03)  dual +4.690137e-03  sectors +0
+      t 3e-05 step  30  primal -2.271254e-03 (best -2.271254e-03)  dual -1.025427e-03  sectors +0
+      t 1e-05 step  20  primal -2.208916e-03 (best -2.208916e-03)  dual -1.025427e-03  sectors +0
+      t 1e-05 step  40  primal -2.200233e-03 (best -2.200233e-03)  dual -1.025427e-03  sectors +1
+      t 1e-05 step  45  primal -2.199705e-03 (best -2.199705e-03)  dual -1.025427e-03  sectors +0
+      75 steps: adjoint 5.2 s, forward 5.3, eigenproblems 4.7, full checks 0.8
+      t 3e-05 step  20  primal -2.285529e-03 (best -2.285529e-03)  dual +1.081330e-03  sectors +0
+      t 3e-05 step  30  primal -2.268596e-03 (best -2.268596e-03)  dual -1.144897e-03  sectors +0
+      t 1e-05 step  20  primal -2.214527e-03 (best -2.214527e-03)  dual -1.144897e-03  sectors +0
+      t 1e-05 step  40  primal -2.196224e-03 (best -2.196224e-03)  dual -1.144897e-03  sectors +2
+      t 1e-05 step  45  primal -2.192937e-03 (best -2.192937e-03)  dual -1.144897e-03  sectors +0
+      75 steps: adjoint 5.2 s, forward 5.1, eigenproblems 4.4, full checks 0.8
+      t 3e-05 step  20  primal -2.268230e-03 (best -2.268230e-03)  dual -5.846702e-04  sectors +0
+      t 3e-05 step  30  primal -2.270016e-03 (best -2.268230e-03)  dual -1.750991e-03  sectors +0
+      t 1e-05 step  20  primal -2.211044e-03 (best -2.211044e-03)  dual -1.750991e-03  sectors +0
+      t 1e-05 step  40  primal -2.198117e-03 (best -2.198117e-03)  dual -1.750991e-03  sectors +1
+      t 1e-05 step  45  primal -2.198660e-03 (best -2.198117e-03)  dual -1.750991e-03  sectors +0
+      75 steps: adjoint 5.4 s, forward 5.3, eigenproblems 4.3, full checks 0.9
+it   7 nul f_trial -3.152775e-03 f_c -2.471511e-03 model -2.168303e-03 bound -1.750991e-03 ratio -2.25 mu 9.44 |step| 0.00251 steps 425 rounds 4 | build 22.2 inner 85.3 eval 41.3 total 149.0 s, blocks 72377/2033 MB, 6.30 GB, t 536
+    L1 -3.1528e-03(4e-03,46s) L2V -2.3065e-03(3e-05,4s) L2H -2.2286e-03(3e-04,1s) L32D -2.1500e-03(3e-05,4s) L33D -2.1607e-03(0e+00,3s) L42D -2.1345e-03(0e+00,2s) L43D -2.1233e-03(0e+00,16s)
+    L1:S0 -2.3952e-03 L1:S1 +2.2127e-04 L1:S2 -3.1528e-03 L1:S0n2 +2.6073e-02 L1:S1n2 +1.5880e-02
+    f_c at the centre corrected by -1.74e-04
+      L1 large 611 MB, L2V large 291 MB, L2H large 139 MB, L32D small 2 MB, L32D large 220 MB, L33D small 3 MB, L33D large 112 MB, L42D small 11 MB, L42D large 218 MB, L43D small 55 MB, L43D large 681 MB,
+      t 1e-04 step  20  primal -2.576649e-03 (best -2.576649e-03)  dual -1.890923e-03  sectors +0
+      t 1e-04 step  28  primal -2.579600e-03 (best -2.576649e-03)  dual -1.890923e-03  sectors +0
+      t 3e-05 step  20  primal -2.361468e-03 (best -2.361468e-03)  dual -1.890923e-03  sectors +0
+      t 3e-05 step  40  primal -2.327382e-03 (best -2.327382e-03)  dual -1.890923e-03  sectors +0
+      t 3e-05 step  60  primal -2.309278e-03 (best -2.309278e-03)  dual -1.890923e-03  sectors +0
+      t 1e-05 step  20  primal -2.250966e-03 (best -2.250966e-03)  dual -1.890923e-03  sectors +0
+      t 1e-05 step  40  primal -2.243002e-03 (best -2.243002e-03)  dual -1.890923e-03  sectors +1
+      t 1e-05 step  60  primal -2.241503e-03 (best -2.241503e-03)  dual -1.890923e-03  sectors +0
+      t 1e-05 step  80  primal -2.244162e-03 (best -2.241503e-03)  dual -1.890923e-03  sectors +2
+      t 1e-05 step  90  primal -2.235875e-03 (best -2.235875e-03)  dual -1.890923e-03  sectors +0
+      178 steps: adjoint 12.9 s, forward 13.5, eigenproblems 10.6, full checks 1.4
+      t 3e-05 step  20  primal -2.312662e-03 (best -2.312662e-03)  dual -1.336495e-03  sectors +0
+      t 3e-05 step  30  primal -2.311319e-03 (best -2.311319e-03)  dual -1.895393e-03  sectors +0
+      t 1e-05 step  20  primal -2.255513e-03 (best -2.255513e-03)  dual -1.895393e-03  sectors +0
+      t 1e-05 step  40  primal -2.242595e-03 (best -2.242595e-03)  dual -1.895393e-03  sectors +0
+      t 1e-05 step  45  primal -2.240873e-03 (best -2.240873e-03)  dual -1.895393e-03  sectors +0
+      75 steps: adjoint 5.0 s, forward 5.1, eigenproblems 4.7, full checks 0.9
+it   8 SER f_trial -2.474101e-03 f_c -2.474101e-03 model -2.234225e-03 bound -1.895393e-03 ratio +0.42 mu 15.1 |step| 0.000938 steps 253 rounds 2 | build 11.9 inner 58.6 eval 35.4 total 106.1 s, blocks 74441/2344 MB, 6.30 GB, t 642
+    L1 -2.4741e-03(2e-03,54s) L2V -2.3174e-03(3e-05,5s) L2H -2.2625e-03(3e-04,1s) L32D -2.2163e-03(3e-05,4s) L33D -2.2172e-03(3e-05,4s) L42D -2.2014e-03(1e-05,2s) L43D -2.2026e-03(0e+00,24s)
+    L1:S0 -2.3319e-03 L1:S1 +3.1772e-04 L1:S2 -2.4741e-03 L1:S0n2 +2.7149e-02 L1:S1n2 +1.6089e-02
+      step penalty: O4 0.05 WP 0.05 WB 0.05 O4R 0.05 WC 0.05 WV 1 O6 0.05 W6 0.05 MH2D.PP 0.05 MH2D.PQ0 0.052 MH2D.PQ1 0.22 MH2D.PQ2 0.22 MH3D.PP 0.05 MH3D.PQ0 0.055 MH3D.PQ1 0.05 MH3D.PQ2 0.055 MV.PP 0.05 MV.PQ0 0.054 MV.PQ1 0.05 MV.PQ2 0.05 UH3D.PP 0.18 UH3D.PQ0 0.89 UH3D.PQ1 0.3 UH3D.PQ2 0.3 UV3D.PP 0.31 UV3D.PQ0 0.89 UV3D.PQ1 0.65 UV3D.PQ2 0.47 W4H3D 0.12 W4V3D 0.81 U2D.PP 0.05 U2D.PQ0 0.22 U2D.PQ1 0.16 U2D.PQ2 0.074 W42D 0.05 cv0 0.05 alpha 0.05 ct1 0.052 ct2 0.055
+      L1 large 627 MB, L2V large 291 MB, L2H large 139 MB, L32D small 2 MB, L32D large 220 MB, L33D small 3 MB, L33D large 112 MB, L42D small 11 MB, L42D large 218 MB, L43D small 55 MB, L43D large 700 MB,
+      t 1e-04 step  20  primal -2.589043e-03 (best -2.474101e-03)  dual -1.938423e-03  sectors +0
+      t 1e-04 step  40  primal -2.576952e-03 (best -2.474101e-03)  dual -2.140392e-03  sectors +0
+      t 1e-04 step  43  primal -2.573248e-03 (best -2.474101e-03)  dual -2.140392e-03  sectors +0
+      t 3e-05 step  20  primal -2.366885e-03 (best -2.366885e-03)  dual -2.140392e-03  sectors +0
+      t 3e-05 step  40  primal -2.330782e-03 (best -2.330782e-03)  dual -2.140392e-03  sectors +3
+      t 3e-05 step  60  primal -2.322631e-03 (best -2.322631e-03)  dual -2.140392e-03  sectors +0
+      t 1e-05 step  20  primal -2.290860e-03 (best -2.290860e-03)  dual -2.140392e-03  sectors +1
+      t 1e-05 step  40  primal -2.256664e-03 (best -2.256664e-03)  dual -2.140392e-03  sectors +0
+      t 1e-05 step  60  primal -2.251148e-03 (best -2.251148e-03)  dual -2.140392e-03  sectors +0
+      t 1e-05 step  80  primal -2.247117e-03 (best -2.247117e-03)  dual -2.140392e-03  sectors +0
+      t 1e-05 step  90  primal -2.246575e-03 (best -2.246575e-03)  dual -2.140392e-03  sectors +0
+      193 steps: adjoint 15.3 s, forward 15.2, eigenproblems 13.1, full checks 1.7
+      t 3e-05 step  20  primal -2.324847e-03 (best -2.324847e-03)  dual -1.737450e-03  sectors +0
+      t 3e-05 step  30  primal -2.319276e-03 (best -2.319276e-03)  dual -2.022209e-03  sectors +0
+      t 1e-05 step  20  primal -2.259283e-03 (best -2.259283e-03)  dual -2.022209e-03  sectors +0
+      t 1e-05 step  40  primal -2.250448e-03 (best -2.250448e-03)  dual -2.022209e-03  sectors +1
+      t 1e-05 step  43  primal -2.250784e-03 (best -2.250448e-03)  dual -2.046328e-03  sectors +0
+      73 steps: adjoint 5.5 s, forward 5.4, eigenproblems 5.0, full checks 0.7
+it   9 SER f_trial -2.416923e-03 f_c -2.416923e-03 model -2.237454e-03 bound -2.046328e-03 ratio +0.24 mu 15.1 |step| 0.00131 steps 266 rounds 2 | build 14.7 inner 66.7 eval 33.8 total 115.5 s, blocks 74414/2378 MB, 6.30 GB, t 758
+    L1 -2.4169e-03(2e-03,50s) L2V -2.2669e-03(2e-05,4s) L2H -2.2484e-03(2e-04,1s) L32D -2.2365e-03(0e+00,4s) L33D -2.2192e-03(9e-06,4s) L42D -2.1961e-03(0e+00,2s) L43D -2.1951e-03(0e+00,21s)
+    L1:S0 -2.2944e-03 L1:S1 +3.6217e-04 L1:S2 -2.4169e-03 L1:S0n2 +2.7257e-02 L1:S1n2 +1.6393e-02
+      L1 large 611 MB, L2V large 291 MB, L2H large 139 MB, L32D small 2 MB, L32D large 193 MB, L33D small 2 MB, L33D large 118 MB, L42D small 11 MB, L42D large 216 MB, L43D small 53 MB, L43D large 546 MB,
+      t 1e-04 step  20  primal -2.582844e-03 (best -2.416923e-03)  dual -1.921843e-03  sectors +0
+      t 1e-04 step  33  primal -2.581894e-03 (best -2.416923e-03)  dual -2.119106e-03  sectors +0
+      t 3e-05 step  20  primal -2.370867e-03 (best -2.370867e-03)  dual -2.119106e-03  sectors +0
+      t 3e-05 step  40  primal -2.340572e-03 (best -2.340572e-03)  dual -2.119106e-03  sectors +0
+      t 3e-05 step  60  primal -2.325716e-03 (best -2.325716e-03)  dual -2.119106e-03  sectors +0
+      t 1e-05 step  20  primal -2.270210e-03 (best -2.270210e-03)  dual -2.119106e-03  sectors +1
+      t 1e-05 step  40  primal -2.259610e-03 (best -2.259610e-03)  dual -2.119106e-03  sectors +0
+      t 1e-05 step  60  primal -2.253550e-03 (best -2.253550e-03)  dual -2.119106e-03  sectors +1
+      t 1e-05 step  80  primal -2.252061e-03 (best -2.252061e-03)  dual -2.168883e-03  sectors +0
+      t 1e-05 step  90  primal -2.251104e-03 (best -2.251104e-03)  dual -2.168883e-03  sectors +0
+      183 steps: adjoint 13.3 s, forward 13.0, eigenproblems 10.5, full checks 1.5
+it  10 SER f_trial -2.374637e-03 f_c -2.374637e-03 model -2.244453e-03 bound -2.168883e-03 ratio +0.25 mu 15.1 |step| 0.000939 steps 183 rounds 1 | build 7.8 inner 41.4 eval 24.7 total 74.0 s, blocks 73434/2180 MB, 6.30 GB, t 832
+    L1 -2.3746e-03(2e-03,41s) L2V -2.2785e-03(2e-05,5s) L2H -2.2612e-03(2e-04,1s) L32D -2.2318e-03(2e-05,4s) L33D -2.2229e-03(1e-05,4s) L42D -2.2080e-03(1e-05,2s) L43D -2.2032e-03(0e+00,15s)
+    L1:S0 -2.2778e-03 L1:S1 +3.7744e-04 L1:S2 -2.3746e-03 L1:S0n2 +2.7409e-02 L1:S1n2 +1.6415e-02
+      L1 large 595 MB, L2V large 291 MB, L2H large 139 MB, L32D small 2 MB, L32D large 193 MB, L33D small 2 MB, L33D large 118 MB, L42D small 11 MB, L42D large 215 MB, L43D small 53 MB, L43D large 528 MB,
+      t 1e-04 step  20  primal -2.571885e-03 (best -2.374637e-03)  dual -2.035086e-03  sectors +0
+      t 1e-04 step  33  primal -2.577198e-03 (best -2.374637e-03)  dual -2.149207e-03  sectors +1
+      t 1e-04 step  40  primal -2.574475e-03 (best -2.374637e-03)  dual -2.163147e-03  sectors +0
+      t 3e-05 step  20  primal -2.352545e-03 (best -2.352545e-03)  dual -2.163147e-03  sectors +1
+      t 3e-05 step  40  primal -2.334012e-03 (best -2.334012e-03)  dual -2.163147e-03  sectors +0
+      t 3e-05 step  60  primal -2.325885e-03 (best -2.325885e-03)  dual -2.163147e-03  sectors +0
+      t 1e-05 step  20  primal -2.272752e-03 (best -2.272752e-03)  dual -2.163147e-03  sectors +0
+      t 1e-05 step  40  primal -2.258442e-03 (best -2.258442e-03)  dual -2.163147e-03  sectors +0
+      t 1e-05 step  60  primal -2.255460e-03 (best -2.255460e-03)  dual -2.163147e-03  sectors +0
+      t 1e-05 step  80  primal -2.253082e-03 (best -2.253082e-03)  dual -2.163147e-03  sectors +0
+      t 1e-05 step  90  primal -2.252253e-03 (best -2.252253e-03)  dual -2.168357e-03  sectors +0
+      190 steps: adjoint 12.9 s, forward 12.7, eigenproblems 10.1, full checks 1.5
+it  11 nul f_trial -2.391014e-03 f_c -2.374637e-03 model -2.246824e-03 bound -2.168357e-03 ratio -0.13 mu 15.1 |step| 0.000848 steps 190 rounds 1 | build 7.7 inner 40.3 eval 26.9 total 75.1 s, blocks 73300/2146 MB, 6.30 GB, t 907
+    L1 -2.3910e-03(2e-03,45s) L2V -2.2460e-03(2e-05,5s) L2H -2.2796e-03(3e-04,1s) L32D -2.2278e-03(2e-05,4s) L33D -2.2259e-03(1e-05,3s) L42D -2.2032e-03(0e+00,2s) L43D -2.1993e-03(0e+00,18s)
+    L1:S0 -2.2615e-03 L1:S1 +4.1712e-04 L1:S2 -2.3910e-03 L1:S0n2 +2.7418e-02 L1:S1n2 +1.6547e-02
+    f_c at the centre corrected by -1.40e-04
+      L1 large 611 MB, L2V large 291 MB, L2H large 139 MB, L32D small 2 MB, L32D large 193 MB, L33D small 2 MB, L33D large 118 MB, L42D small 11 MB, L42D large 218 MB, L43D small 54 MB, L43D large 574 MB,
+      t 1e-04 step  20  primal -2.591635e-03 (best -2.514482e-03)  dual -2.113368e-03  sectors +0
+      t 1e-04 step  32  primal -2.587735e-03 (best -2.514482e-03)  dual -2.172592e-03  sectors +0
+      t 3e-05 step  20  primal -2.390532e-03 (best -2.390532e-03)  dual -2.172592e-03  sectors +0
+      t 3e-05 step  40  primal -2.347195e-03 (best -2.347195e-03)  dual -2.172592e-03  sectors +0
+      t 3e-05 step  60  primal -2.338604e-03 (best -2.338604e-03)  dual -2.172592e-03  sectors +0
+      t 1e-05 step  20  primal -2.281630e-03 (best -2.281630e-03)  dual -2.172592e-03  sectors +0
+      t 1e-05 step  40  primal -2.272697e-03 (best -2.272697e-03)  dual -2.172592e-03  sectors +2
+      t 1e-05 step  60  primal -2.270492e-03 (best -2.270492e-03)  dual -2.182037e-03  sectors +0
+      t 1e-05 step  80  primal -2.267492e-03 (best -2.267492e-03)  dual -2.205084e-03  sectors +0
+      t 1e-05 step  90  primal -2.267355e-03 (best -2.267355e-03)  dual -2.205084e-03  sectors +0
+      182 steps: adjoint 11.4 s, forward 11.3, eigenproblems 9.1, full checks 1.3
+it  12 SER f_trial -2.380995e-03 f_c -2.380995e-03 model -2.262475e-03 bound -2.205084e-03 ratio +0.53 mu 24.2 |step| 0.000636 steps 182 rounds 1 | build 7.8 inner 35.6 eval 20.9 total 64.5 s, blocks 74050/2210 MB, 6.30 GB, t 972
+    L1 -2.3810e-03(2e-03,35s) L2V -2.2646e-03(1e-05,4s) L2H -2.2624e-03(2e-04,1s) L32D -2.2366e-03(2e-05,3s) L33D -2.2388e-03(7e-06,3s) L42D -2.2339e-03(8e-06,2s) L43D -2.2116e-03(0e+00,14s)
+    L1:S0 -2.2799e-03 L1:S1 +4.1731e-04 L1:S2 -2.3810e-03 L1:S0n2 +2.7613e-02 L1:S1n2 +1.6596e-02
+      step penalty: O4 0.05 WP 0.05 WB 0.05 O4R 0.05 WC 0.05 WV 0.72 O6 0.05 W6 0.05 MH2D.PP 0.05 MH2D.PQ0 0.058 MH2D.PQ1 0.08 MH2D.PQ2 0.25 MH3D.PP 0.05 MH3D.PQ0 0.062 MH3D.PQ1 0.062 MH3D.PQ2 0.05 MV.PP 0.05 MV.PQ0 0.061 MV.PQ1 0.05 MV.PQ2 0.05 UH3D.PP 0.2 UH3D.PQ0 1 UH3D.PQ1 1 UH3D.PQ2 0.33 UV3D.PP 0.4 UV3D.PQ0 1 UV3D.PQ1 1 UV3D.PQ2 0.55 W4H3D 0.14 W4V3D 0.92 U2D.PP 0.068 U2D.PQ0 0.083 U2D.PQ1 0.25 U2D.PQ2 0.083 W42D 0.063 cv0 0.05 alpha 0.05 ct1 0.09 ct2 0.14
+      L1 large 579 MB, L2V large 291 MB, L2H large 139 MB, L32D small 2 MB, L32D large 193 MB, L33D small 2 MB, L33D large 118 MB, L42D small 11 MB, L42D large 216 MB, L43D small 53 MB, L43D large 568 MB,
+      t 1e-04 step  20  primal -2.601753e-03 (best -2.380995e-03)  dual -1.936400e-03  sectors +0
+      t 1e-04 step  40  primal -2.585497e-03 (best -2.380995e-03)  dual -2.182498e-03  sectors +0
+      t 1e-04 step  46  primal -2.579132e-03 (best -2.380995e-03)  dual -2.186831e-03  sectors +0
+      t 3e-05 step  20  primal -2.374230e-03 (best -2.374230e-03)  dual -2.186831e-03  sectors +0
+      t 3e-05 step  40  primal -2.342428e-03 (best -2.342428e-03)  dual -2.186831e-03  sectors +1
+      t 3e-05 step  60  primal -2.332005e-03 (best -2.332005e-03)  dual -2.186831e-03  sectors +0
+      t 1e-05 step  20  primal -2.275924e-03 (best -2.275924e-03)  dual -2.186831e-03  sectors +0
+      t 1e-05 step  40  primal -2.266470e-03 (best -2.266470e-03)  dual -2.186831e-03  sectors +0
+      t 1e-05 step  60  primal -2.262681e-03 (best -2.262681e-03)  dual -2.186831e-03  sectors +0
+      t 1e-05 step  80  primal -2.261280e-03 (best -2.261280e-03)  dual -2.186831e-03  sectors +0
+      t 1e-05 step  90  primal -2.260374e-03 (best -2.260374e-03)  dual -2.194768e-03  sectors +0
+      196 steps: adjoint 13.2 s, forward 13.1, eigenproblems 10.7, full checks 1.6
+it  13 SER f_trial -2.308672e-03 f_c -2.308672e-03 model -2.253328e-03 bound -2.194768e-03 ratio +0.57 mu 14.5 |step| 0.000986 steps 196 rounds 1 | build 7.1 inner 41.8 eval 22.5 total 71.7 s, blocks 73857/2171 MB, 6.30 GB, t 1043
+    L1 -2.3087e-03(1e-03,38s) L2V -2.2490e-03(1e-05,4s) L2H -2.2560e-03(2e-04,1s) L32D -2.2279e-03(1e-05,4s) L33D -2.2329e-03(6e-06,3s) L42D -2.2112e-03(0e+00,2s) L43D -2.2090e-03(0e+00,14s)
+    L1:S0 -2.2599e-03 L1:S1 +3.8397e-04 L1:S2 -2.3087e-03 L1:S0n2 +2.7640e-02 L1:S1n2 +1.6537e-02
+      L1 large 611 MB, L2V large 291 MB, L2H large 139 MB, L32D small 2 MB, L32D large 193 MB, L33D small 2 MB, L33D large 118 MB, L42D small 11 MB, L42D large 218 MB, L43D small 54 MB, L43D large 597 MB,
+      t 1e-04 step  20  primal -2.577595e-03 (best -2.308672e-03)  dual -2.005969e-03  sectors +0
+      t 1e-04 step  38  primal -2.579032e-03 (best -2.308672e-03)  dual -2.154542e-03  sectors +0
+      t 3e-05 step  20  primal -2.377663e-03 (best -2.308672e-03)  dual -2.154542e-03  sectors +0
+      t 3e-05 step  40  primal -2.341230e-03 (best -2.308672e-03)  dual -2.154542e-03  sectors +0
+      t 3e-05 step  60  primal -2.328258e-03 (best -2.308672e-03)  dual -2.154542e-03  sectors +0
+      t 1e-05 step  20  primal -2.270104e-03 (best -2.270104e-03)  dual -2.154542e-03  sectors +0
+      t 1e-05 step  40  primal -2.262672e-03 (best -2.262672e-03)  dual -2.154542e-03  sectors +0
+      t 1e-05 step  60  primal -2.255168e-03 (best -2.255168e-03)  dual -2.154542e-03  sectors +0
+      t 1e-05 step  80  primal -2.255691e-03 (best -2.255168e-03)  dual -2.154542e-03  sectors +1
+      t 1e-05 step  83  primal -2.254916e-03 (best -2.254916e-03)  dual -2.154542e-03  sectors +0
+      181 steps: adjoint 11.4 s, forward 11.1, eigenproblems 9.6, full checks 1.3
+it  14 SER f_trial -2.286949e-03 f_c -2.286949e-03 model -2.250811e-03 bound -2.154542e-03 ratio +0.38 mu 8.7 |step| 0.000972 steps 181 rounds 1 | build 6.7 inner 35.7 eval 18.2 total 60.9 s, blocks 74140/2235 MB, 6.30 GB, t 1104
+    L1 -2.2869e-03(1e-03,31s) L2V -2.2467e-03(8e-06,3s) L2H -2.2595e-03(2e-04,1s) L32D -2.2300e-03(2e-05,3s) L33D -2.2293e-03(6e-06,3s) L42D -2.2434e-03(5e-06,1s) L43D -2.2079e-03(0e+00,13s)
+    L1:S0 -2.2509e-03 L1:S1 +4.0195e-04 L1:S2 -2.2869e-03 L1:S0n2 +2.7742e-02 L1:S1n2 +1.6533e-02
+      L1 large 897 MB, L2V large 291 MB, L2H large 139 MB, L32D small 2 MB, L32D large 220 MB, L33D small 3 MB, L33D large 113 MB, L42D small 11 MB, L42D large 218 MB, L43D small 56 MB, L43D large 706 MB,
+      t 1e-04 step  20  primal -2.567559e-03 (best -2.286949e-03)  dual -1.907104e-03  sectors +0
+      t 1e-04 step  32  primal -2.569090e-03 (best -2.286949e-03)  dual -2.054329e-03  sectors +1
+      t 1e-04 step  36  primal -2.570591e-03 (best -2.286949e-03)  dual -2.054650e-03  sectors +0
+      t 3e-05 step  20  primal -2.358192e-03 (best -2.286949e-03)  dual -2.054650e-03  sectors +0
+      t 3e-05 step  40  primal -2.334599e-03 (best -2.286949e-03)  dual -2.054650e-03  sectors +0
+      t 3e-05 step  60  primal -2.317589e-03 (best -2.286949e-03)  dual -2.054650e-03  sectors +0
+      t 1e-05 step  20  primal -2.264073e-03 (best -2.264073e-03)  dual -2.054650e-03  sectors +0
+      t 1e-05 step  40  primal -2.255381e-03 (best -2.255381e-03)  dual -2.054650e-03  sectors +0
+      t 1e-05 step  60  primal -2.249870e-03 (best -2.249870e-03)  dual -2.054650e-03  sectors +0
+      t 1e-05 step  64  primal -2.247482e-03 (best -2.247482e-03)  dual -2.054650e-03  sectors +0
+      160 steps: adjoint 11.4 s, forward 11.4, eigenproblems 8.7, full checks 1.5
+it  15 SER f_trial -2.264847e-03 f_c -2.264847e-03 model -2.245206e-03 bound -2.054650e-03 ratio +0.53 mu 8.7 |step| 0.000724 steps 160 rounds 1 | build 6.5 inner 35.4 eval 23.7 total 65.8 s, blocks 74659/2655 MB, 6.30 GB, t 1170
+    L1 -2.2648e-03(8e-04,40s) L2V -2.2466e-03(1e-05,3s) L2H -2.2521e-03(3e-04,1s) L32D -2.2289e-03(3e-05,3s) L33D -2.2260e-03(7e-06,3s) L42D -2.2032e-03(0e+00,1s) L43D -2.1967e-03(0e+00,17s)
+    L1:S0 -2.2433e-03 L1:S1 +3.7871e-04 L1:S2 -2.2648e-03 L1:S0n2 +2.7883e-02 L1:S1n2 +1.6571e-02
+      L1 large 897 MB, L2V large 291 MB, L2H large 139 MB, L32D small 2 MB, L32D large 220 MB, L33D small 3 MB, L33D large 113 MB, L42D small 11 MB, L42D large 218 MB, L43D small 56 MB, L43D large 706 MB,
+      t 1e-04 step  20  primal -2.564018e-03 (best -2.264847e-03)  dual -1.984325e-03  sectors +0
+      t 1e-04 step  32  primal -2.572039e-03 (best -2.264847e-03)  dual -2.099128e-03  sectors +0
+      t 3e-05 step  20  primal -2.389971e-03 (best -2.264847e-03)  dual -2.099128e-03  sectors +0
+      t 3e-05 step  40  primal -2.337275e-03 (best -2.264847e-03)  dual -2.099128e-03  sectors +0
+      t 3e-05 step  60  primal -2.316605e-03 (best -2.264847e-03)  dual -2.099128e-03  sectors +0
+      t 1e-05 step  20  primal -2.257312e-03 (best -2.257312e-03)  dual -2.099128e-03  sectors +0
+      t 1e-05 step  40  primal -2.251971e-03 (best -2.251971e-03)  dual -2.099128e-03  sectors +1
+      t 1e-05 step  60  primal -2.246409e-03 (best -2.246409e-03)  dual -2.099128e-03  sectors +0

@@ -1,0 +1,3 @@
+// Distances between checkpoints in the scaled parameters. Usage: distance <checkpoint> ...
+#include "problem.hpp"
+int main(int n, char** a) { NT = 2; Setup S; S.build(false, false); Problem p(S, 0.63, 0.09); std::vector<Vd> x; for (int k = 1; k < n; ++k) { double t; Vd q = load_params(a[k], t, p.N); x.push_back(p.from_params(q)); printf("%d %s t %.6f norm %.3e\n", k, a[k], t, std::sqrt(dot(p.N, x.back().data(), x.back().data()))); } for (size_t i = 0; i < x.size(); ++i) { for (size_t j = 0; j < x.size(); ++j) { double s = 0; for (size_t k = 0; k < p.N; ++k) s += (x[i][k] - x[j][k]) * (x[i][k] - x[j][k]); printf(" %.2e", std::sqrt(s)); } printf("\n"); } }

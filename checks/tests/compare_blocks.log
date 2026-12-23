@@ -1,0 +1,32 @@
+  [    78 s] L1 (1, 1): matrices of the nine dimers ready
+ok    L1 Se=2 n=2 J=1 (1, 1): dimension 8885 | lowest eigenvalue 2.295903e-06, dense_blocks 2.295903e-06
+ok    L1 Se=2 n=2 J=2 (1, 1): dimension 11461 | lowest eigenvalue 9.550265e-06, dense_blocks 9.550265e-06
+  [   226 s] L1 (1, -1): matrices of the nine dimers ready
+ok    L1 Se=2 n=2 J=2 (1, -1): dimension 11301 | lowest eigenvalue 8.095102e-06, dense_blocks 8.095102e-06
+  [   378 s] L1 (-1, 1): matrices of the nine dimers ready
+ok    L1 Se=2 n=2 J=2 (-1, 1): dimension 11427 | lowest eigenvalue 2.962831e-06, dense_blocks 2.962831e-06
+  [   542 s] L1 (-1, -1): matrices of the nine dimers ready
+ok    L1 Se=2 n=2 J=2 (-1, -1): dimension 11371 | lowest eigenvalue 1.040678e-06, dense_blocks 1.040678e-06
+ok    L2_V: lowest eigenvalues of 9 blocks | largest relative difference 2.9e-07 (six decimals are printed in the log)
+ok    L1: lowest eigenvalues of 201 blocks | largest relative difference 4.5e-07 (six decimals are printed in the log)
+ok    dimensions summed over the reflection signs equal the binomial formula | 63 spins
+ok    dimensions with multiplicity | L1 4194304 = 4^11, L2_V 65536 = 4^8
+all tests as expected
+      626.96 real       823.39 user        19.96 sys
+          4163076096  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+             4641719  page reclaims
+                 187  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                 697  voluntary context switches
+              450965  involuntary context switches
+       5126631377194  instructions retired
+       2709355371815  cycles elapsed
+          6905943752  peak memory footprint

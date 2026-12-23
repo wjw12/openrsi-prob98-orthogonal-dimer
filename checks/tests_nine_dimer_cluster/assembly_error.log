@@ -1,0 +1,27 @@
+ok    C9 S=2 (1,), dimension 9620 | error 3.7e-15, claimed bound 1.6e-10, ratio 2.3e-05
+ok    C9 S=2 (-1,), dimension 3640 | error 1.4e-15, claimed bound 7.5e-11, ratio 1.9e-05
+ok    C9 S=6 (1,), dimension 559 | error 2.3e-16, claimed bound 3.4e-12, ratio 6.6e-05
+ok    C9 S=6 (-1,), dimension 104 | error 6.3e-17, claimed bound 1.4e-12, ratio 4.5e-05
+  [   139 s] L1 (1, 1): matrices of the nine dimers ready
+ok    L1 Se=2 n=2 J=2 (1, 1), dimension 11461 | error 6.9e-14, claimed bound 7.5e-09, ratio 9.3e-06
+  [   182 s] L1 (1, 1): matrices of the nine dimers ready
+ok    L1 Se=1 n=1 J=2 (1, 1), dimension 8885 | error 6.0e-14, claimed bound 5.0e-09, ratio 1.2e-05
+all tests as expected
+     1692.77 real      1269.04 user        20.36 sys
+          4247044096  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+             4534862  page reclaims
+                 153  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                1407  voluntary context switches
+              465451  involuntary context switches
+       7162323596137  instructions retired
+       4060206298382  cycles elapsed
+          6862182520  peak memory footprint

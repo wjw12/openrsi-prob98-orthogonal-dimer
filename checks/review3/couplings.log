@@ -1,0 +1,12 @@
+attack/c2d_up 65028675/100000000 None
+  [    23 s] L1 (1,): matrices of the nine dimers ready
+  [   24 s] L1 Se=0 n=0 J=0 (1,): dimension 2368, lowest eigenvalue >= -inf; errors: factorization 0.0e+00, assembly 2.0e-10, operator 9.6e-14, basis 3.7e-09
+CERTIFICATE REJECTED: L1 Se=0 n=0 J=0 (1,) is not proved positive
+attack/c3g_up 6236/10000 9/100
+  [    31 s] L1 (1, 1): matrices of the nine dimers ready
+  [   31 s] L1 Se=0 n=0 J=0 (1, 1): dimension 1191, lowest eigenvalue >= -inf; errors: factorization 0.0e+00, assembly 1.7e-10, operator 1.3e-13, basis 3.8e-09
+CERTIFICATE REJECTED: L1 Se=0 n=0 J=0 (1, 1) is not proved positive
+attack/c3h_up 63/100 731/10000
+  [   44 s] L1 Se=1 n=2 J=5 (1, 1): dimension 2138, lowest eigenvalue >= 1.99838e-06; errors: factorization 1.1e-10, assembly 2.1e-10, operator 1.3e-13, basis 1.3e-09
+  [   44 s] L1 Se=2 n=2 J=0 (1, 1): dimension 3315, lowest eigenvalue >= -inf; errors: factorization 0.0e+00, assembly 8.0e-10, operator 1.3e-13, basis 7.8e-09
+CERTIFICATE REJECTED: L1 Se=2 n=2 J=0 (1, 1) is not proved positive

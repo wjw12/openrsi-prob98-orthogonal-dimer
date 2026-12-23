@@ -1,0 +1,68 @@
+ok    3D: the unaltered terms are accepted | 
+ok    3D: altered terms are noticed, except for equivalent positions in C9 | {('old', 'sign'): 139, ('old', 'spins of one dimer exchanged'): 400, ('old', 'order of the dimers'): 460, ('old', 'two dimers exchanged'): 64, ('old', 'plaquette turned by 90 degrees'): 20, ('old', 'another dimer'): 424}; 147 more leave the operator unchanged
+ok    3D: check_lattice_sum agrees on 15 altered terms | 15 rejected
+ok    3D+C9: the unaltered terms are accepted | 
+ok    3D+C9: altered terms are noticed, except for equivalent positions in C9 | {('old', 'sign'): 139, ('old', 'spins of one dimer exchanged'): 400, ('old', 'order of the dimers'): 460, ('old', 'two dimers exchanged'): 64, ('old', 'plaquette turned by 90 degrees'): 20, ('old', 'another dimer'): 480, ('new', 'sign'): 260, ('new', 'spins of one dimer exchanged'): 1116, ('new', 'order of the dimers'): 5980, ('new', 'two dimers exchanged'): 759, ('new', 'plaquette turned by 90 degrees'): 260, ('new', 'another dimer'): 5262}; 529 more leave the operator unchanged
+ok    3D+C9: check_lattice_sum agrees on 297 altered terms | 170 rejected
+ok    3D+C9: the 127 altered terms that are accepted give the same operator | {('WVT', 'another dimer'): 1, ('WS', 'sign'): 4, ('WS', 'spins of one dimer exchanged'): 16, ('WS', 'order of the dimers'): 28, ('WS', 'plaquette turned by 90 degrees'): 4, ('WS', 'another dimer'): 4, ('T', 'another dimer'): 20, ('PA', 'plaquette turned by 90 degrees'): 9, ('PB', 'plaquette turned by 90 degrees'): 9, ('M9', 'sign'): 1, ('M9', 'plaquette turned by 90 degrees'): 1, ('Y', 'sign'): 1, ('Y', 'spins of one dimer exchanged'): 4, ('Y', 'order of the dimers'): 23, ('Y', 'two dimers exchanged'): 1, ('Y', 'plaquette turned by 90 degrees'): 1}, largest relative difference in a product state 4.2e-14
+ok    control: a rejected change gives another operator | (Fraction(-1, 8), '1', 'A.0', ((3, 1), (0, 0), (1, 1), (6, 0), (5, 0))), relative difference 1.5e-01
+ok    2D: the unaltered terms are accepted | 
+ok    2D: altered terms are noticed, except for equivalent positions in C9 | {('old', 'sign'): 48, ('old', 'spins of one dimer exchanged'): 168}; 20 more leave the operator unchanged
+ok    2D: check_lattice_sum agrees on 4 altered terms | 4 rejected
+ok    Y even instead of odd is rejected | 
+ok    WS even instead of odd is rejected | 
+ok    X2 odd under the exchange of the outer dimers is rejected | 
+ok    C9 with WEIGHT = 1/4 is rejected | 
+ok    C9 with ORIENTATIONS = 4 is rejected | 
+ok    a wrong symmetry of the cube is rejected | 
+ok    3D+C9: the unaltered terms are accepted again | 
+ok    C9 with the terms of L2_V alone equals L2_V in the lattice sum | 54 coefficients
+ok    C9 at (0, 0, 0): eight positions on one cube | dimers outside the cube: [(0, 0, -1), (0, 0, 2), (0, 1, -1), (0, 1, 2), (1, 0, -1), (1, 0, 2), (1, 1, -1), (1, 1, 2)]
+ok    the ninth dimer is above or below its cube | 
+ok    C9 at (1, 0, 0): eight positions on one cube | dimers outside the cube: [(1, 0, -1), (1, 0, 2), (1, 1, -1), (1, 1, 2), (2, 0, -1), (2, 0, 2), (2, 1, -1), (2, 1, 2)]
+ok    the ninth dimer is above or below its cube | 
+ok    one dimer of every neighbouring pair in a layer lies along the bond | 
+ok    random product state on the box (6, 6, 4) | sum of the cluster energies 105.369461370166, energy of H 105.369461370166, difference 0.0e+00
+ok    WVT contributes and cancels | sum 2.3e-17, sum of the absolute values 8.27e-01
+ok    WS contributes and cancels | sum 1.2e-18, sum of the absolute values 9.24e-02
+ok    X1 contributes and cancels | sum -2.1e-17, sum of the absolute values 5.92e-02
+ok    X2 contributes and cancels | sum -4.6e-18, sum of the absolute values 2.58e-02
+ok    Y contributes and cancels | sum 1.9e-20, sum of the absolute values 1.82e-03
+ok    A contributes and cancels | sum -1.4e-19, sum of the absolute values 2.65e-02
+ok    T contributes and cancels | sum -1.3e-17, sum of the absolute values 1.43e-01
+ok    PA contributes and cancels | sum 4.9e-19, sum of the absolute values 5.17e-03
+ok    PB contributes and cancels | sum 3.3e-19, sum of the absolute values 9.51e-03
+ok    W contributes and cancels | sum -1.8e-18, sum of the absolute values 2.92e-02
+ok    M9 contributes and cancels | sum -6.1e-19, sum of the absolute values 3.80e-04
+ok    one dimer of every neighbouring pair in a layer lies along the bond | 
+ok    random product state on the box (4, 4, 4) | sum of the cluster energies 46.458102581821, energy of H 46.458102581821, difference 3.6e-14
+ok    WVT contributes and cancels | sum -3.5e-18, sum of the absolute values 3.93e-01
+ok    WS contributes and cancels | sum -7.9e-19, sum of the absolute values 3.78e-02
+ok    X1 contributes and cancels | sum 2.0e-17, sum of the absolute values 2.58e-02
+ok    X2 contributes and cancels | sum -4.3e-18, sum of the absolute values 9.93e-03
+ok    Y contributes and cancels | sum -6.8e-21, sum of the absolute values 8.56e-04
+ok    A contributes and cancels | sum 3.8e-19, sum of the absolute values 1.22e-02
+ok    T contributes and cancels | sum 1.3e-17, sum of the absolute values 6.48e-02
+ok    PA contributes and cancels | sum 1.1e-19, sum of the absolute values 2.32e-03
+ok    PB contributes and cancels | sum -1.4e-19, sum of the absolute values 4.22e-03
+ok    W contributes and cancels | sum -4.6e-19, sum of the absolute values 1.31e-02
+ok    M9 contributes and cancels | sum -3.5e-19, sum of the absolute values 1.88e-04
+all tests as expected
+      236.83 real       229.14 user         0.99 sys
+           752058368  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+               83224  page reclaims
+                  94  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                 627  voluntary context switches
+               51340  involuntary context switches
+       1857957340049  instructions retired
+        672123896322  cycles elapsed
+           737739856  peak memory footprint

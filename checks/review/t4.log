@@ -1,0 +1,53 @@
+turn convention [np.float64(0.0), np.float64(1.2434497875801753e-14), np.float64(1.5182299861749016e-14), np.float64(1.3988810110276972e-14)]
+L3_2D S 4 commutator with reflections [np.float64(5.099870178937316e-15)]
+   basis (4955, 1911) orthonormality 8.881784197001252e-16 0.2 s
+      asymmetry of the block 1.0842021724855044e-19
+   L3_2D S 4 [1] dim 1911 lowest [6.02314900e-05 6.36738469e-05 7.12464019e-05] 1.5 s
+L3_2D S 4 commutator with reflections [np.float64(5.099870178937316e-15)]
+   basis (4955, 1864) orthonormality 6.661338147750939e-16 0.2 s
+      asymmetry of the block 1.0842021724855044e-19
+   L3_2D S 4 [-1] dim 1864 lowest [7.17409798e-05 7.17409798e-05 7.89890189e-05] 1.5 s
+L3_3D S 3 commutator with reflections [np.float64(9.33975119465913e-15), np.float64(5.204170427930421e-18)]
+   basis (14980, 2471) orthonormality 1.3322676295501878e-15 0.2 s
+      asymmetry of the block 5.963111948670274e-19
+   L3_3D S 3 [1, 1] dim 2471 lowest [3.05479959e-05 4.06979828e-05 4.35047264e-05] 4.3 s
+L3_3D S 3 commutator with reflections [np.float64(9.33975119465913e-15), np.float64(5.204170427930421e-18)]
+   basis (14980, 2518) orthonormality 1.7763568394002505e-15 0.2 s
+      asymmetry of the block 8.673617379884035e-19
+   L3_3D S 3 [1, -1] dim 2518 lowest [3.57504549e-05 4.58403607e-05 5.91498334e-05] 3.7 s
+L3_3D S 3 commutator with reflections [np.float64(9.33975119465913e-15), np.float64(5.204170427930421e-18)]
+   basis (14980, 2518) orthonormality 1.3322676295501878e-15 0.2 s
+      asymmetry of the block 7.047314121155779e-19
+   L3_3D S 3 [-1, 1] dim 2518 lowest [2.46549957e-05 2.82732429e-05 3.54296809e-05] 3.5 s
+L3_3D S 3 commutator with reflections [np.float64(9.33975119465913e-15), np.float64(5.204170427930421e-18)]
+   basis (14980, 2518) orthonormality 1.7763568394002505e-15 0.1 s
+      asymmetry of the block 5.963111948670274e-19
+   L3_3D S 3 [-1, -1] dim 2518 lowest [4.11628518e-05 4.93203139e-05 5.82403966e-05] 3.1 s
+L3_3D S 0 commutator with reflections [np.float64(9.704476805483253e-15), np.float64(6.938893903907228e-18)]
+   basis (63349, 2527) orthonormality 1.1102230246251565e-15 0.3 s
+      asymmetry of the block 6.505213034913027e-19
+   L3_3D S 0 [1, 1] dim 2527 lowest [0.00000000e+00 1.34420422e-05 2.20103000e-05] 10.3 s
+L3_3D S 0 commutator with reflections [np.float64(9.704476805483253e-15), np.float64(6.938893903907228e-18)]
+   basis (63349, 2354) orthonormality 1.1102230246251565e-15 0.3 s
+      asymmetry of the block 5.963111948670274e-19
+   L3_3D S 0 [-1, -1] dim 2354 lowest [2.52165022e-05 4.07729103e-05 4.67202573e-05] 8.6 s
+L3_3D S 0 commutator with reflections [np.float64(9.704476805483253e-15), np.float64(6.938893903907228e-18)]
+   basis (63349, 2354) orthonormality 1.1102230246251565e-15 0.3 s
+      asymmetry of the block 6.505213034913027e-19
+   L3_3D S 0 [1, -1] dim 2354 lowest [3.55510781e-05 3.81730701e-05 5.88731466e-05] 9.5 s
+L3_2D S 0 commutator with reflections [np.float64(6.2845778928122265e-15)]
+   basis (63349, 4881) orthonormality 8.881784197001252e-16 0.3 s
+      asymmetry of the block 1.0842021724855044e-19
+   L3_2D S 0 [1] dim 4881 lowest [0.00000000e+00 9.87246775e-06 1.85838188e-05] 26.6 s
+L3_2D S 0 commutator with reflections [np.float64(6.2845778928122265e-15)]
+   basis (63349, 4708) orthonormality 6.661338147750939e-16 0.4 s
+      asymmetry of the block 1.0842021724855044e-19
+   L3_2D S 0 [-1] dim 4708 lowest [3.10191070e-05 3.10191070e-05 3.87746665e-05] 25.9 s
+L3_3D S 1 commutator with reflections [np.float64(1.0096090630185017e-14), np.float64(6.938893903907228e-18)]
+   basis (53760, 5061) orthonormality 1.4432899320127035e-15 0.3 s
+      asymmetry of the block 6.505213034913027e-19
+   L3_3D S 1 [1, 1] dim 5061 lowest [2.23051297e-05 2.96336948e-05 3.54326984e-05] 31.6 s
+L3_3D S 2 commutator with reflections [np.float64(8.99714330815371e-15), np.float64(6.071532165918825e-18)]
+   basis (33156, 4634) orthonormality 1.7763568394002505e-15 0.3 s
+      asymmetry of the block 7.589415207398531e-19
+   L3_3D S 2 [1, 1] dim 4634 lowest [8.98274290e-06 2.23603925e-05 2.78750302e-05] 16.1 s

@@ -1,0 +1,10 @@
+L2_V S=8 dim 1 lowest [0.01708051] largest 0.017081 asymmetry 0e+00 leaves the space 0e+00  0 s
+L2_V S=7 dim 15 lowest [0.01137193 0.01328733 0.01418758 0.01418758] largest 0.037976 asymmetry 4e-18 leaves the space 1e-17  0 s
+L2_V S=6 dim 104 lowest [0.00503714 0.00598236 0.00598236 0.00717408] largest 0.050100 asymmetry 1e-17 leaves the space 7e-17  1 s
+L2_V S=5 dim 440 lowest [1.76347012e-05 3.49592143e-04 3.49592143e-04 1.37953686e-03] largest 0.059522 asymmetry 1e-17 leaves the space 2e-16  9 s
+L2_V S=4 dim 1260 lowest [4.93973623e-05 8.56610036e-05 8.56610036e-05 1.57275717e-04] largest 0.072354 asymmetry 1e-17 leaves the space 5e-16  25 s
+L2_V S=3 dim 2548 lowest [9.17875278e-06 9.59131420e-06 9.59131420e-06 1.06294438e-05] largest 0.083560 asymmetry 2e-17 leaves the space 1e-15  54 s
+L2_V S=2 dim 3640 lowest [8.32592073e-06 9.26723459e-06 9.51283983e-06 9.51283983e-06] largest 0.092613 asymmetry 3e-17 leaves the space 2e-15  94 s
+L2_V S=1 dim 3432 lowest [8.08189652e-06 8.11622497e-06 8.11622497e-06 8.70804271e-06] largest 0.100900 asymmetry 4e-17 leaves the space 2e-15  97 s
+L2_V S=0 dim 1430 lowest [-3.87933474e-18  8.20746181e-06  9.19945394e-06  9.23736212e-06] largest 0.108225 asymmetry 2e-17 leaves the space 1e-15  39 s
+sum of (2S+1) dim 65536 65536

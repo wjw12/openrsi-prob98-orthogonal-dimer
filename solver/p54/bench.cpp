@@ -1,0 +1,4 @@
+#include "problem.hpp"
+int main() { NT = 4; Setup S; S.build(false, false); Problem p(S, 0.63, 0.09); double c; Vd P = load_p4("p54/five/x_t0.9700.bin", c); S.E.set_params(P); std::mt19937_64 r(1); std::normal_distribution<float> nd;
+  for (int i : {0, 2, 5, 7}) { const Sector& s = S.E.sec[i]; for (int b : {4, 8, 16, 32, 64}) { Vf X((size_t)s.n * b), Y(X.size()); for (float& v : X) v = nd(r); S.E.apply(s, X.data(), Y.data(), b); int rep = std::max(1, 128 / b); double t = now(); for (int q = 0; q < rep; ++q) S.E.apply(s, X.data(), Y.data(), b); t = now() - t;
+      Sector u = s; u.st.clear(); double t2 = now(); for (int q = 0; q < rep; ++q) S.E.apply(u, X.data(), Y.data(), b); t2 = now() - t2; printf("%-10s n %6d b %2d: %.3f ms per vector, without scalar terms %.3f\n", s.name.c_str(), s.n, b, 1e3 * t / (rep * b), 1e3 * t2 / (rep * b)); } } }

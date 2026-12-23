@@ -1,0 +1,20 @@
+subset_L2_H                        exit 1 PROVED=False | INCOMPLETE: only the clusters L2_H | 
+duplicate_L2_H                     exit 1 PROVED=False |   [   45 s] L2_H S=3: dimension 2548, lowest eigenvalue >= 3.09655e-07; errors: factorization 4.7e-12, assembly 4.4e-11, operator 5.2e-11, basis 2.5e-10 | CERTIFICATE REJECTED: L2_H: the dimensions add up to 131072, not 4^8
+unknown_cluster                    exit 1 PROVED=False | distance of the operators to their exact symmetry class: at most 1.1e-14; plaquette states 9.1e-13; spin projectors 2.6e-11 | KeyError: 'L9'
+shift_x1.1                         exit 1 PROVED=False |   [   14 s] L2_H S=1: dimension 3432, lowest eigenvalue >= -inf; errors: factorization 0.0e+00, assembly 1.1e-10, operator 5.2e-11, basis 5.6e-10 | CERTIFICATE REJECTED: L2_H S=1 is not proved positive
+shift_zero                         exit 1 PROVED=False |   [    5 s] L2_H S=0: dimension 1430, lowest eigenvalue >= -3.84150e-10; errors: factorization 2.5e-12, assembly 8.0e-11, operator 5.2e-11, basis 2.5e-10 | CERTIFICATE REJECTED: L2_H S=0 is not proved positive
+shift_negative                     exit 1 PROVED=False |   [    5 s] L2_H S=0: dimension 1430, lowest eigenvalue >= -1.00000e-03; errors: factorization 2.6e-12, assembly 8.0e-11, operator 5.2e-11, basis 2.5e-10 | CERTIFICATE REJECTED: L2_H S=0 is not proved positive
+shift_nan                          exit 1 PROVED=False |   [    4 s] L2_H S=0: dimension 1430, lowest eigenvalue >= nan; errors: factorization nan, assembly 8.0e-11, operator 5.2e-11, basis 2.5e-10 | CERTIFICATE REJECTED: L2_H S=0 is not proved positive
+shift_inf                          exit 1 PROVED=False |   [    4 s] L2_H S=0: dimension 1430, lowest eigenvalue >= -inf; errors: factorization 0.0e+00, assembly 8.0e-11, operator 5.2e-11, basis 2.5e-10 | CERTIFICATE REJECTED: L2_H S=0 is not proved positive
+shift_tiny_1e-10                   exit 1 PROVED=False |   [    4 s] L2_H S=0: dimension 1430, lowest eigenvalue >= -2.84150e-10; errors: factorization 2.5e-12, assembly 8.0e-11, operator 5.2e-11, basis 2.5e-10 | CERTIFICATE REJECTED: L2_H S=0 is not proved positive
+model_2D                           exit 1 PROVED=False |  | KeyError: 'O4b is not a file in the archive'
+bits_47                            exit 1 PROVED=False |  | CERTIFICATE REJECTED: state 0 of the plaquette is the product of singlets
+bits_2000                          exit 1 PROVED=False |  | CERTIFICATE REJECTED: state 0 of the plaquette is the product of singlets
+Traceback (most recent call last):
+  File "./review/t9_attack.py", line 26, in <module>
+    run('nan_operator',H,setp('WB',lambda a:np.where(np.arange(len(a))==5,np.nan,a.astype(float))))
+  File "./review/t9_attack.py", line 6, in run
+    j=json.load(open(C+'certificate.json')); (info or (lambda j:None))(j); json.dump(j,open(d+'certificate.json','w'))
+  File "./review/t9_attack.py", line 12, in <lambda>
+    def setp(k,f): return lambda p:p.__setitem__(k,f(p[k]))
+KeyError: 'WB'

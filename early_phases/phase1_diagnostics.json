@@ -1,0 +1,37 @@
+{
+  "elapsed_s": 0.310837984085083,
+  "pure_bilayer_max_h_over_wJ": 1.0,
+  "planar_4dimer_g_crit": 0.5,
+  "bilayer_uniform_J_cost_scan": [
+    {
+      "h": 0.05,
+      "min_wJ_per_dimer_for_interlayer": 0.1000000000349246,
+      "remaining_J_fraction": 0.8999999999650754,
+      "effective_g_inflation_at_g0p63": 0.7000000000271636
+    },
+    {
+      "h": 0.09,
+      "min_wJ_per_dimer_for_interlayer": 0.18000000005122274,
+      "remaining_J_fraction": 0.8199999999487773,
+      "effective_g_inflation_at_g0p63": 0.768292682974822
+    },
+    {
+      "h": 0.15,
+      "min_wJ_per_dimer_for_interlayer": 0.30000000004656613,
+      "remaining_J_fraction": 0.6999999999534339,
+      "effective_g_inflation_at_g0p63": 0.9000000000598708
+    },
+    {
+      "h": 0.25,
+      "min_wJ_per_dimer_for_interlayer": 0.5,
+      "remaining_J_fraction": 0.5,
+      "effective_g_inflation_at_g0p63": 1.26
+    },
+    {
+      "h": 0.5,
+      "min_wJ_per_dimer_for_interlayer": 1.0,
+      "remaining_J_fraction": 0.0,
+      "effective_g_inflation_at_g0p63": 630000000.0
+    }
+  ]
+}

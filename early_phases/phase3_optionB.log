@@ -1,0 +1,5 @@
+Built 8-dimer (16-spin) S^z=0 space: dim = 12870
+Pure 2x2x2 3D bilayer (8-dimer, ZERO gauges): h=0.000000 -> g_max = 0.500000
+Pure 2x2x2 3D bilayer (8-dimer, ZERO gauges): h=0.090000 -> g_max = 0.490741
+8-dimer planar (2D, h=0, 2-param scan): g_max = 0.641260 (at w_in=0.440000, alpha_out=0.200000)
+Total C++20 runtime: 5.21s

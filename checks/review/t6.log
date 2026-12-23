@@ -1,0 +1,25 @@
+L1 full, S^z = 7 dim 7315
+   asymmetry 2.7755575615628914e-17 lowest [0.09327204 0.13536028 0.14494372 0.15543064] 66.5 s
+commutator with reflections [np.float64(1.2878587085651816e-14), np.float64(2.284838984678572e-13)] |Hv| 4.3137752928103525
+   basis (136136, 3029) orthonormality 1.3766765505351941e-14 222.0 s
+      asymmetry of the block 8.673617379884035e-16
+L1 n,Se,J,chi = 1,1,0,1,1 dim 3029 lowest [0.00313244 0.00395524 0.00483844] 393.4 s
+commutator with reflections [np.float64(1.2878587085651816e-14), np.float64(2.284838984678572e-13)] |Hv| 4.3137752928103525
+   basis (136136, 2945) orthonormality 1.3766765505351941e-14 11.8 s
+      asymmetry of the block 9.71445146547012e-16
+L1 n,Se,J,chi = 1,1,0,-1,-1 dim 2945 lowest [0.00355612 0.00506064 0.00618429] 221.1 s
+commutator with reflections [np.float64(1.0658141036401503e-14), np.float64(2.0050627824730327e-13)] |Hv| 4.017053073807594
+   basis (48620, 1247) orthonormality 9.103828801926284e-15 6.2 s
+      asymmetry of the block 8.881784197001252e-16
+L1 n,Se,J,chi = 0,0,0,-1,-1 dim 1247 lowest [-2.15508779e-16  1.75426735e-05  3.12468145e-05] 15.4 s
+commutator with reflections [np.float64(1.021405182655144e-14), np.float64(2.0325408023325053e-13)] |Hv| 4.021760619579588
+Traceback (most recent call last):
+  File "./review/t6_L1.py", line 49, in <module>
+    B=s.basis(J,G,X); print('   basis',B.shape,'orthonormality',abs(B.T@B-sparse.identity(B.shape[1])).max(),round(time.time()-t,1),'s',flush=True)
+  File "./review/blocks.py", line 85, in basis
+    U_,sv,_=np.linalg.svd(B,full_matrices=False); k=sv>1e-6; assert (sv[~k]<1e-10).all(); B=U_[:,k]
+  File "~/Library/Python/3.9/lib/python/site-packages/numpy/linalg/_linalg.py", line 1796, in svd
+    u, s, vh = gufunc(a, signature=signature)
+  File "~/Library/Python/3.9/lib/python/site-packages/numpy/linalg/_linalg.py", line 113, in _raise_linalgerror_svd_nonconvergence
+    raise LinAlgError("SVD did not converge")
+numpy.linalg.LinAlgError: SVD did not converge
