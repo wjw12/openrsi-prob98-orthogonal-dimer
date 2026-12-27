@@ -98,7 +98,7 @@ Each run ends with a line starting with `PROVED`. A run takes 3 to 32 minutes on
 
 Jiewen Wang, with AI agents: the Gemini app (Gemini 4 Neon) for the exploratory phases 1 to 49, and Claude Code with Claude Opus 5.6 agents and a Claude Fable 5.2 advisor for the optimizer, the checker, the certificates and the reviews. No human expert has reviewed the proof.
 
-The author’s original code, text, data and agent trajectories in this revision are licensed under [MIT + No Capture v1.1 (MITNC-1.1)](LICENSE). Third-party materials retain their own terms. Earlier grants and Physics Commons submission terms remain unchanged.
+The author’s original code, text, data and agent trajectories in this revision are licensed under a [custom license based on MITNC-1.1](LICENSE). It explicitly excludes **Anthropic, PBC**, Anthropic Ireland, Limited and their Controlled Group, including for training and evaluating Claude. Independent users retain the limited inference exception in Section 2(d). Third-party materials retain their own terms. Earlier grants and Physics Commons submission terms remain unchanged.
 
 ## Sources
 

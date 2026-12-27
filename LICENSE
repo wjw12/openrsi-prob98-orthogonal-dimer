@@ -1,3 +1,25 @@
+Jiewen Wang No Capture License with Anthropic Exclusion, version 1.0
+SPDX-License-Identifier: LicenseRef-JW-NoCapture-Anthropic-1.0
+
+This custom license incorporates the MITNC-1.1 terms below subject to
+the following additional condition, which controls in case of conflict.
+The identifier above applies to the combined license. The identifier
+below identifies only the incorporated terms. No separate license under
+unmodified MITNC-1.1 is offered by this notice.
+
+Anthropic, PBC, Anthropic Ireland, Limited and all members of Anthropic's
+Controlled Group are Excluded Parties regardless of their conduct.
+This exclusion also covers anyone acting on their behalf to the extent
+of that activity. It applies independently of Section 2(a)'s conduct
+tests and cannot be lifted by Section 2(b)'s safe harbors or Section
+2(e)'s cure or reinstatement provisions. In particular, this license
+grants them no right to use Covered Artifacts to train, post-train,
+distill, evaluate or improve Claude or any other model. Section 2(d)'s
+limited exception for independent users' session-scoped inference
+remains in effect. Prior grants and third-party rights are unaffected.
+
+Incorporated terms (https://github.com/the-shop/mitnc/blob/v1.1/LICENSE)
+
 MIT + No Capture License (MITNC-1.1)
 SPDX-License-Identifier: LicenseRef-MITNC-1.1
 Source-Available License (Not OSI Open Source)
